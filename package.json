@@ -1,0 +1,16 @@
+{
+  "name": "ontadr-cambridge-ket-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Web On Tap Tieng Anh Dau Ra (Cambridge KET 6) — Pure Node.js + React 19 + Vite 6",
+  "scripts": {
+    "install:web": "npm --prefix web install",
+    "dev": "npm --prefix web run dev -- --host 127.0.0.1 --port 3000",
+    "build": "npm --prefix web run build && node scripts/sync-root-dist.mjs",
+    "preview": "npm --prefix web run preview -- --host 127.0.0.1 --port 3000",
+    "start": "node server.mjs --port 3000",
+    "start:open": "node server.mjs --port 3000 --open"
+  }
+}
+

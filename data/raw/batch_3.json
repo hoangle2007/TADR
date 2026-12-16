@@ -1,0 +1,888 @@
+{
+  "batch": 3,
+  "images": [
+    {
+      "image_index": 15,
+      "filename": "1797400652019_6703342410886711425_6703342410886711425_b8e2f1b5ac4c9d937752a1ab7fba8650.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Photo of right-hand page 38 of printed Cambridge Key English Test 6 (KET 6), Test 2, Paper 1: Reading and Writing, Part 3 (Questions 11–15). Note: Photos in this set were taken in reverse page order (page 38 -> 37 -> 36). Top header ('PART 3 / QUESTIONS 11–15 / Complete the five conversations...') and upper half of Example 0 are cropped off; the bottom of Example 0 shows two illustrated portraits with speech bubbles ('C Home.' fully visible) and answer box 'Answer: 0 [A shaded black | B | C]', separated by a full-width horizontal rule. Below the rule is a 2-column layout: numbered statements/questions (11–15, bold numbers) on the left and 3 vertically stacked options (A, B, C, bold letters) on the right. Handwritten red ink circles with small blue ticks inside mark 11:A, 12:C, 13:B, 14:C, 15:A (matching official key). Left margin edge shows page '37' and an 'A B C' answer box from the facing page.",
+      "page_header": "38 (bottom-left page number; top Part 3 header cropped)",
+      "sections": [
+        {
+          "part_label": "PART 3 — QUESTIONS 11–15 (Cambridge KET 6, Test 2, Reading and Writing)",
+          "skill_category": "Dialogue",
+          "instructions": "[Top header cropped in photo; standard KET Part 3 instructions: Complete the five conversations. For questions 11–15, mark A, B or C on your answer sheet.] Visible Example 0 fragment at top: cartoon dialogue speech bubbles (option C: 'Home.'), Answer: 0 = A.",
+          "passage_title": null,
+          "passage_text": null,
+          "continuation": null,
+          "questions": [
+            {
+              "original_number": "11",
+              "type": "dialogue",
+              "prompt": "I like your new dress.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Do you really?"
+                },
+                {
+                  "key": "B",
+                  "text": "What's it like?"
+                },
+                {
+                  "key": "C",
+                  "text": "Do you think so?"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "A (circled in red ink with a small blue tick inside; matches official key)",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": null,
+              "explanation_vi": "Đáp lại một lời khen ('I like your new dress.' - Mình thích chiếc váy mới của bạn), câu phản hồi tự nhiên và lịch sự là 'Do you really?' (Thật vậy sao?). Loại B ('Nó trông thế nào?' - vô lý vì người kia đã nhìn thấy rồi) và C ('Bạn nghĩ vậy sao?' - thường dùng để đáp lại một nhận định/ý kiến, không hợp với lời khen trực tiếp 'I like...')."
+            },
+            {
+              "original_number": "12",
+              "type": "dialogue",
+              "prompt": "How did you get to Portugal?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "It was £50."
+                },
+                {
+                  "key": "B",
+                  "text": "Last week."
+                },
+                {
+                  "key": "C",
+                  "text": "By plane."
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "C (circled in red ink with a small blue tick inside; matches official key)",
+              "correct_answer": "C",
+              "answer_confidence": "high",
+              "answer_verification_note": null,
+              "explanation_vi": "Câu hỏi 'How did you get to...?' hỏi về phương tiện di chuyển (Bạn đã đến Bồ Đào Nha bằng cách nào?), nên đáp án đúng là C ('By plane.' - Bằng máy bay). Loại A (trả lời cho How much - giá tiền) và B (trả lời cho When - thời gian)."
+            },
+            {
+              "original_number": "13",
+              "type": "dialogue",
+              "prompt": "I'm sorry I'm late.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "You can't go."
+                },
+                {
+                  "key": "B",
+                  "text": "That's all right."
+                },
+                {
+                  "key": "C",
+                  "text": "There isn't time."
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "B (circled in red ink with a small blue tick inside; matches official key)",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": null,
+              "explanation_vi": "Khi ai đó xin lỗi ('I'm sorry I'm late.' - Xin lỗi mình đến muộn), mẫu câu đáp lại chuẩn là 'That's all right.' (Không sao đâu / Đừng bận tâm). Loại A ('Bạn không thể đi') và C ('Không có thời gian')."
+            },
+            {
+              "original_number": "14",
+              "type": "dialogue",
+              "prompt": "Hello. Can I speak to Jane, please?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Can I leave a message?"
+                },
+                {
+                  "key": "B",
+                  "text": "I'll try again later."
+                },
+                {
+                  "key": "C",
+                  "text": "Can I ask who's calling?"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "C (circled in red ink with a small blue tick inside; matches official key)",
+              "correct_answer": "C",
+              "answer_confidence": "high",
+              "answer_verification_note": null,
+              "explanation_vi": "Trong hội thoại điện thoại, người gọi đề nghị gặp Jane ('Can I speak to Jane, please?'), người nghe máy sẽ hỏi danh tính bằng câu 'Can I ask who's calling?' (Cho tôi hỏi ai đang gọi vậy ạ?). A ('Tôi để lại lời nhắn được không?') và B ('Tôi sẽ gọi lại sau') đều là lời của người gọi, không phải người nghe máy."
+            },
+            {
+              "original_number": "15",
+              "type": "dialogue",
+              "prompt": "Remember to buy some coffee!",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "I won't forget."
+                },
+                {
+                  "key": "B",
+                  "text": "I don't mind."
+                },
+                {
+                  "key": "C",
+                  "text": "I'm certain, thank you."
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "A (circled in red ink with a small blue tick inside; matches official key)",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": null,
+              "explanation_vi": "Để đáp lại lời nhắc nhở 'Remember to buy some coffee!' (Nhớ mua cà phê nhé!), câu trả lời đúng ngữ cảnh là 'I won't forget.' (Mình sẽ không quên đâu). Loại B ('Tôi không phiền') và C ('Tôi chắc chắn, cảm ơn' - không tự nhiên trong tình huống này)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 16,
+      "filename": "1797400652047_6703342410886711425_6703342410886711425_13b9bd7bf373e16f205857c58764655d.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Photo of page 37 of printed Cambridge Key English Test 6 (KET 6), Test 2, Paper 1: Reading and Writing, Part 2 (Questions 6–10). Top Part 2 title/instructions and bottom page number are cropped off; notices from reverse page 36 faintly bleed through. Top section displays Example 0 ('0 Ingrid lives in a flat on the seventh ........................ of a large, modern building.' with options A floor, B line, C platform and 'Answer: 0 [A shaded black]' partially cropped on the right), followed by a horizontal divider rule. Below the rule is a single-column list of Questions 6–10, each having a bold number, a sentence with a dotted fill-in blank, and three horizontal options (A, B, C) below the sentence. Handwritten red ink circles with small blue ticks inside mark 6:B, 7:C, 8:B, 9:C, 10:A (matching official key).",
+      "page_header": null,
+      "sections": [
+        {
+          "part_label": "PART 2 — QUESTIONS 6–10 (Cambridge KET 6, Test 2, Reading and Writing; page 37)",
+          "skill_category": "Vocabulary & Grammar",
+          "instructions": "[Top header cropped in photo; standard KET Part 2 instructions: Read the sentences about Ingrid's home. Choose the best word (A, B or C) for each space. For questions 6–10, mark A, B or C on your answer sheet.]\nExample:\n0  Ingrid lives in a flat on the seventh ........................ of a large, modern building.\n   A floor   B line   C platform   (Answer: A)",
+          "passage_title": null,
+          "passage_text": null,
+          "continuation": null,
+          "questions": [
+            {
+              "original_number": "6",
+              "type": "mcq",
+              "prompt": "Ingrid likes living ........................ above the city streets.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "tall"
+                },
+                {
+                  "key": "B",
+                  "text": "high"
+                },
+                {
+                  "key": "C",
+                  "text": "long"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "B (circled in red ink with a small blue tick inside; matches official key)",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": null,
+              "explanation_vi": "Cụm cố định 'high above...' mang nghĩa 'ở trên cao so với...' (high đóng vai trò trạng từ chỉ vị trí cao so với mặt đất/đường phố). Loại 'tall' (chỉ chiều cao của người, cây cối, tòa nhà; không đi với 'above') và 'long' (chỉ chiều dài/thời gian)."
+            },
+            {
+              "original_number": "7",
+              "type": "mcq",
+              "prompt": "Ingrid was born in the countryside, but she ........................ living in the city.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "hopes"
+                },
+                {
+                  "key": "B",
+                  "text": "wants"
+                },
+                {
+                  "key": "C",
+                  "text": "prefers"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "C (circled in red ink with a small blue tick inside; matches official key)",
+              "correct_answer": "C",
+              "answer_confidence": "high",
+              "answer_verification_note": null,
+              "explanation_vi": "Cấu trúc ngữ pháp: 'prefer + V-ing' (thích làm gì hơn), đồng thời khớp nghĩa tương phản với 'but' (sinh ra ở nông thôn, nhưng thích sống ở thành phố hơn). Loại 'hope' và 'want' vì cả hai đều đi với 'to V' (hope/want to live), không đi trực tiếp với V-ing."
+            },
+            {
+              "original_number": "8",
+              "type": "mcq",
+              "prompt": "It only ........................ Ingrid ten minutes to walk from the flat to her school.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "uses"
+                },
+                {
+                  "key": "B",
+                  "text": "takes"
+                },
+                {
+                  "key": "C",
+                  "text": "needs"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "B (circled in red ink with a small blue tick inside; matches official key)",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": null,
+              "explanation_vi": "Cấu trúc kinh điển chỉ thời gian cần thiết để làm việc gì: 'It takes + (someone) + thời gian + to V' (Chỉ mất của Ingrid 10 phút để đi bộ từ căn hộ tới trường). Loại 'uses' và 'needs'."
+            },
+            {
+              "original_number": "9",
+              "type": "mcq",
+              "prompt": "When the lift isn't ........................ Ingrid has to walk up the stairs to her flat!",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "arriving"
+                },
+                {
+                  "key": "B",
+                  "text": "climbing"
+                },
+                {
+                  "key": "C",
+                  "text": "working"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "C (circled in red ink with a small blue tick inside; matches official key)",
+              "correct_answer": "C",
+              "answer_confidence": "high",
+              "answer_verification_note": null,
+              "explanation_vi": "Khi nói về máy móc/thiết bị bị hỏng, không hoạt động, ta dùng động từ 'work': 'the lift isn't working' (thang máy không hoạt động). Loại 'arriving' (đến nơi) và 'climbing' (leo trèo)."
+            },
+            {
+              "original_number": "10",
+              "type": "mcq",
+              "prompt": "When she gets home, her mother cooks a big ........................ .",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "meal"
+                },
+                {
+                  "key": "B",
+                  "text": "dish"
+                },
+                {
+                  "key": "C",
+                  "text": "food"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "A (circled in red ink with a small blue tick inside; matches official key)",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": null,
+              "explanation_vi": "Cụm từ tự nhiên 'cook a big meal' (nấu một bữa ăn thịnh soạn). Loại 'food' vì là danh từ không đếm được (không dùng với mạo từ 'a'), và loại 'dish' vì 'dish' chỉ một món ăn cụ thể chứ không dùng 'cook a big dish' để chỉ cả bữa cơm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 17,
+      "filename": "1797400652077_6703342410886711425_6703342410886711425_87e29b30616db52beee503f263adc741.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Photo of left-hand page 36 of printed Cambridge Key English Test 6 (KET 6), Test 2, Paper 1: Reading and Writing, Part 1 (Questions 1–5). Bottom-left shows page number '36'. Top test title ('Test 2 / PAPER 1 READING AND WRITING / PART 1 / QUESTIONS 1–5') is cropped just above 'Which notice (A–H) says this (1–5)?'. Top block displays instructions in bold sans-serif, Example 0 ('0 You must not take photographs in here.') and shaded answer box 'Answer: 0 [A B C D E F G H (H shaded black)]', followed by a full-width horizontal divider. Below the divider is a 2-column notice-matching layout: left column lists Questions 1–5 (bold numbers); right column stacks 8 distinct rectangular sign/notice boxes labeled A–H with varied borders and typography (A: single border, bold-italic title + italic text; B: thick single border, bold title + sans-serif; C: double border, bold all-caps title + regular text; D: single border, typewriter/monospace font; E: single border, italic serif font; F: rounded-corner single border, serif font; G: single border, thin sans-serif; H: heavy double/shadow border, bold all-caps title + 'Sorry, no cameras' with 'no' underlined). Handwritten red ink letters appear next to Q1–5 (1:C, 2:B, 3:E, 4:G, 5:F) and matching blue ink numbers appear beside notices B–G (1C, 2B, 3E, 4G, 5F) — all matching the official key.",
+      "page_header": "36 (bottom-left page number; top Test 2 / Part 1 title cropped)",
+      "sections": [
+        {
+          "part_label": "PART 1 — QUESTIONS 1–5 (Cambridge KET 6, Test 2, Reading and Writing; page 36)",
+          "skill_category": "Signs & Notices",
+          "instructions": "Which notice (A–H) says this (1–5)?\nFor questions 1–5, mark the correct letter A–H on your answer sheet.\nExample:\n0  You must not take photographs in here.  Answer: H",
+          "passage_title": "Notices A–H",
+          "passage_text": "A: **School Trip to the Sea**\nDon't forget your picnic!\n\nB: **City Airport**\nPlease keep exits free from luggage\n\nC: **INGHAM COUNTRY PARK**\nAfter eating, take your\npicnic things home\n\nD: Please write your name and\naddress on all your\nsuitcases\n\nE: Internet Café\nSend emails, surf the net\n£2 per hour\n\nF: Central Station\nKeep your luggage with you at all times\n\nG: Pietro's Café\nPlease only eat food\nyou have bought here\n\nH: **SOUTHPORT ART MUSEUM**\nSorry, <u>no</u> cameras",
+          "continuation": null,
+          "questions": [
+            {
+              "original_number": "1",
+              "type": "sign_notice",
+              "prompt": "Do not leave any food here.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "School Trip to the Sea — Don't forget your picnic!"
+                },
+                {
+                  "key": "B",
+                  "text": "City Airport — Please keep exits free from luggage"
+                },
+                {
+                  "key": "C",
+                  "text": "INGHAM COUNTRY PARK — After eating, take your picnic things home"
+                },
+                {
+                  "key": "D",
+                  "text": "Please write your name and address on all your suitcases"
+                },
+                {
+                  "key": "E",
+                  "text": "Internet Café — Send emails, surf the net — £2 per hour"
+                },
+                {
+                  "key": "F",
+                  "text": "Central Station — Keep your luggage with you at all times"
+                },
+                {
+                  "key": "G",
+                  "text": "Pietro's Café — Please only eat food you have bought here"
+                },
+                {
+                  "key": "H",
+                  "text": "SOUTHPORT ART MUSEUM — Sorry, <u>no</u> cameras"
+                }
+              ],
+              "has_visual_figure": true,
+              "figure_description": "Matching notice box C (double-bordered sign): '**INGHAM COUNTRY PARK** / After eating, take your picnic things home'. Selected from the set of 8 styled notice boxes (A–H) displayed in the right column.",
+              "marked_in_image": "C (handwritten in red ink after prompt 1; blue ink '1' written beside notice C; matches official key)",
+              "correct_answer": "C",
+              "answer_confidence": "high",
+              "answer_verification_note": null,
+              "explanation_vi": "Biển báo C ('After eating, take your picnic things home' - Sau khi ăn xong, hãy mang đồ dã ngoại về nhà) đồng nghĩa với 'Do not leave any food here' (Không được để lại bất kỳ thức ăn nào ở đây). Cẩn thận bẫy biển G (chỉ cấm mang đồ ăn ngoài vào quán, không phải cấm bỏ lại đồ ăn)."
+            },
+            {
+              "original_number": "2",
+              "type": "sign_notice",
+              "prompt": "Do not leave your suitcases in front of the doors.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "School Trip to the Sea — Don't forget your picnic!"
+                },
+                {
+                  "key": "B",
+                  "text": "City Airport — Please keep exits free from luggage"
+                },
+                {
+                  "key": "C",
+                  "text": "INGHAM COUNTRY PARK — After eating, take your picnic things home"
+                },
+                {
+                  "key": "D",
+                  "text": "Please write your name and address on all your suitcases"
+                },
+                {
+                  "key": "E",
+                  "text": "Internet Café — Send emails, surf the net — £2 per hour"
+                },
+                {
+                  "key": "F",
+                  "text": "Central Station — Keep your luggage with you at all times"
+                },
+                {
+                  "key": "G",
+                  "text": "Pietro's Café — Please only eat food you have bought here"
+                },
+                {
+                  "key": "H",
+                  "text": "SOUTHPORT ART MUSEUM — Sorry, <u>no</u> cameras"
+                }
+              ],
+              "has_visual_figure": true,
+              "figure_description": "Matching notice box B (thick single-bordered sign): '**City Airport** / Please keep exits free from luggage'. Selected from notice boxes A–H.",
+              "marked_in_image": "B (handwritten in red ink after prompt 2; blue ink '2' written beside notice B; matches official key)",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": null,
+              "explanation_vi": "Biển báo B ('Please keep exits free from luggage' - Vui lòng giữ lối thoát hiểm/cửa ra vào không có hành lý) diễn đạt lại chính xác 'Do not leave your suitcases in front of the doors' (exits = doors, luggage = suitcases, keep free from = do not leave)."
+            },
+            {
+              "original_number": "3",
+              "type": "sign_notice",
+              "prompt": "You can write to people from here.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "School Trip to the Sea — Don't forget your picnic!"
+                },
+                {
+                  "key": "B",
+                  "text": "City Airport — Please keep exits free from luggage"
+                },
+                {
+                  "key": "C",
+                  "text": "INGHAM COUNTRY PARK — After eating, take your picnic things home"
+                },
+                {
+                  "key": "D",
+                  "text": "Please write your name and address on all your suitcases"
+                },
+                {
+                  "key": "E",
+                  "text": "Internet Café — Send emails, surf the net — £2 per hour"
+                },
+                {
+                  "key": "F",
+                  "text": "Central Station — Keep your luggage with you at all times"
+                },
+                {
+                  "key": "G",
+                  "text": "Pietro's Café — Please only eat food you have bought here"
+                },
+                {
+                  "key": "H",
+                  "text": "SOUTHPORT ART MUSEUM — Sorry, <u>no</u> cameras"
+                }
+              ],
+              "has_visual_figure": true,
+              "figure_description": "Matching notice box E (italic serif sign): 'Internet Café / Send emails, surf the net / £2 per hour'. Selected from notice boxes A–H.",
+              "marked_in_image": "E (handwritten in red ink after prompt 3; blue ink '3' written beside notice E; matches official key)",
+              "correct_answer": "E",
+              "answer_confidence": "high",
+              "answer_verification_note": null,
+              "explanation_vi": "Biển báo E ('Internet Café - Send emails, surf the net' - Gửi email, lướt mạng) tương ứng với 'You can write to people from here' (Bạn có thể viết thư/gửi email cho mọi người từ đây). Tránh bẫy từ khóa 'write' ở biển D ('write your name and address on suitcases' là ghi tên địa chỉ lên vali)."
+            },
+            {
+              "original_number": "4",
+              "type": "sign_notice",
+              "prompt": "Do not bring your own sandwiches here.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "School Trip to the Sea — Don't forget your picnic!"
+                },
+                {
+                  "key": "B",
+                  "text": "City Airport — Please keep exits free from luggage"
+                },
+                {
+                  "key": "C",
+                  "text": "INGHAM COUNTRY PARK — After eating, take your picnic things home"
+                },
+                {
+                  "key": "D",
+                  "text": "Please write your name and address on all your suitcases"
+                },
+                {
+                  "key": "E",
+                  "text": "Internet Café — Send emails, surf the net — £2 per hour"
+                },
+                {
+                  "key": "F",
+                  "text": "Central Station — Keep your luggage with you at all times"
+                },
+                {
+                  "key": "G",
+                  "text": "Pietro's Café — Please only eat food you have bought here"
+                },
+                {
+                  "key": "H",
+                  "text": "SOUTHPORT ART MUSEUM — Sorry, <u>no</u> cameras"
+                }
+              ],
+              "has_visual_figure": true,
+              "figure_description": "Matching notice box G (thin sans-serif sign): 'Pietro's Café / Please only eat food you have bought here'. Selected from notice boxes A–H.",
+              "marked_in_image": "G (handwritten in red ink after prompt 4; blue ink '4' written beside notice G; matches official key)",
+              "correct_answer": "G",
+              "answer_confidence": "high",
+              "answer_verification_note": null,
+              "explanation_vi": "Biển báo G ('Please only eat food you have bought here' - Vui lòng chỉ ăn đồ ăn mua tại quán) đồng nghĩa với 'Do not bring your own sandwiches here' (Không mang đồ ăn/bánh mì của riêng bạn vào đây)."
+            },
+            {
+              "original_number": "5",
+              "type": "sign_notice",
+              "prompt": "Be very careful to watch your bags and suitcases.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "School Trip to the Sea — Don't forget your picnic!"
+                },
+                {
+                  "key": "B",
+                  "text": "City Airport — Please keep exits free from luggage"
+                },
+                {
+                  "key": "C",
+                  "text": "INGHAM COUNTRY PARK — After eating, take your picnic things home"
+                },
+                {
+                  "key": "D",
+                  "text": "Please write your name and address on all your suitcases"
+                },
+                {
+                  "key": "E",
+                  "text": "Internet Café — Send emails, surf the net — £2 per hour"
+                },
+                {
+                  "key": "F",
+                  "text": "Central Station — Keep your luggage with you at all times"
+                },
+                {
+                  "key": "G",
+                  "text": "Pietro's Café — Please only eat food you have bought here"
+                },
+                {
+                  "key": "H",
+                  "text": "SOUTHPORT ART MUSEUM — Sorry, <u>no</u> cameras"
+                }
+              ],
+              "has_visual_figure": true,
+              "figure_description": "Matching notice box F (rounded-corner serif sign): 'Central Station / Keep your luggage with you at all times'. Selected from notice boxes A–H.",
+              "marked_in_image": "F (handwritten in red ink after prompt 5; blue ink '5' written beside notice F; matches official key)",
+              "correct_answer": "F",
+              "answer_confidence": "high",
+              "answer_verification_note": null,
+              "explanation_vi": "Biển báo F ('Keep your luggage with you at all times' - Luôn giữ hành lý bên mình mọi lúc) đồng nghĩa với 'Be very careful to watch your bags and suitcases' (Cẩn thận trông chừng túi xách và vali của bạn; luggage = bags and suitcases)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 18,
+      "filename": "1797400652104_6703342410886711425_6703342410886711425_00527899cc683eec26b71008dc049299.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Photo of right-hand page of printed Cambridge Key English Test 6 (KET 6), Test 1, Paper 2: Listening, Part 5 (Questions 21–25). Note: Photos in this set were taken in reverse page order (Part 5 -> Part 4 -> Part 3 p.2 -> Part 3 p.1). Top header ('PART 5 / QUESTIONS 21–25 / You will hear someone talking about a hotel in Ireland. / Listen and complete questions 21–25.') is cropped off, leaving only 'You will hear the information twice.' visible above a horizontal rule. Main visual is a large rectangular note-taking card with a dark drop-shadow along the right and bottom borders, titled 'Hotel in Ireland' in large bold sans-serif. Inside is a 2-column form: field labels on the left, unboxed example 'June' and 5 bordered rectangular answer boxes with grey-shaded numbered squares (21–25) on the right (boxes 21 and 22 contain printed dotted lines with surrounding text; boxes 23–25 are open blank boxes). Bold footer beneath the card: 'You now have 8 minutes to write your answers on the answer sheet.' Handwritten blue ink answers fill boxes 21–25 (with red underlines under '18' and '59' in box 23); all match the official key. Speaking test text from reverse page bleeds faintly through.",
+      "page_header": null,
+      "sections": [
+        {
+          "part_label": "PART 5 — QUESTIONS 21–25 (Cambridge KET 6, Test 1, Listening)",
+          "skill_category": "Listening",
+          "instructions": "[Top lines cropped in photo; visible line:] You will hear the information twice.\n[Bottom footer:] You now have 8 minutes to write your answers on the answer sheet.",
+          "passage_title": "Hotel in Ireland",
+          "passage_text": "Hotel in Ireland\n\nBest time to visit: June\nName: [21] The ........................ Hotel\nWhere: [22] ........................ Island\nHotel first built in the year: [23] [blank box]\nNumber of bedrooms: [24] [blank box]\nRestaurant famous for: [25] [blank box]",
+          "continuation": null,
+          "questions": [
+            {
+              "original_number": "21",
+              "type": "fill_blank",
+              "prompt": "Name: The ........................ Hotel",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Form row inside 'Hotel in Ireland' note-taking card: left label 'Name:', right bordered box with grey square [21] and text 'The ........................ Hotel'.",
+              "marked_in_image": "White (handwritten in blue ink on dotted line; matches official key)",
+              "correct_answer": "White",
+              "answer_confidence": "high",
+              "answer_verification_note": "Listening question (audio not included in image set); verified against official Cambridge KET 6 Test 1 Paper 2 Listening Part 5 answer key and transcript ('It's called The White Hotel because it is always painted that colour').",
+              "explanation_vi": "Bài nghe KET 6 Test 1 Part 5 (giới thiệu khách sạn ở Ireland): người nói đề cập tên khách sạn là 'The White Hotel' vì nó luôn được sơn màu trắng. Vì đề đã in sẵn 'The' và 'Hotel', chỉ cần điền 'White'."
+            },
+            {
+              "original_number": "22",
+              "type": "fill_blank",
+              "prompt": "Where: ........................ Island",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Form row inside 'Hotel in Ireland' note-taking card: left label 'Where:', right bordered box with grey square [22] and text '........................ Island'.",
+              "marked_in_image": "ACHILL (handwritten in uppercase blue ink on dotted line; matches official key)",
+              "correct_answer": "Achill",
+              "answer_confidence": "high",
+              "answer_verification_note": "Listening question (audio not included in image set); verified against official Cambridge KET 6 Test 1 Paper 2 Listening Part 5 answer key and transcript ('Achill Island ... spelt A-C-H-I-L-L').",
+              "explanation_vi": "Bài nghe KET 6 Test 1 Part 5: khách sạn nằm trên đảo Achill Island, người nói đánh vần rõ từng chữ cái A-C-H-I-L-L (đọc là 'Ackil'). Đề đã có sẵn chữ 'Island', nên điền 'Achill'."
+            },
+            {
+              "original_number": "23",
+              "type": "fill_blank",
+              "prompt": "Hotel first built in the year: [blank box]",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Form row inside 'Hotel in Ireland' note-taking card: left label 'Hotel first built in the year:', right bordered blank box with grey square [23].",
+              "marked_in_image": "1859 (handwritten in blue ink as '18 59' with red pen underlines under '18' and '59'; matches official key)",
+              "correct_answer": "1859",
+              "answer_confidence": "high",
+              "answer_verification_note": "Listening question (audio not included in image set); verified against official Cambridge KET 6 Test 1 Paper 2 Listening Part 5 answer key and transcript ('It was built in 1859').",
+              "explanation_vi": "Bài nghe KET 6 Test 1 Part 5: người nói cho biết đây là một trong những khách sạn lâu đời nhất vùng và được xây dựng vào năm 1859 ('eighteen fifty-nine'). Điền '1859'."
+            },
+            {
+              "original_number": "24",
+              "type": "fill_blank",
+              "prompt": "Number of bedrooms: [blank box]",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Form row inside 'Hotel in Ireland' note-taking card: left label 'Number of bedrooms:', right bordered blank box with grey square [24].",
+              "marked_in_image": "36 (handwritten in blue ink inside box; matches official key)",
+              "correct_answer": "36",
+              "answer_confidence": "high",
+              "answer_verification_note": "Listening question (audio not included in image set); verified against official Cambridge KET 6 Test 1 Paper 2 Listening Part 5 answer key and transcript ('there are only 36 of them, and the hotel doesn't take more than fifty guests at one time').",
+              "explanation_vi": "Bài nghe KET 6 Test 1 Part 5: người nói giải thích khó đặt phòng ngủ ở đây vì chỉ có 36 phòng ('there are only 36 of them'), tránh số nhiễu 50 (số khách tối đa cùng lúc). Điền '36'."
+            },
+            {
+              "original_number": "25",
+              "type": "fill_blank",
+              "prompt": "Restaurant famous for: [blank box]",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Form row inside 'Hotel in Ireland' note-taking card: left label 'Restaurant famous for:', right bordered blank box with grey square [25].",
+              "marked_in_image": "fish (handwritten in cursive blue ink — cursive 'f' slightly resembles 'j', reads 'fish'; matches official key)",
+              "correct_answer": "fish",
+              "answer_confidence": "high",
+              "answer_verification_note": "Listening question (audio not included in image set); handwritten cursive 'f' looks slightly like 'j', verified as 'fish' (official key also accepts 'seafood') against Cambridge KET 6 Test 1 Paper 2 Listening Part 5 answer key and transcript ('People go there from all over the world to eat its fish, caught that day in the sea round the island').",
+              "explanation_vi": "Bài nghe KET 6 Test 1 Part 5: du khách từ khắp thế giới đến nhà hàng của khách sạn để thưởng thức món cá tươi đánh bắt trong ngày ('to eat its fish'). Đáp án chuẩn là 'fish' (cũng chấp nhận 'seafood')."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 19,
+      "filename": "1797400652128_6703342410886711425_6703342410886711425_350f32e7213f153bdc6f6f6e608a35cf.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Photo of left-hand page of printed Cambridge Key English Test 6 (KET 6), Test 1, Paper 2: Listening, Part 4 (Questions 16–20). Far-right edge across the book spine shows the start of Part 5 (Image 18: 'PART 5 / QUESTIO... / You will h... / Listen an... / You will...'). Top header prints 'PART 4' / 'QUESTIONS 16–20' and instructions in bold sans-serif above a full-width horizontal rule. Main visual is a large rectangular note-taking card with a dark drop-shadow along the bottom edge, titled 'André's tennis lessons' in casual rounded display font. Inside is a 2-column form: field labels on the left, unboxed example 'Paul' and 5 bordered rectangular answer boxes with grey-shaded numbered squares (16–20) on the right (box 16 is blank; boxes 17–20 have printed dotted lines and surrounding units/words: '£ ... per hour', '... Street', '... pm', '... and T-shirt'). Handwritten blue ink answers fill boxes 16–20; all match the official key.",
+      "page_header": "PART 4 / QUESTIONS 16–20",
+      "sections": [
+        {
+          "part_label": "PART 4 — QUESTIONS 16–20 (Cambridge KET 6, Test 1, Listening)",
+          "skill_category": "Listening",
+          "instructions": "You will hear André telling a friend about his tennis lessons.\nListen and complete questions 16–20.\nYou will hear the conversation twice.",
+          "passage_title": "André's tennis lessons",
+          "passage_text": "André's tennis lessons\n\nTeacher's name: Paul\nDay: [16] [blank box]\nCost: [17] £ ........................ per hour\nAt tennis courts in: [18] ........................ Street\nStarting time: [19] ........................ pm\nWear: [20] ........................ and T-shirt",
+          "continuation": null,
+          "questions": [
+            {
+              "original_number": "16",
+              "type": "fill_blank",
+              "prompt": "Day: [blank box]",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Form row inside 'André's tennis lessons' note-taking card: left label 'Day:', right bordered blank box with grey square [16].",
+              "marked_in_image": "Wednesday (Wed) (handwritten in blue ink; matches official key)",
+              "correct_answer": "Wednesday",
+              "answer_confidence": "high",
+              "answer_verification_note": "Listening question (audio not included in image set); verified against official Cambridge KET 6 Test 1 Paper 2 Listening Part 4 answer key ('Wednesday' / 'Wednesdays' / 'Wed').",
+              "explanation_vi": "Bài nghe KET 6 Test 1 Part 4 (André kể với bạn về lớp học tennis): ngày học là thứ Tư ('Wednesday' / 'Wednesdays'). Lưu ý viết đúng chính tả chữ 'd' câm trong 'Wednesday'."
+            },
+            {
+              "original_number": "17",
+              "type": "fill_blank",
+              "prompt": "Cost: £ ........................ per hour",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Form row inside 'André's tennis lessons' note-taking card: left label 'Cost:', right bordered box with grey square [17] and text '£ ........................ per hour'.",
+              "marked_in_image": "12 (handwritten in blue ink on dotted line; matches official key)",
+              "correct_answer": "12",
+              "answer_confidence": "high",
+              "answer_verification_note": "Listening question (audio not included in image set); verified against official Cambridge KET 6 Test 1 Paper 2 Listening Part 4 answer key ('£12' -> '12').",
+              "explanation_vi": "Bài nghe KET 6 Test 1 Part 4: học phí lớp tennis của André là 12 bảng Anh mỗi giờ ('£12 per hour'). Vì ký hiệu '£' và 'per hour' đã in sẵn, chỉ cần điền '12'."
+            },
+            {
+              "original_number": "18",
+              "type": "fill_blank",
+              "prompt": "At tennis courts in: ........................ Street",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Form row inside 'André's tennis lessons' note-taking card: left label 'At tennis courts in:', right bordered box with grey square [18] and text '........................ Street'.",
+              "marked_in_image": "GERALD (handwritten in uppercase blue ink on dotted line; matches official key)",
+              "correct_answer": "Gerald",
+              "answer_confidence": "high",
+              "answer_verification_note": "Listening question (audio not included in image set); verified against official Cambridge KET 6 Test 1 Paper 2 Listening Part 4 answer key ('Gerald', spelled G-E-R-A-L-D in recording).",
+              "explanation_vi": "Bài nghe KET 6 Test 1 Part 4: sân tennis nằm trên phố Gerald Street (trong băng có đánh vần rõ tên riêng G-E-R-A-L-D). Đề đã có sẵn chữ 'Street', nên điền 'Gerald'."
+            },
+            {
+              "original_number": "19",
+              "type": "fill_blank",
+              "prompt": "Starting time: ........................ pm",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Form row inside 'André's tennis lessons' note-taking card: left label 'Starting time:', right bordered box with grey square [19] and text '........................ pm'.",
+              "marked_in_image": "6.15 (handwritten in blue ink on dotted line; matches official key)",
+              "correct_answer": "6.15",
+              "answer_confidence": "high",
+              "answer_verification_note": "Listening question (audio not included in image set); verified against official Cambridge KET 6 Test 1 Paper 2 Listening Part 4 answer key ('6.15' / '6:15' / 'six fifteen').",
+              "explanation_vi": "Bài nghe KET 6 Test 1 Part 4: buổi học bắt đầu lúc 6 giờ 15 phút tối ('quarter past six' / 'six fifteen'). Vì đề đã in sẵn 'pm', điền '6.15' (hoặc '6:15')."
+            },
+            {
+              "original_number": "20",
+              "type": "fill_blank",
+              "prompt": "Wear: ........................ and T-shirt",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Form row inside 'André's tennis lessons' note-taking card: left label 'Wear:', right bordered box with grey square [20] and text '........................ and T-shirt'.",
+              "marked_in_image": "shorts (handwritten in blue ink on dotted line; matches official key)",
+              "correct_answer": "shorts",
+              "answer_confidence": "high",
+              "answer_verification_note": "Listening question (audio not included in image set); verified against official Cambridge KET 6 Test 1 Paper 2 Listening Part 4 answer key ('short(s)').",
+              "explanation_vi": "Bài nghe KET 6 Test 1 Part 4: trang phục cần mặc khi học tennis là quần short và áo phông ('shorts and T-shirt'). Lưu ý 'shorts' luôn có 's' ở cuối."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 20,
+      "filename": "1797400652153_6703342410886711425_6703342410886711425_154f8f1c801e07c84994ce26a3eee888.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Photo of right-hand page of printed Cambridge Key English Test 6 (KET 6), Test 1, Paper 2: Listening, Part 3 (continuation of Questions 11–15 from facing left-hand page Image 21). Top-left running header shows italic 'Test 1'; far-left facing page margin shows 'Listening'. Two-column layout: bold question numbers (14, 15) with sentence stems on the left; three vertically stacked options (A, B, C, bold letters) on the right, each aligned with a printed empty square checkbox on the far right. Bottom two-thirds of the page is blank white space (with Part 4 'André's tennis lessons' bleeding faintly from the reverse side). Handwritten red ink ticks (✓) mark 14:B and 15:C inside the checkboxes (matching official key).",
+      "page_header": "Test 1",
+      "sections": [
+        {
+          "part_label": "PART 3 — QUESTIONS 11–15 (continued: Questions 14–15; Cambridge KET 6, Test 1, Listening)",
+          "skill_category": "Listening",
+          "instructions": "[Continued from previous book page (Image 21): Listen to Dawn talking about her trip to California. For questions 11–15, tick (✓) A, B or C. You will hear the conversation twice.]",
+          "passage_title": "Dawn's trip to California",
+          "passage_text": null,
+          "continuation": "continues_from_prev",
+          "questions": [
+            {
+              "original_number": "14",
+              "type": "mcq",
+              "prompt": "Dawn thought the concert was",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "not very good."
+                },
+                {
+                  "key": "B",
+                  "text": "too short."
+                },
+                {
+                  "key": "C",
+                  "text": "too noisy."
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "B (red ink tick inside square checkbox; matches official key)",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": "Listening question (audio not included in image set); verified against official Cambridge KET 6 Test 1 Paper 2 Listening Part 3 answer key and transcript ('it finished an hour early. That made me angry!').",
+              "explanation_vi": "Bài nghe KET 6 Test 1 Part 3 (chuyến đi California của Dawn): Dawn nói buổi hòa nhạc kết thúc sớm hơn tận một tiếng khiến cô tức giận ('it finished an hour early. That made me angry!'), đồng nghĩa với 'too short' (quá ngắn) -> chọn B."
+            },
+            {
+              "original_number": "15",
+              "type": "mcq",
+              "prompt": "Most of the time, Dawn was",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "on the beach."
+                },
+                {
+                  "key": "B",
+                  "text": "on a tour bus."
+                },
+                {
+                  "key": "C",
+                  "text": "in the shops."
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "C (red ink tick inside square checkbox; matches official key)",
+              "correct_answer": "C",
+              "answer_confidence": "high",
+              "answer_verification_note": "Listening question (audio not included in image set); verified against official Cambridge KET 6 Test 1 Paper 2 Listening Part 3 answer key and transcript ('I spent most days buying clothes.').",
+              "explanation_vi": "Bài nghe KET 6 Test 1 Part 3: Dawn kể rằng cô dành phần lớn các ngày để đi mua sắm quần áo ('I spent most days buying clothes.'), tương ứng với 'in the shops' (ở các cửa hàng) -> chọn C."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 21,
+      "filename": "1797400652178_6703342410886711425_6703342410886711425_bdd92417f7630c0ee90f44c00ba2c8f8.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Photo of left-hand page of printed Cambridge Key English Test 6 (KET 6), Test 1, Paper 2: Listening, Part 3 (first page of 2: Example 0 and Questions 11–13). Far-right facing page edge across the spine shows '14 Dawn...' and '15 Most...' (which is Image 20 — photos are in reverse page order). Top edge clips 'PART 3' and slightly clips the top of 'QUESTIONS 11–15'. Below the bold instructions block is Example 0 ('0 Dawn went to California' with A last week., B last month. [printed black tick ✓], C last year.), separated by a full-width horizontal divider rule. Below the rule is a 2-column layout for Questions 11–13: bold question numbers and sentence stems on the left; three vertically stacked options (A, B, C, bold letters) on the right, each aligned with a square checkbox. Handwritten red ink ticks (✓) mark 11:B, 12:A, 13:B inside the checkboxes (matching official key). Part 2 listening page bleeds faintly from reverse side.",
+      "page_header": "QUESTIONS 11–15 (top edge slightly clipped; PART 3 cropped above)",
+      "sections": [
+        {
+          "part_label": "PART 3 — QUESTIONS 11–15 (page 1 of 2: Questions 11–13; Cambridge KET 6, Test 1, Listening)",
+          "skill_category": "Listening",
+          "instructions": "Listen to Dawn talking about her trip to California.\nFor questions 11–15, tick (✓) A, B or C.\nYou will hear the conversation twice.\nExample:\n0  Dawn went to California  A last week.  B last month. [✓]  C last year.",
+          "passage_title": "Dawn's trip to California",
+          "passage_text": null,
+          "continuation": "continues_to_next",
+          "questions": [
+            {
+              "original_number": "11",
+              "type": "mcq",
+              "prompt": "Dawn booked the concert ticket",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "on the internet."
+                },
+                {
+                  "key": "B",
+                  "text": "over the phone."
+                },
+                {
+                  "key": "C",
+                  "text": "by post."
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "B (red ink tick inside square checkbox; matches official key)",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": "Listening question (audio not included in image set); verified against official Cambridge KET 6 Test 1 Paper 2 Listening Part 3 answer key and transcript ('My computer wasn't working, so I couldn't use the internet... so I called the ticket office and booked one that way.').",
+              "explanation_vi": "Bài nghe KET 6 Test 1 Part 3: Dawn nói máy tính bị hỏng nên không đặt qua mạng được, vì vậy cô đã gọi điện trực tiếp đến phòng vé để đặt ('called the ticket office and booked one that way'), đồng nghĩa với 'over the phone' (qua điện thoại) -> chọn B."
+            },
+            {
+              "original_number": "12",
+              "type": "mcq",
+              "prompt": "Dawn's plane ticket cost",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "£230."
+                },
+                {
+                  "key": "B",
+                  "text": "£300."
+                },
+                {
+                  "key": "C",
+                  "text": "£350."
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "A (red ink tick inside square checkbox; matches official key)",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": "Listening question (audio not included in image set); verified against official Cambridge KET 6 Test 1 Paper 2 Listening Part 3 answer key and transcript ('my student ticket was only two hundred and thirty pounds.').",
+              "explanation_vi": "Bài nghe KET 6 Test 1 Part 3: Dawn mua vé sinh viên với giá chỉ 230 bảng Anh ('my student ticket was only two hundred and thirty pounds'), tránh các mức giá nhiễu £300 và £350 -> chọn A."
+            },
+            {
+              "original_number": "13",
+              "type": "mcq",
+              "prompt": "Dawn stayed in",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a student hotel."
+                },
+                {
+                  "key": "B",
+                  "text": "a family friend's home."
+                },
+                {
+                  "key": "C",
+                  "text": "a campsite."
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "B (red ink tick inside square checkbox; matches official key)",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": "Listening question (audio not included in image set); verified against official Cambridge KET 6 Test 1 Paper 2 Listening Part 3 answer key and transcript ('My mother's old school friend let me use her apartment.').",
+              "explanation_vi": "Bài nghe KET 6 Test 1 Part 3: người bạn học cũ của mẹ Dawn cho cô ở nhờ căn hộ ('My mother's old school friend let me use her apartment.'), tương ứng với 'a family friend's home' (nhà của một người bạn của gia đình) -> chọn B."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

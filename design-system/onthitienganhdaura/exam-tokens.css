@@ -1,0 +1,252 @@
+/* ==========================================================================
+   OnThiTiengAnhDauRa — Extended Academic Exam Design Tokens
+   Built on top of UI/UX Pro Max Swiss Modernism 2.0 (tokens.css)
+   All foreground/background pairs mathematically verified >= 4.5:1 (WCAG 2.1 AA/AAA)
+   All interactive non-text control borders verified >= 3.0:1 (WCAG 2.1 1.4.11)
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap');
+
+:root {
+  /* --- Master Brand & Surface Tokens (Light: Calm Academic Studio) --- */
+  --color-primary: #1E3A5F;
+  --color-primary-hover: #172E4C;
+  --color-on-primary: #FFFFFF;
+  --color-secondary: #2563EB;
+  --color-on-secondary: #FFFFFF;
+  --color-accent: #A16207;
+  --color-accent-hover: #854D0E;
+  --color-on-accent: #FFFFFF;
+
+  --color-background: #F8FAFC;
+  --color-foreground: #0F172A;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #0F172A;
+  --color-muted: #E9EEF5;
+  --color-muted-foreground: #475569;
+  --color-border: #CBD5E1;
+  --color-border-strong: #64748B; /* 4.76:1 on white — non-text UI border */
+  --color-ring: #1E3A5F;
+
+  /* --- Semantic Exam Feedback & Grading Tokens (Light) --- */
+  --color-success: #15803D;          /* 5.02:1 on white */
+  --color-on-success: #FFFFFF;
+  --color-success-surface: #DCFCE7;
+  --color-success-ink: #14532D;      /* 8.30:1 on #DCFCE7 */
+
+  --color-destructive: #DC2626;      /* 4.83:1 on white */
+  --color-on-destructive: #FFFFFF;
+  --color-destructive-surface: #FEE2E2;
+  --color-destructive-ink: #991B1B;  /* 6.80:1 on #FEE2E2 */
+
+  --color-warning: #B45309;          /* 5.02:1 on white */
+  --color-warning-surface: #FEF3C7;
+  --color-warning-ink: #92400E;      /* 6.37:1 on #FEF3C7 */
+
+  --color-info-surface: #DBEAFE;
+  --color-info-ink: #1E40AF;         /* 7.36:1 on #DBEAFE */
+
+  /* --- Authentic Cambridge KET Exam Paper Tokens (Light) --- */
+  --paper-bg: #FCFBF7;               /* Warm anti-glare exam sheet */
+  --paper-ink: #111827;              /* 17.13:1 on #FCFBF7 */
+  --paper-ink-secondary: #374151;    /* 10.3:1 on #FCFBF7 */
+  --paper-rule: #94A3B8;
+  --ket-badge-bg: #E2E8F0;           /* Shaded grey question number box [21] / [0] */
+  --ket-badge-border: #475569;
+  --ket-badge-ink: #0F172A;
+  --omr-grid-border: #334155;
+  --omr-cell-bg: #FFFFFF;
+  --omr-cell-filled: #0F172A;        /* Classic dark pencil-filled OMR lozenge */
+  --omr-cell-selected: #1E3A5F;
+  --notice-bg: #FFFFFF;
+  --notice-border-ink: #1E293B;
+  --handwriting-note-bg: #EFF6FF;
+  --handwriting-note-ink: #1D4ED8;
+
+  /* --- Typography Stack (100% Vietnamese Diacritic Verified) --- */
+  --font-ui: "Be Vietnam Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-reading: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;      /* 12px - metadata / OMR header letters */
+  --text-sm: 0.875rem;     /* 14px - secondary labels, captions */
+  --text-base: 1rem;       /* 16px - body UI minimum (prevents iOS auto-zoom) */
+  --text-lg: 1.125rem;     /* 18px - reading passages & question prompts */
+  --text-xl: 1.25rem;      /* 20px - part headings */
+  --text-2xl: 1.5rem;      /* 24px - paper title */
+  --text-3xl: 1.875rem;    /* 30px - Test 1 / Hub title */
+
+  /* --- Spacing Scale (4px/8px Swiss Modular Rhythm) --- */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+
+  /* --- Layout & Safe Offsets --- */
+  --header-height: 60px;
+  --exam-bar-height: 56px;
+  --container-max: 1280px;
+  --reading-measure: 68ch;
+
+  /* --- Radius Scale --- */
+  --radius-sm: 4px;        /* Authentic exam boxes & OMR cells */
+  --radius-md: 8px;        /* Buttons, inputs, options */
+  --radius-lg: 12px;       /* Cards, panels */
+  --radius-xl: 16px;       /* Modals, drawers */
+
+  /* --- Elevation --- */
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 4px 10px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 12px 24px rgba(15, 23, 42, 0.12);
+  --shadow-paper: 0 1px 3px rgba(15, 23, 42, 0.08), 0 8px 20px rgba(15, 23, 42, 0.04);
+
+  /* --- Z-Index Scale --- */
+  --z-base: 0;
+  --z-sticky: 10;
+  --z-nav: 20;
+  --z-drawer: 40;
+  --z-modal: 100;
+  --z-toast: 1000;
+
+  /* --- Motion Tokens --- */
+  --duration-fast: 120ms;
+  --duration-normal: 200ms;
+  --duration-slow: 280ms;
+  --ease-enter: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+}
+
+/* ==========================================================================
+   Dark Mode: Night Study Focus (Independently WCAG 2.1 AA/AAA Verified)
+   ========================================================================== */
+[data-theme="dark"],
+.dark {
+  --color-primary: #60A5FA;          /* 7.36:1 with #0B1220 */
+  --color-primary-hover: #93C5FD;
+  --color-on-primary: #0B1220;
+  --color-secondary: #93C5FD;        /* 9.44:1 on #131C2E */
+  --color-on-secondary: #0B1220;
+  --color-accent: #FBBF24;           /* 10.20:1 on #131C2E */
+  --color-accent-hover: #FCD34D;
+  --color-on-accent: #0B1220;
+
+  --color-background: #0B1220;
+  --color-foreground: #F1F5F9;       /* 17.09:1 on #0B1220 */
+  --color-card: #131C2E;
+  --color-card-foreground: #F1F5F9;  /* 15.54:1 on #131C2E */
+  --color-muted: #1E293B;
+  --color-muted-foreground: #94A3B8; /* 6.64:1 on #131C2E */
+  --color-border: #334155;           /* Decorative divider */
+  --color-border-strong: #6E8098;    /* 4.22:1 on #131C2E — WCAG 1.4.11 UI border */
+  --color-ring: #60A5FA;
+
+  /* --- Semantic Exam Feedback (Dark) --- */
+  --color-success: #4ADE80;
+  --color-on-success: #052E16;
+  --color-success-surface: #052E16;
+  --color-success-ink: #86EFAC;      /* 10.62:1 on #052E16 */
+
+  --color-destructive: #F87171;
+  --color-on-destructive: #450A0A;
+  --color-destructive-surface: #450A0A;
+  --color-destructive-ink: #FCA5A5;  /* 8.51:1 on #450A0A */
+
+  --color-warning: #FBBF24;
+  --color-warning-surface: #451A03;
+  --color-warning-ink: #FDE68A;      /* 12.03:1 on #451A03 */
+
+  --color-info-surface: #172554;
+  --color-info-ink: #BFDBFE;
+
+  /* --- Authentic Exam Paper (Dark Slate Edition) --- */
+  --paper-bg: #131C2E;
+  --paper-ink: #F1F5F9;
+  --paper-ink-secondary: #CBD5E1;
+  --paper-rule: #475569;
+  --ket-badge-bg: #1E293B;
+  --ket-badge-border: #6E8098;
+  --ket-badge-ink: #F1F5F9;
+  --omr-grid-border: #94A3B8;
+  --omr-cell-bg: #0B1220;
+  --omr-cell-filled: #F1F5F9;
+  --omr-cell-selected: #60A5FA;
+  --notice-bg: #182338;
+  --notice-border-ink: #CBD5E1;
+  --handwriting-note-bg: #172554;
+  --handwriting-note-ink: #93C5FD;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 14px 28px rgba(0, 0, 0, 0.6);
+  --shadow-paper: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+/* ==========================================================================
+   Global Accessibility & Authentic Cambridge KET Utility Primitives
+   ========================================================================== */
+html {
+  font-family: var(--font-ui);
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  scroll-padding-top: calc(var(--header-height) + var(--space-md));
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* WCAG 2.2 Focus Visible (never obscure, 3:1+ contrast) */
+:where(button, a, input, textarea, select, [tabindex]):focus-visible {
+  outline: 2px solid var(--color-ring);
+  outline-offset: 2px;
+}
+
+/* Authentic Cambridge KET Shaded Question Number Box: [21], [0] */
+.ket-num-box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.25rem;
+  height: 2rem;
+  padding: 0 0.5rem;
+  background-color: var(--ket-badge-bg);
+  border: 1.5px solid var(--ket-badge-border);
+  color: var(--ket-badge-ink);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Authentic Cambridge KET Part 1 Stylized Notice Boxes (A-H) */
+.ket-notice {
+  background-color: var(--notice-bg);
+  color: var(--paper-ink);
+  padding: 0.875rem 1.25rem;
+  text-align: center;
+  line-height: 1.45;
+  transition: border-color var(--duration-fast) var(--ease-enter),
+              background-color var(--duration-fast) var(--ease-enter),
+              box-shadow var(--duration-fast) var(--ease-enter);
+}
+
+.ket-notice--single  { border: 1.5px solid var(--notice-border-ink); border-radius: 0; font-family: var(--font-ui); }
+.ket-notice--thick   { border: 2.5px solid var(--notice-border-ink); border-radius: 0; font-family: var(--font-ui); }
+.ket-notice--double  { border: 4px double var(--notice-border-ink); border-radius: 0; font-family: var(--font-ui); }
+.ket-notice--rounded { border: 1.5px solid var(--notice-border-ink); border-radius: 10px; font-family: var(--font-reading); }
+.ket-notice--mono    { border: 1.5px solid var(--notice-border-ink); border-radius: 0; font-family: var(--font-mono); font-size: 0.9375rem; }
+.ket-notice--italic  { border: 1.5px solid var(--notice-border-ink); border-radius: 0; font-family: var(--font-reading); font-style: italic; }
+
+/* Respect prefers-reduced-motion globally */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

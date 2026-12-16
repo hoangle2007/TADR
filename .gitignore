@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+web/node_modules/
+
+# Build outputs & local root dist mirrors (rebuilt via `npm run build` and CI)
+web/dist/
+/index.html
+/assets/
+/images/
+
+# Avoid duplicating the 34 raw source JPGs at root (canonical copy lives in web/public/images/)
+/*.jpg
+/*.jpeg
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/

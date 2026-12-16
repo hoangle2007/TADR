@@ -1,0 +1,729 @@
+{
+  "batch": 4,
+  "images": [
+    {
+      "image_index": 22,
+      "filename": "1797400652207_6703342410886711425_6703342410886711425_3be19e80f64bdad12daa1ae5ea59dbd5.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Printed Cambridge Key English Test (KET 6, Test 1) Paper 2 Listening, Part 2 (page 30, right-hand page with book spine on the left). Top 3 lines ('PART 2', 'QUESTIONS 6–10', and the opening 'Listen to ...' line) are cropped off at the top edge of the photo (their left edge is visible on the right margin of Image 23). Below the instructions is an 'Example:' section showing '0  David  [E]' with E printed in bold inside a square box, separated from the main matching grid by a full-width horizontal line. Below the line is a 2-column layout separated by a thin vertical divider: left column headed 'People' with numbered names 6–10 and square answer boxes (filled in red pen by student/teacher), right column headed 'Places' with lettered options A–H (option E is crossed out in red as used in the example; student wrote pencil Vietnamese glosses beside A 'ngân hàng', C 'lâu đài', D 'chợ', F 'công viên', G 'con sông', H 'hồ bơi'). Faint mirrored bleed-through from the back page shows Listening Part 3 (Questions 11–13 about Dawn's trip). Note: Images 24 -> 23 -> 22 are photographed in reverse numerical filename order relative to exam page order.",
+      "page_header": "PART 2 / QUESTIONS 6–10 [cropped at top edge; partially visible on Image 23 right margin]",
+      "sections": [
+        {
+          "part_label": "PART 2 (QUESTIONS 6–10)",
+          "skill_category": "Listening",
+          "instructions": "[Top line cropped: Listen to ...]\nWhere did they and their friends go to draw their pictures?\nFor questions 6–10, write a letter A–H next to each person.\nYou will hear the conversation twice.\n\nExample:\n0  David  [E]",
+          "passage_title": null,
+          "passage_text": "People (Example):\n0  David  [E]\n\nPlaces:\nA  bank\nB  café\nC  castle\nD  market\nE  museum\nF  park\nG  river\nH  swimming pool",
+          "continuation": null,
+          "questions": [
+            {
+              "original_number": "6",
+              "type": "matching",
+              "prompt": "Eva",
+              "options": [
+                { "key": "A", "text": "bank" },
+                { "key": "B", "text": "café" },
+                { "key": "C", "text": "castle" },
+                { "key": "D", "text": "market" },
+                { "key": "E", "text": "museum" },
+                { "key": "F", "text": "park" },
+                { "key": "G", "text": "river" },
+                { "key": "H", "text": "swimming pool" }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "D (handwritten in red pen inside square answer box; matches official Cambridge KET 6 Test 1 answer key)",
+              "correct_answer": "D",
+              "answer_confidence": "high",
+              "answer_verification_note": "Listening question (no audio on paper); verified against official Cambridge KET 6 Test 1 Listening Part 2 answer key and transcript (Eva went to the market to draw people buying vegetables). Matches red-pen mark 'D'.",
+              "explanation_vi": "Đáp án đúng là **D (market – chợ)**. Trong bài nghe Cambridge KET 6 Test 1 (Listening Part 2), Eva đã đi ra chợ để vẽ mọi người đang mua rau củ ('people buying vegetables'). Lưu ý: E (museum) đã dùng cho câu ví dụ 0 (David)."
+            },
+            {
+              "original_number": "7",
+              "type": "matching",
+              "prompt": "Luke",
+              "options": [
+                { "key": "A", "text": "bank" },
+                { "key": "B", "text": "café" },
+                { "key": "C", "text": "castle" },
+                { "key": "D", "text": "market" },
+                { "key": "E", "text": "museum" },
+                { "key": "F", "text": "park" },
+                { "key": "G", "text": "river" },
+                { "key": "H", "text": "swimming pool" }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "F (handwritten in red pen inside square answer box; matches official Cambridge KET 6 Test 1 answer key)",
+              "correct_answer": "F",
+              "answer_confidence": "high",
+              "answer_verification_note": "Listening question (no audio on paper); verified against official Cambridge KET 6 Test 1 Listening Part 2 answer key and transcript (Luke went to the park and drew people having a picnic). Matches red-pen mark 'F'.",
+              "explanation_vi": "Đáp án đúng là **F (park – công viên)**. Trong đoạn hội thoại gốc, Luke vẽ bức tranh mọi người đang đi dã ngoại ('having a picnic') trong công viên."
+            },
+            {
+              "original_number": "8",
+              "type": "matching",
+              "prompt": "Mary",
+              "options": [
+                { "key": "A", "text": "bank" },
+                { "key": "B", "text": "café" },
+                { "key": "C", "text": "castle" },
+                { "key": "D", "text": "market" },
+                { "key": "E", "text": "museum" },
+                { "key": "F", "text": "park" },
+                { "key": "G", "text": "river" },
+                { "key": "H", "text": "swimming pool" }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "H (handwritten in red pen inside square answer box; matches official Cambridge KET 6 Test 1 answer key)",
+              "correct_answer": "H",
+              "answer_confidence": "high",
+              "answer_verification_note": "Listening question (no audio on paper); verified against official Cambridge KET 6 Test 1 Listening Part 2 answer key and transcript (Mary went to the swimming pool and drew children having a swimming lesson). Matches red-pen mark 'H'.",
+              "explanation_vi": "Đáp án đúng là **H (swimming pool – hồ bơi)**. Trong bài nghe, Mary đã vẽ những đứa trẻ đang học bơi ('children having a swimming lesson') ở hồ bơi."
+            },
+            {
+              "original_number": "9",
+              "type": "matching",
+              "prompt": "Patrick",
+              "options": [
+                { "key": "A", "text": "bank" },
+                { "key": "B", "text": "café" },
+                { "key": "C", "text": "castle" },
+                { "key": "D", "text": "market" },
+                { "key": "E", "text": "museum" },
+                { "key": "F", "text": "park" },
+                { "key": "G", "text": "river" },
+                { "key": "H", "text": "swimming pool" }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "A (handwritten in red pen inside square answer box; matches official Cambridge KET 6 Test 1 answer key)",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": "Listening question (no audio on paper); verified against official Cambridge KET 6 Test 1 Listening Part 2 answer key and transcript (Patrick stopped at the bank to draw someone cleaning windows there). Matches red-pen mark 'A'.",
+              "explanation_vi": "Đáp án đúng là **A (bank – ngân hàng)**. Trong bài nghe, Patrick đã dừng lại trước ngân hàng để vẽ một người đang lau cửa kính ở đó."
+            },
+            {
+              "original_number": "10",
+              "type": "matching",
+              "prompt": "Cristina",
+              "options": [
+                { "key": "A", "text": "bank" },
+                { "key": "B", "text": "café" },
+                { "key": "C", "text": "castle" },
+                { "key": "D", "text": "market" },
+                { "key": "E", "text": "museum" },
+                { "key": "F", "text": "park" },
+                { "key": "G", "text": "river" },
+                { "key": "H", "text": "swimming pool" }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "B (handwritten in red pen inside square answer box; matches official Cambridge KET 6 Test 1 answer key)",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": "Listening question (no audio on paper); verified against official Cambridge KET 6 Test 1 Listening Part 2 answer key and transcript (Cristina sat at a table in a café drawing a waiter talking to a customer). Matches red-pen mark 'B'.",
+              "explanation_vi": "Đáp án đúng là **B (café – quán cà phê)**. Trong bài nghe, Cristina ngồi ở bàn trong quán cà phê và vẽ người phục vụ ('waiter') đang nói chuyện với khách hàng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 23,
+      "filename": "1797400652242_6703342410886711425_6703342410886711425_a2d97c38fbc51abb74d9ddbe6041ec62.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Printed Cambridge Key English Test (KET 6, Test 1) Paper 2 Listening, Part 1 continuation (page 29, left-hand page; continues from Questions 1–2 on Image 24). Contains 3 picture-based multiple-choice questions (Questions 3, 4, 5) stacked vertically. Each question has a single-line prompt above 3 side-by-side black-and-white rectangular line-drawing panels, with a small square checkbox centered under each panel (no A/B/C letters printed beside checkboxes; left-to-right represents A, B, C). Question number '3' at the top-left is cropped out and the top edge of 'What' is slightly clipped. Red pen checkmarks appear inside the correct checkboxes. On the right edge across the spine, the left margin of the facing page (Image 22, PART 2 QUESTIONS 6–10) is partially visible.",
+      "page_header": null,
+      "sections": [
+        {
+          "part_label": "PART 1 (QUESTIONS 3–5)",
+          "skill_category": "Listening",
+          "instructions": null,
+          "passage_title": null,
+          "passage_text": null,
+          "continuation": "continues_from_prev",
+          "questions": [
+            {
+              "original_number": "3",
+              "type": "mcq",
+              "prompt": "What will the boy do this evening?",
+              "options": [
+                { "key": "A", "text": "[Picture A] Playing in a band (two boys playing electric guitars and one person playing drums)" },
+                { "key": "B", "text": "[Picture B] Watching a football match from the sideline" },
+                { "key": "C", "text": "[Picture C] Washing a car with a bucket and soapy sponge" }
+              ],
+              "has_visual_figure": true,
+              "figure_description": "Three side-by-side black-and-white rectangular illustrations with square checkboxes underneath (no A/B/C labels printed): Left (A) shows a three-piece band (two boys with electric guitars, one seated on a stool, and a drummer at a drum kit behind them); Middle (B) shows a boy seen from behind standing at the edge of a field watching three players play football/soccer toward a goal; Right (C) shows a boy washing the soapy hood of a car with a bucket on the ground beside it.",
+              "marked_in_image": "B (red pen checkmark inside middle checkbox; matches official Cambridge KET 6 Test 1 answer key)",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": "Question number '3' is cropped off at top-left edge; verified as Question 3 of Cambridge KET 6 Test 1 Listening Part 1. Official audio transcript confirms the boy will go and watch Matthew play football this evening (washing the car is at the weekend, guitar practice is tomorrow). Matches red checkmark in middle box (B).",
+              "explanation_vi": "Đáp án đúng là **B (đi xem đá bóng)**. Trong bài nghe KET 6 Test 1, cậu bé nói với mẹ rằng tối nay cậu sẽ đi xem Matthew đá bóng ('watch Matthew play'). Đáp án gây nhiễu: rửa xe (C) là vào cuối tuần, còn tập đàn guitar (A) là vào ngày mai."
+            },
+            {
+              "original_number": "4",
+              "type": "mcq",
+              "prompt": "What animals did they see on their holiday?",
+              "options": [
+                { "key": "A", "text": "[Picture A] Two elephants on a grassy plain with trees" },
+                { "key": "B", "text": "[Picture B] Two male lions on a grassy plain with trees" },
+                { "key": "C", "text": "[Picture C] Two monkeys/chimpanzees sitting on tree branches" }
+              ],
+              "has_visual_figure": true,
+              "figure_description": "Three side-by-side black-and-white rectangular illustrations with square checkboxes underneath (no A/B/C labels printed): Left (A) shows two elephants walking on savanna grass with acacia trees and hills; Middle (B) shows two male lions with manes on savanna grass with an acacia tree; Right (C) shows two monkeys/chimpanzees perched in the branches of a leafy tree.",
+              "marked_in_image": "C (red pen checkmark inside right checkbox; matches official Cambridge KET 6 Test 1 answer key)",
+              "correct_answer": "C",
+              "answer_confidence": "high",
+              "answer_verification_note": "Listening question (no audio on paper); verified against official Cambridge KET 6 Test 1 Listening Part 1 transcript (Woman says they saw lots of monkeys in Kenya, weren't lucky with lions, and didn't see elephants this time). Matches red checkmark in right box (C).",
+              "explanation_vi": "Đáp án đúng là **C (monkeys – khỉ)**. Trong bài nghe, người phụ nữ kể rằng họ đã thấy rất nhiều khỉ ở Kenya ('Lots of them!'), nhưng không may mắn gặp sư tử (B) và lần này cũng chưa thấy voi (A)."
+            },
+            {
+              "original_number": "5",
+              "type": "mcq",
+              "prompt": "What does the man want to buy?",
+              "options": [
+                { "key": "A", "text": "[Picture A] A long-sleeve collared button-up shirt with chest pocket" },
+                { "key": "B", "text": "[Picture B] A dark tailored jacket / blazer" },
+                { "key": "C", "text": "[Picture C] A long-sleeve crew-neck knitted sweater / jumper" }
+              ],
+              "has_visual_figure": true,
+              "figure_description": "Three side-by-side black-and-white rectangular illustrations with square checkboxes underneath (no A/B/C labels printed): Left (A) shows a light collared long-sleeve button-up shirt with a chest pocket; Middle (B) shows a dark patterned blazer/jacket with lapels and front pockets; Right (C) shows a medium-grey long-sleeve round-neck knitted sweater/jumper.",
+              "marked_in_image": "C (red pen checkmark inside right checkbox; matches official Cambridge KET 6 Test 1 answer key)",
+              "correct_answer": "C",
+              "answer_confidence": "high",
+              "answer_verification_note": "Listening question (no audio on paper); verified against official Cambridge KET 6 Test 1 Listening Part 1 transcript (Man says he already has lots of shirts and needs something warm — a sweater — to wear under his jacket). In this printed booklet, the sweater is the 3rd picture (C), matching the red checkmark.",
+              "explanation_vi": "Đáp án đúng là **C (sweater/jumper – áo len)**. Trong bài nghe, người đàn ông nói mình đã có rất nhiều áo sơ mi rồi (loại A) và cần mua thứ gì đó ấm áp để mặc bên trong chiếc áo khoác (jacket – loại B), tức là một chiếc áo len (C)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 24,
+      "filename": "1797400652271_6703342410886711425_6703342410886711425_0eabfc527bdba0ef7cbded30099c0b93.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Printed Cambridge Key English Test (KET 6, Test 1) Paper 2 Listening, Part 1 first page (page number '28' printed at bottom-left; spine on the left). Top title/instructions ('Listening / PART 1 / QUESTIONS 1–5 / You will hear five short conversations... For questions 1–5, put a tick (✓) under the right answer.') and the Example 0 question prompt ('0 How many people were at the meeting?') are cropped off above the top edge of the photo. The three boxes of Example 0 ('3', '13', '30') are visible at the top with a printed black checkmark inside the checkbox under '30', followed by a full-width horizontal divider line. Below the divider are Questions 1 and 2, each with a question stem above 3 side-by-side black-and-white line drawings and centered square checkboxes (no printed A/B/C letters; left-to-right corresponds to A, B, C). Red pen checkmarks mark the answers. Continues to Questions 3–5 on Image 23.",
+      "page_header": "28",
+      "sections": [
+        {
+          "part_label": "PART 1 (QUESTIONS 1–2)",
+          "skill_category": "Listening",
+          "instructions": "[Top header & Example 0 prompt cropped at top edge]\nExample 0 visible boxes: [3] ☐  |  [13] ☐  |  [30] ☑",
+          "passage_title": null,
+          "passage_text": null,
+          "continuation": "continues_to_next",
+          "questions": [
+            {
+              "original_number": "1",
+              "type": "mcq",
+              "prompt": "What must the man turn off?",
+              "options": [
+                { "key": "A", "text": "[Picture A] A television on a TV stand/cabinet" },
+                { "key": "B", "text": "[Picture B] A portable radio / cassette boombox with antenna" },
+                { "key": "C", "text": "[Picture C] A hanging three-lamp ceiling light / chandelier" }
+              ],
+              "has_visual_figure": true,
+              "figure_description": "Three side-by-side black-and-white rectangular illustrations with square checkboxes underneath (no A/B/C labels printed): Left (A) shows a CRT television sitting on a shelved TV cabinet; Middle (B) shows a portable radio/cassette boombox with two round speakers and an extended antenna; Right (C) shows a ceiling light fixture with three curved arms and shades.",
+              "marked_in_image": "A (red pen checkmark inside left checkbox; tiny faint pencil mark inside middle checkbox; matches official Cambridge KET 6 Test 1 answer key)",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": "Listening question (no audio on paper); verified against official Cambridge KET 6 Test 1 Listening Part 1 transcript (Man thinks he hears the radio, woman says 'That's the television. I was watching the news. Can you go and turn it off?'). In this booklet, the television is the 1st picture (A), matching the red checkmark.",
+              "explanation_vi": "Đáp án đúng là **A (television – TV)**. Trong bài nghe, người đàn ông tưởng đó là tiếng đài radio (B), nhưng người phụ nữ sửa lại: 'Đó là TV đấy, em vừa xem tin tức. Anh đi tắt nó giùm em nhé' ('Can you go and turn it off?')."
+            },
+            {
+              "original_number": "2",
+              "type": "mcq",
+              "prompt": "Where's the girl's pen?",
+              "options": [
+                { "key": "A", "text": "[Picture A] On top of a small rectangular table" },
+                { "key": "B", "text": "[Picture B] Inside an open school bag / satchel" },
+                { "key": "C", "text": "[Picture C] On a shelf next to a corded landline telephone" }
+              ],
+              "has_visual_figure": true,
+              "figure_description": "Three side-by-side black-and-white rectangular illustrations with square checkboxes underneath (no A/B/C labels printed): Left (A) shows a pen lying on a four-legged rectangular wooden table with a drawer; Middle (B) shows a pen peeking out from inside an open buckled satchel/bag; Right (C) shows a pen lying right in front of a push-button corded landline telephone on a shelf next to a wall.",
+              "marked_in_image": "C (red pen checkmark inside right checkbox; matches official Cambridge KET 6 Test 1 answer key)",
+              "correct_answer": "C",
+              "answer_confidence": "high",
+              "answer_verification_note": "Listening question (no audio on paper); verified against official Cambridge KET 6 Test 1 Listening Part 1 transcript (Boy initially thinks he left it on the table, then remembers 'Oh, I know, it's by the phone - I used it again to take a message'). Matches red checkmark in right box (C).",
+              "explanation_vi": "Đáp án đúng là **C (by the phone – cạnh điện thoại)**. Trong bài nghe, cậu bạn ban đầu nghĩ mình để bút trên bàn (A), nhưng sau đó nhớ ra là mình đã dùng lại nó để ghi lời nhắn và để ngay bên cạnh điện thoại ('it's by the phone')."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 25,
+      "filename": "1797400652298_6703342410886711425_6703342410886711425_d74c91fdbe4ee92b2dd4469eaba3e294.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Printed Cambridge Key English Test (KET 6, Test 1) Paper 1 Reading and Writing, Part 8 (Information Transfer, Questions 51–55; right-hand page with spine on left). The top heading and instructions ('PART 8 / QUESTIONS 51–55 / Read the cinema advertisement and the email. Fill in the information in Anna's notes...') are cropped above the top horizontal rule. Upper half has two side-by-side framed boxes: left box is a cinema advertisement ('Cinemax Cinema') with a subtly curved top header line and student blue-pen underline under 'after 6 pm'; right box is an email layout with shaded grey From/To header bars and yellow-green highlighter over key clues ('I don't want to see Blue Juice' tagged 'C51', 'Shall we go at the later time?' tagged 'C53', 'café' tagged 'C55' in red pen). Lower half is a large rectangular notes card ('Anna's notes / Cinema visit') with pre-filled example 'Name of cinema: Cinemax' and 5 structured answer rows numbered 51–55 in shaded grey left cells. Critically, box 53 has 'pm' pre-printed at its right end, and box 54 has '£' pre-printed at its left end. All 5 blanks are filled in neat blue handwriting. Faint bleed-through from the back page shows a handwritten Part 9 email ('Hi Sam, Please come to my house...').",
+      "page_header": "PART 8 / QUESTIONS 51–55 [cropped above top divider line]",
+      "sections": [
+        {
+          "part_label": "PART 8 (QUESTIONS 51–55)",
+          "skill_category": "Reading Comprehension",
+          "instructions": "[Cropped at top edge: PART 8 / QUESTIONS 51–55 — Read the cinema advertisement and the email. Fill in the information in Anna's notes.]",
+          "passage_title": "Cinemax Cinema & Email (From: Jed / To: Anna)",
+          "passage_text": "[LEFT BOX — CINEMA ADVERTISEMENT]\n**Cinemax Cinema**\n**Monday 8 – Sunday 14 June**\n\n**BLUE JUICE**\n4.30 pm | 7.15 pm | 8.30 pm\n\n**Moon Race**\n3.45 pm | 8.45 pm\n\nTickets: £4.75\n£5.50 for films <u>after 6 pm</u>\n\n[RIGHT BOX — EMAIL]\n**From:** Jed\n**To:** Anna\n\nCan you book our tickets? I'm working Friday evening but can go on Saturday. I don't want to see Blue Juice – I think the other film is better. Shall we go at the later time? Then we can eat before it starts. I'll wait for you in the café opposite at 7.30.\n\n[BOTTOM BOX — NOTES FORM HEADER]\n**Anna's notes**\nCinema visit\n\nName of cinema: Cinemax",
+          "continuation": null,
+          "questions": [
+            {
+              "original_number": "51",
+              "type": "fill_blank",
+              "prompt": "Name of film: [51] ______",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Structured form row inside 'Anna's notes – Cinema visit' box paired with the 'Cinemax Cinema' advertisement box (listing 'BLUE JUICE' and 'Moon Race') and email box from Jed to Anna.",
+              "marked_in_image": "Moon Race (handwritten in blue pen inside box 51; student highlighted 'I don't want to see Blue Juice' with red label 'C51')",
+              "correct_answer": "Moon Race",
+              "answer_confidence": "high",
+              "answer_verification_note": "Directly verified from cinema ad (2 films: BLUE JUICE and Moon Race) and Jed's email ('I don't want to see Blue Juice – I think the other film is better.').",
+              "explanation_vi": "Đáp án là **Moon Race**. Trong email, Jed viết: 'I don't want to see Blue Juice – I think the other film is better' (Mình không muốn xem Blue Juice – mình nghĩ bộ phim kia hay hơn). Nhìn vào lịch chiếu rạp Cinemax Cinema, bộ phim còn lại chính là **Moon Race**."
+            },
+            {
+              "original_number": "52",
+              "type": "fill_blank",
+              "prompt": "Day: [52] ______",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Structured form row 52 ('Day:') inside 'Anna's notes – Cinema visit' box paired with the cinema advertisement ('Monday 8 – Sunday 14 June') and email box from Jed to Anna.",
+              "marked_in_image": "Saturday (handwritten in blue pen inside box 52)",
+              "correct_answer": "Saturday",
+              "answer_confidence": "high",
+              "answer_verification_note": "Directly verified from Jed's email: 'I'm working Friday evening but can go on Saturday.' (Official KET key also accepts 'Sat' or 'Saturday 13 June' / '13 June'.)",
+              "explanation_vi": "Đáp án là **Saturday** (cũng có thể ghi *Saturday 13 June* theo lịch tuần Monday 8 – Sunday 14 June). Trong email, Jed nói: 'I'm working Friday evening but can go on Saturday' (Tối thứ Sáu mình bận làm nhưng có thể đi vào thứ Bảy)."
+            },
+            {
+              "original_number": "53",
+              "type": "fill_blank",
+              "prompt": "Start time: [53] ______ pm",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Structured form row 53 ('Start time:') inside 'Anna's notes – Cinema visit' box. The suffix 'pm' is pre-printed near the right end inside the answer box.",
+              "marked_in_image": "8.45 (handwritten in blue pen inside box 53 before the printed 'pm'; student highlighted 'Shall we go at the later time?' with red label 'C53')",
+              "correct_answer": "8.45",
+              "answer_confidence": "high",
+              "answer_verification_note": "Directly verified: Moon Race showtimes are '3.45 pm | 8.45 pm'; Jed asks 'Shall we go at the later time?'. Since 'pm' is already printed inside box 53, write '8.45' (or '8:45').",
+              "explanation_vi": "Đáp án là **8.45** (hoặc *8:45*; lưu ý chữ **pm** đã được in sẵn trong khung). Phim Moon Race có 2 suất chiếu là 3.45 pm và 8.45 pm; Jed đề xuất: 'Shall we go at the later time?' (Chúng ta đi suất muộn hơn nhé?), nên giờ bắt đầu là **8.45 pm** (7.30 là giờ hẹn ăn trước khi chiếu)."
+            },
+            {
+              "original_number": "54",
+              "type": "fill_blank",
+              "prompt": "Cost per person: [54] £ ______",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Structured form row 54 ('Cost per person:') inside 'Anna's notes – Cinema visit' box. The currency symbol '£' is pre-printed at the left side inside the answer box.",
+              "marked_in_image": "5.50 (handwritten in blue pen inside box 54 after the printed '£'; student underlined 'after 6 pm' in the cinema ad)",
+              "correct_answer": "5.50",
+              "answer_confidence": "high",
+              "answer_verification_note": "Directly verified: Showtime is 8.45 pm (after 6 pm), and the cinema ad states '£5.50 for films after 6 pm'. Since '£' is already printed inside box 54, write '5.50'.",
+              "explanation_vi": "Đáp án là **5.50** (ký hiệu **£** đã in sẵn trong khung). Vì suất chiếu 8.45 pm diễn ra sau 6 giờ tối, áp dụng mức giá trong tờ quảng cáo: '£5.50 for films after 6 pm' (£5.50 cho các suất chiếu sau 6 giờ tối)."
+            },
+            {
+              "original_number": "55",
+              "type": "fill_blank",
+              "prompt": "Place to meet Jed: [55] ______",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Structured form row 55 ('Place to meet Jed:') inside 'Anna's notes – Cinema visit' box.",
+              "marked_in_image": "café (handwritten in blue pen inside box 55; student highlighted 'café' in the email with red label 'C55')",
+              "correct_answer": "café",
+              "answer_confidence": "high",
+              "answer_verification_note": "Directly verified from Jed's email: \"I'll wait for you in the café opposite at 7.30.\" (Official KET key accepts 'café' / 'cafe' / '(the) café opposite'.)",
+              "explanation_vi": "Đáp án là **café** (hoặc *cafe* / *the café opposite*). Câu cuối email Jed viết: \"I'll wait for you in the café opposite at 7.30.\" (Mình sẽ đợi bạn ở quán cà phê đối diện lúc 7 giờ 30)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 26,
+      "filename": "1797400652328_6703342410886711425_6703342410886711425_259e61e56b9a9263b26f4384b10e1b88.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "IMAGE ORIENTATION: Photographed rotated 90 degrees clockwise (text runs vertically top-to-bottom; rotate 90 degrees counter-clockwise to read upright). Printed Cambridge Key English Test (KET 6, Test 1) Paper 1 Reading and Writing, Part 7 (Open Cloze, Questions 41–50; left-hand page facing Part 8 on Image 25, whose edge 'Fill... / For...' peeks out at the bottom-right corner). Top lines ('PART 7 / QUESTIONS 41–50 / Complete the letter. Write ONE...') are clipped off along the right edge of the photo, leaving '...word for each space.' and 'For questions 41–50, write the words on your answer sheet.' Below is the 'Example: [0 | f o r]' box and a horizontal divider line. The main body is a double-bordered framed letter ('Dear Giulia, ... Love, Sunniya') with dotted lines numbered (0) and (41)–(50). Every blank has neat blue handwritten answers including slash-separated alternatives ('this / that', 'so / very', 'my / our', 'never / not'), indicating student copied teacher/official answer-key options.",
+      "page_header": "PART 7 / QUESTIONS 41–50 [top lines clipped at right edge of rotated photo]",
+      "sections": [
+        {
+          "part_label": "PART 7 (QUESTIONS 41–50)",
+          "skill_category": "Cloze Test",
+          "instructions": "[Clipped: Complete the letter. Write ONE] word for each space.\nFor questions 41–50, write the words on your answer sheet.\n\nExample: [0 | f o r]",
+          "passage_title": null,
+          "passage_text": "Dear Giulia,\n\nThank you (0) ...... the lovely birthday present. I already had some CDs by the same singer but I didn't have (41) ...... one. I like it (42) ...... much.\n\nI (43) ...... a lovely time on my birthday. My parents took me (44) ...... a Japanese restaurant for lunch. The food was excellent and (45) ...... all enjoyed it. (46) ...... were some famous actors sitting near to (47) ...... table. I asked (48) ...... to write their names on my menu. They wrote: 'To Sunniya with love on your birthday'. It was (49) ...... great day. I'll (50) ...... forget meeting them.\n\nLove,\n\nSunniya",
+          "continuation": null,
+          "questions": [
+            {
+              "original_number": "41",
+              "type": "cloze",
+              "prompt": "I already had some CDs by the same singer but I didn't have (41) ______ one.",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "this / that (handwritten in blue pen on blank 41; looks like official key / teacher correction)",
+              "correct_answer": "this / that",
+              "answer_confidence": "high",
+              "answer_verification_note": "Both 'this' and 'that' are standard accepted answers in Cambridge KET 6 Test 1 Part 7 ('this one' / 'that one' referring to the specific birthday-present CD).",
+              "explanation_vi": "Đáp án là **this** hoặc **that**. Trước danh từ đại diện số ít 'one' (chỉ chiếc đĩa CD quà sinh nhật), ta dùng từ hạn định chỉ định số ít **this/that**: 'I didn't have this/that one' (mình chưa có chiếc đĩa này/đó)."
+            },
+            {
+              "original_number": "42",
+              "type": "cloze",
+              "prompt": "I like it (42) ______ much.",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "so / very (handwritten in blue pen on blank 42; looks like official key / teacher correction)",
+              "correct_answer": "very / so",
+              "answer_confidence": "high",
+              "answer_verification_note": "Both 'very' and 'so' are accepted in Cambridge KET 6 Test 1 Part 7 ('like it very much' / 'like it so much').",
+              "explanation_vi": "Đáp án là **very** hoặc **so**. Cụm cố định bày tỏ sự yêu thích: **like something very much / so much** (thích cái gì đó rất nhiều)."
+            },
+            {
+              "original_number": "43",
+              "type": "cloze",
+              "prompt": "I (43) ______ a lovely time on my birthday.",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "had (handwritten in blue pen on blank 43; matches official key)",
+              "correct_answer": "had",
+              "answer_confidence": "high",
+              "answer_verification_note": "Collocation 'have a lovely time' in simple past tense ('on my birthday' -> past event).",
+              "explanation_vi": "Đáp án là **had**. Cụm từ cố định **have a lovely time** (có một khoảng thời gian tuyệt vời), chia ở thì quá khứ đơn vì đang kể lại ngày sinh nhật đã qua -> **had**."
+            },
+            {
+              "original_number": "44",
+              "type": "cloze",
+              "prompt": "My parents took me (44) ______ a Japanese restaurant for lunch.",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "to (handwritten in blue pen on blank 44; matches official key)",
+              "correct_answer": "to",
+              "answer_confidence": "high",
+              "answer_verification_note": "Fixed verb + preposition pattern: 'take someone to a place'.",
+              "explanation_vi": "Đáp án là **to**. Cấu trúc **take somebody to somewhere** (đưa ai đó đến địa điểm nào đó): 'My parents took me to a Japanese restaurant' (Bố mẹ đưa mình đến một nhà hàng Nhật)."
+            },
+            {
+              "original_number": "45",
+              "type": "cloze",
+              "prompt": "The food was excellent and (45) ______ all enjoyed it.",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "we (handwritten in blue pen on blank 45; matches official key)",
+              "correct_answer": "we",
+              "answer_confidence": "high",
+              "answer_verification_note": "Subject pronoun referring to Sunniya and her parents ('we all enjoyed it').",
+              "explanation_vi": "Đáp án là **we**. Cần đại từ nhân xưng làm chủ ngữ chỉ cả Sunniya và bố mẹ bạn ấy: **we all enjoyed it** (tất cả chúng mình đều rất thích món ăn)."
+            },
+            {
+              "original_number": "46",
+              "type": "cloze",
+              "prompt": "(46) ______ were some famous actors sitting near to (47) ______ table.",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "There (handwritten in blue pen on blank 46; matches official key)",
+              "correct_answer": "There",
+              "answer_confidence": "high",
+              "answer_verification_note": "Existential structure 'There were + plural noun' at the start of a sentence.",
+              "explanation_vi": "Đáp án là **There**. Cấu trúc tồn tại ở thì quá khứ số nhiều **There were + danh từ số nhiều** (Có vài diễn viên nổi tiếng đang ngồi gần bàn...)."
+            },
+            {
+              "original_number": "47",
+              "type": "cloze",
+              "prompt": "(46) ______ were some famous actors sitting near to (47) ______ table.",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "my / our (handwritten in blue pen on blank 47; looks like official key / teacher correction)",
+              "correct_answer": "our / my / the",
+              "answer_confidence": "high",
+              "answer_verification_note": "Official Cambridge KET 6 Test 1 key accepts 'our', 'my', or 'the' ('our' is the most natural given she dined with her parents).",
+              "explanation_vi": "Đáp án là **our** (hoặc **my** / **the**). Cần tính từ sở hữu đứng trước danh từ 'table' để chỉ chiếc bàn nơi cả gia đình Sunniya đang ngồi ('near to our/my table')."
+            },
+            {
+              "original_number": "48",
+              "type": "cloze",
+              "prompt": "I asked (48) ______ to write their names on my menu.",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "them (handwritten in blue pen on blank 48; matches official key)",
+              "correct_answer": "them",
+              "answer_confidence": "high",
+              "answer_verification_note": "Object pronoun referring to 'some famous actors' ('ask someone to do something').",
+              "explanation_vi": "Đáp án là **them**. Cấu trúc **ask somebody to do something** (nhờ ai làm gì). Đại từ tân ngữ thay thế cho 'some famous actors' (số nhiều) là **them**."
+            },
+            {
+              "original_number": "49",
+              "type": "cloze",
+              "prompt": "It was (49) ______ great day.",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "a (handwritten in blue pen on blank 49; matches official key)",
+              "correct_answer": "a",
+              "answer_confidence": "high",
+              "answer_verification_note": "Indefinite article 'a' before singular countable noun phrase 'great day' starting with consonant sound /g/.",
+              "explanation_vi": "Đáp án là **a**. Trước cụm danh từ đếm được số ít 'great day' (bắt đầu bằng phụ âm /g/), bắt buộc dùng mạo từ bất định **a**: 'It was a great day' (Đó là một ngày tuyệt vời)."
+            },
+            {
+              "original_number": "50",
+              "type": "cloze",
+              "prompt": "I'll (50) ______ forget meeting them.",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "never / not (handwritten in blue pen on blank 50; looks like official key / teacher correction)",
+              "correct_answer": "never / not",
+              "answer_confidence": "high",
+              "answer_verification_note": "Official Cambridge KET 6 Test 1 key accepts both 'never' and 'not' ('I'll never/not forget meeting them').",
+              "explanation_vi": "Đáp án là **never** hoặc **not**. Cụm tự nhiên dùng để nhấn mạnh kỷ niệm khó quên: **I'll never forget + V-ing** (Mình sẽ không bao giờ quên lần gặp họ)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 27,
+      "filename": "1797400652354_6703342410886711425_6703342410886711425_9ffd3b9fe964ae206c2e99d10d3c0f76.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Printed Cambridge Key English Test (KET 6, Test 1) Paper 1 Reading and Writing, Part 6 (Word Completion, Questions 36–40; right-hand page with spine on left). Left edge shows the Answer box ('B C' with C shaded) from the facing Part 5 page (Image 28). Top heading 'PART 6' is very slightly clipped along the top edge, followed by 'QUESTIONS 36–40', 4 lines of instructions, and the Example row ('0  Breakfast, lunch and dinner are all examples of this.  m _ _ _') with right-aligned 'Answer: [0 | m e a l]' box above a full-width horizontal divider. Questions 36–40 are arranged in two aligned columns: numbered definition on the left, bold first letter + individual letter underscores on the right. Student filled all 5 words neatly in blue pen.",
+      "page_header": "PART 6 / QUESTIONS 36–40",
+      "sections": [
+        {
+          "part_label": "PART 6 (QUESTIONS 36–40)",
+          "skill_category": "Vocabulary & Grammar",
+          "instructions": "Read the descriptions of some things you can find in a kitchen.\nWhat is the word for each one?\nThe first letter is already there. There is one space for each other letter in the word.\nFor questions 36–40, write the words on your answer sheet.\n\nExample:\n0  Breakfast, lunch and dinner are all examples of this.  m _ _ _\nAnswer: [0 | m e a l]",
+          "passage_title": null,
+          "passage_text": null,
+          "continuation": null,
+          "questions": [
+            {
+              "original_number": "36",
+              "type": "fill_blank",
+              "prompt": "This keeps food and drink cold. f _ _ _ _ _",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "fridge (handwritten 'r i d g e' in blue pen on the 5 blanks after printed 'f')",
+              "correct_answer": "fridge",
+              "answer_confidence": "high",
+              "answer_verification_note": "6-letter word starting with 'f' (f + 5 spaces) matching definition 'keeps food and drink cold' -> fridge.",
+              "explanation_vi": "Đáp án là **fridge** (tủ lạnh — 6 chữ cái, bắt đầu bằng *f*). Nghĩa mô tả: 'Thứ này giữ cho đồ ăn và thức uống luôn lạnh'."
+            },
+            {
+              "original_number": "37",
+              "type": "fill_blank",
+              "prompt": "You use this to cut things. k _ _ _ _",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "knife (handwritten 'n i f e' in blue pen on the 4 blanks after printed 'k')",
+              "correct_answer": "knife",
+              "answer_confidence": "high",
+              "answer_verification_note": "5-letter word starting with 'k' (k + 4 spaces) matching definition 'use this to cut things' -> knife.",
+              "explanation_vi": "Đáp án là **knife** (con dao — 5 chữ cái, bắt đầu bằng *k*, âm *k* câm). Nghĩa mô tả: 'Bạn dùng thứ này để cắt đồ vật'."
+            },
+            {
+              "original_number": "38",
+              "type": "fill_blank",
+              "prompt": "You do this to water to make it hot enough for a cup of coffee. b _ _ _",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "boil (handwritten 'o i l' in blue pen on the 3 blanks after printed 'b')",
+              "correct_answer": "boil",
+              "answer_confidence": "high",
+              "answer_verification_note": "4-letter verb starting with 'b' (b + 3 spaces) matching definition 'do this to water to make it hot enough for a cup of coffee' -> boil.",
+              "explanation_vi": "Đáp án là **boil** (đun sôi — động từ 4 chữ cái, bắt đầu bằng *b*). Nghĩa mô tả: 'Bạn làm việc này với nước để nó đủ nóng pha một tách cà phê'."
+            },
+            {
+              "original_number": "39",
+              "type": "fill_blank",
+              "prompt": "Some people put this in their drinks to make them sweet. s _ _ _ _",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "sugar (handwritten 'u g a r' in blue pen on the 4 blanks after printed 's')",
+              "correct_answer": "sugar",
+              "answer_confidence": "high",
+              "answer_verification_note": "5-letter noun starting with 's' (s + 4 spaces) matching definition 'put this in their drinks to make them sweet' -> sugar.",
+              "explanation_vi": "Đáp án là **sugar** (đường — 5 chữ cái, bắt đầu bằng *s*). Nghĩa mô tả: 'Một số người cho thứ này vào đồ uống để làm cho chúng ngọt'."
+            },
+            {
+              "original_number": "40",
+              "type": "fill_blank",
+              "prompt": "You can make chips with this vegetable. p _ _ _ _ _",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "potato (handwritten 'o t a t o' in blue pen on the 5 blanks after printed 'p')",
+              "correct_answer": "potato",
+              "answer_confidence": "high",
+              "answer_verification_note": "6-letter noun starting with 'p' (p + 5 spaces) matching definition 'make chips with this vegetable' -> potato.",
+              "explanation_vi": "Đáp án là **potato** (khoai tây — 6 chữ cái, bắt đầu bằng *p*). Nghĩa mô tả: 'Bạn có thể làm khoai tây chiên (chips) từ loại củ này'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 28,
+      "filename": "1797400652380_6703342410886711425_6703342410886711425_ef33dad4cdcabc08bc84593c7ec71162.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Printed Cambridge Key English Test (KET 6, Test 1) Paper 1 Reading and Writing, Part 5 options page (Questions 28–35; left-hand page facing Part 6 on Image 27). Top row shows 'Example: 0  A starting  B started  C start' with 'Answer: [0 | A ☐ B ☐ C ■]' on the right, separated by a horizontal line from Questions 28–35 arranged in 3 vertically aligned option columns (A, B, C). The corresponding reading passage 'Doing homework' with blanks (0) and (28)–(35) is printed on the reverse/preceding page (Image 29 in Batch 5; visible here only as faint mirrored bleed-through). Red circles mark the correct answer letters on all 8 items (28:B, 29:A, 30:C, 31:B, 32:A, 33:B, 34:C, 35:A); faint tiny pencil marks also appear beside 29B, 30B, 31A, 32C.",
+      "page_header": "PART 5 — Options (Questions 28–35)",
+      "sections": [
+        {
+          "part_label": "PART 5 (QUESTIONS 28–35)",
+          "skill_category": "Cloze Test",
+          "instructions": "Example:\n0  A starting   B started   C start\nAnswer: [0 | A ☐  B ☐  C ■]",
+          "passage_title": null,
+          "passage_text": null,
+          "continuation": "continues_from_prev",
+          "questions": [
+            {
+              "original_number": "28",
+              "type": "cloze",
+              "prompt": "(28) ______",
+              "options": [
+                { "key": "A", "text": "since" },
+                { "key": "B", "text": "before" },
+                { "key": "C", "text": "until" }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "B (circled in red pen; matches official Cambridge KET 6 Test 1 answer key)",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": "Passage 'Doing homework' is on the preceding exam page (Image 29, Batch 5; mirrored bleed-through visible). Context: 'If you can do it (28) before your evening meal, you will have (29) more time later...'. Verified against official KET 6 Test 1 key.",
+              "explanation_vi": "Đáp án đúng là **B (before – trước khi)**. Ngữ cảnh đoạn văn 'Doing homework': 'If you can do it **(28) before** your evening meal...' (Nếu bạn có thể làm bài tập trước bữa tối, bạn sẽ có thêm thời gian về sau). *since* = kể từ khi, *until* = cho đến khi (sai nghĩa)."
+            },
+            {
+              "original_number": "29",
+              "type": "cloze",
+              "prompt": "(29) ______",
+              "options": [
+                { "key": "A", "text": "more" },
+                { "key": "B", "text": "much" },
+                { "key": "C", "text": "most" }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "A (circled in red pen; tiny pencil mark next to B; red circle matches official Cambridge KET 6 Test 1 answer key)",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": "Context from 'Doing homework' (preceding page): '...you will have (29) more time later to do things that you enjoy...'. Comparative quantifier 'more' fits affirmative sentence ('much' is normally negative/interrogative).",
+              "explanation_vi": "Đáp án đúng là **A (more – nhiều hơn)**. Ngữ cảnh: '...you will have **(29) more** time later...' (bạn sẽ có nhiều thời gian hơn về sau). Trong câu khẳng định với danh từ không đếm được 'time', không dùng 'much time' tự nhiên bằng so sánh hơn 'more time'."
+            },
+            {
+              "original_number": "30",
+              "type": "cloze",
+              "prompt": "(30) ______",
+              "options": [
+                { "key": "A", "text": "by" },
+                { "key": "B", "text": "at" },
+                { "key": "C", "text": "on" }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "C (circled in red pen; tiny pencil mark next to B; red circle matches official Cambridge KET 6 Test 1 answer key)",
+              "correct_answer": "C",
+              "answer_confidence": "high",
+              "answer_verification_note": "Context from 'Doing homework' (preceding page): '...like talking (30) on the phone.' Fixed collocation 'talk on the phone'.",
+              "explanation_vi": "Đáp án đúng là **C (on)**. Cụm giới từ cố định: **talk on the phone** (nói chuyện điện thoại)."
+            },
+            {
+              "original_number": "31",
+              "type": "cloze",
+              "prompt": "(31) ______",
+              "options": [
+                { "key": "A", "text": "should" },
+                { "key": "B", "text": "need" },
+                { "key": "C", "text": "must" }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "B (circled in red pen; tiny pencil mark next to A; red circle matches official Cambridge KET 6 Test 1 answer key)",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": "Context from 'Doing homework' (preceding page): 'Then, if the homework is difficult and you (31) need time to think about it...'. Only 'need' takes a noun object ('time'); 'should' and 'must' are modal verbs requiring a bare infinitive.",
+              "explanation_vi": "Đáp án đúng là **B (need – cần)**. Ngữ cảnh: '...if the homework is difficult and you **(31) need** time to think about it...' (nếu bài tập khó và bạn cần thời gian suy nghĩ). *should* và *must* là động từ khuyết thiếu phải đi với động từ nguyên mẫu, không đứng trực tiếp trước danh từ 'time'."
+            },
+            {
+              "original_number": "32",
+              "type": "cloze",
+              "prompt": "(32) ______",
+              "options": [
+                { "key": "A", "text": "still" },
+                { "key": "B", "text": "yet" },
+                { "key": "C", "text": "already" }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "A (circled in red pen; tiny pencil mark next to C; red circle matches official Cambridge KET 6 Test 1 answer key)",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": "Context from 'Doing homework' (preceding page): '...you will (32) still have time to do it.' 'still' fits both meaning ('vẫn còn') and position between 'will' and 'have'.",
+              "explanation_vi": "Đáp án đúng là **A (still – vẫn còn)**. Ngữ cảnh: '...you will **(32) still** have time to do it.' (bạn sẽ vẫn còn thời gian để làm nó). *yet* dùng trong câu phủ định/nghi vấn (cuối câu), *already* = đã rồi (không hợp nghĩa)."
+            },
+            {
+              "original_number": "33",
+              "type": "cloze",
+              "prompt": "(33) ______",
+              "options": [
+                { "key": "A", "text": "have" },
+                { "key": "B", "text": "are" },
+                { "key": "C", "text": "were" }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "B (circled in red pen; matches official Cambridge KET 6 Test 1 answer key)",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": "Context from 'Doing homework' (preceding page): 'Always turn off your mobile phone and the television when you (33) are doing homework.' Present continuous for general advice ('when you are doing').",
+              "explanation_vi": "Đáp án đúng là **B (are)**. Ngữ cảnh: 'Always turn off your mobile phone and the television when you **(33) are** doing homework.' (Luôn tắt điện thoại và TV khi bạn đang làm bài tập). Mệnh lệnh tổng quát ở hiện tại đi với thì hiện tại tiếp diễn **are doing** (loại *were* quá khứ, *have* không đi với V-ing)."
+            },
+            {
+              "original_number": "34",
+              "type": "cloze",
+              "prompt": "(34) ______",
+              "options": [
+                { "key": "A", "text": "fastest" },
+                { "key": "B", "text": "fast" },
+                { "key": "C", "text": "faster" }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "C (circled in red pen; matches official Cambridge KET 6 Test 1 answer key)",
+              "correct_answer": "C",
+              "answer_confidence": "high",
+              "answer_verification_note": "Context from 'Doing homework' (preceding page): 'You will work a lot (34) faster without them.' Intensifier 'a lot' modifies a comparative adverb ('faster').",
+              "explanation_vi": "Đáp án đúng là **C (faster – nhanh hơn)**. Ngữ cảnh: 'You will work a lot **(34) faster** without them.' (Bạn sẽ làm việc nhanh hơn nhiều khi không có chúng). Cụm nhấn mạnh **a lot + so sánh hơn** -> bắt buộc chọn **faster**."
+            },
+            {
+              "original_number": "35",
+              "type": "cloze",
+              "prompt": "(35) ______",
+              "options": [
+                { "key": "A", "text": "enough" },
+                { "key": "B", "text": "all" },
+                { "key": "C", "text": "many" }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "A (circled in red pen; matches official Cambridge KET 6 Test 1 answer key)",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": "Context from 'Doing homework' (preceding page): 'Make sure you have a quiet place to work, with (35) enough light and a comfortable chair.' 'light' is uncountable here ('many' only modifies plural countable nouns; 'all' is unidiomatic).",
+              "explanation_vi": "Đáp án đúng là **A (enough – đủ)**. Ngữ cảnh: 'Make sure you have a quiet place to work, with **(35) enough** light and a comfortable chair.' (Đảm bảo bạn có nơi yên tĩnh để học, có đủ ánh sáng và ghế thoải mái). *light* (ánh sáng) là danh từ không đếm được nên loại *many*, và *all light* không đúng nghĩa."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

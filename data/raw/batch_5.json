@@ -1,0 +1,1020 @@
+{
+  "batch": 5,
+  "images": [
+    {
+      "image_index": 29,
+      "filename": "1797400652407_6703342410886711425_6703342410886711425_416301de9e9f2b26b40b3af04d271024.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Photo of a printed/photocopied Cambridge KET (A2 Key, classic 2004-2019 format) Reading and Writing booklet page (Test 1, Paper 1, Part 4, Questions 21-27, page 21). NOTE ON PAGE ORDER: Images in Batch 5 are photographed in reverse page order (Image 34 = p.16 down to Image 29 = p.21); the reading passage 'David swims the Cook Strait' and instructions for Questions 21-27 appear on the preceding exam page in Image 30 (p.20). Single-column layout with a thin horizontal rule at the top edge and 7 numbered statements (21-27) in clean sans-serif font, each followed by three horizontally spaced choices (A Right, B Wrong, C Doesn't say). Student/teacher annotations present: red-pen circles on all chosen letters (21:A, 22:C, 23:A, 24:A, 25:B, 26:C, 27:B), yellow-green highlighter on key phrases ('of his age' in Q23, 'for a long time' in Q25), and faint pencil slash marks on eliminated options (A in Q22, B in Q23). Reverse-side text of the passage in Image 30 faintly bleeds through the paper.",
+      "page_header": null,
+      "sections": [
+        {
+          "part_label": "PART 4 — QUESTIONS 21–27",
+          "skill_category": "Reading Comprehension",
+          "instructions": "",
+          "passage_title": null,
+          "passage_text": null,
+          "continuation": "continues_from_prev",
+          "questions": [
+            {
+              "original_number": "21",
+              "type": "true_false_ng",
+              "prompt": "David Johnson had problems during a swimming competition in the USA.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Right"
+                },
+                {
+                  "key": "B",
+                  "text": "Wrong"
+                },
+                {
+                  "key": "C",
+                  "text": "Doesn't say"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "A circled in red pen (likely teacher/reviewed answer key mark)",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against passage 'David swims the Cook Strait' in Image 30 (p.20). Matches red-pen mark.",
+              "explanation_vi": "Đúng (Right). Đoạn 1 bài đọc (ảnh 30) nêu rõ: \"When he was 27, he swam in a race near his home in the USA. The sea was very cold and David started to feel unwell. He was taken to hospital...\" (\"a race\" tương ứng với \"a swimming competition\", việc bị mệt và phải nhập viện chính là gặp vấn đề - \"had problems\")."
+            },
+            {
+              "original_number": "22",
+              "type": "true_false_ng",
+              "prompt": "After 1983, many people swam between Santa Cruz Island and the Californian coast.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Right"
+                },
+                {
+                  "key": "B",
+                  "text": "Wrong"
+                },
+                {
+                  "key": "C",
+                  "text": "Doesn't say"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "C circled in red pen; faint pencil slash on A",
+              "correct_answer": "C",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against passage in Image 30. Matches red-pen mark.",
+              "explanation_vi": "Không có thông tin (Doesn't say). Bài đọc chỉ nói năm 1983 David là người đầu tiên bơi từ đảo Santa Cruz tới bờ biển California (\"In 1983, he became the first person to swim...\"), hoàn toàn không đề cập sau năm 1983 có bao nhiêu người bơi qua quãng đường này."
+            },
+            {
+              "original_number": "23",
+              "type": "true_false_ng",
+              "prompt": "In January 2004, David was the first person of his age to swim across the Cook Strait.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Right"
+                },
+                {
+                  "key": "B",
+                  "text": "Wrong"
+                },
+                {
+                  "key": "C",
+                  "text": "Doesn't say"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "A circled in red pen; faint pencil slash on B; phrase 'of his age' highlighted in yellow-green marker",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against passage in Image 30. Matches red-pen mark.",
+              "explanation_vi": "Đúng (Right). Đoạn 2 bài đọc cho biết vào tháng 1/2004, David 52 tuổi khi bơi qua eo biển Cook, và người lớn tuổi nhất trước ông chỉ mới 42 tuổi (\"The oldest swimmer before David was only 42 years old\"). Vì vậy ông là người đầu tiên ở độ tuổi của mình (52 tuổi) bơi qua eo biển này."
+            },
+            {
+              "original_number": "24",
+              "type": "true_false_ng",
+              "prompt": "David practised for more than a year to swim across the Cook Strait.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Right"
+                },
+                {
+                  "key": "B",
+                  "text": "Wrong"
+                },
+                {
+                  "key": "C",
+                  "text": "Doesn't say"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "A circled in red pen",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against passage in Image 30. Matches red-pen mark.",
+              "explanation_vi": "Đúng (Right). Bài đọc viết: \"David spent over a year getting ready to swim the Strait.\" Cụm \"over a year\" đồng nghĩa với \"more than a year\" (hơn một năm) và \"getting ready\" tương ứng với việc luyện tập chuẩn bị (\"practised\")."
+            },
+            {
+              "original_number": "25",
+              "type": "true_false_ng",
+              "prompt": "David was in New Zealand for a long time before he swam across the Cook Strait.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Right"
+                },
+                {
+                  "key": "B",
+                  "text": "Wrong"
+                },
+                {
+                  "key": "C",
+                  "text": "Doesn't say"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "B circled in red pen; phrase 'for a long time' highlighted in yellow-green marker",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against passage in Image 30. Matches red-pen mark.",
+              "explanation_vi": "Sai (Wrong). Dù ban đầu David dự định tập luyện vài tuần tại New Zealand, bài đọc nêu rõ: \"But, only days after they arrived, the weather improved so David decided to start his swim.\" (chỉ vài ngày sau khi đến, ông đã bắt đầu bơi), mâu thuẫn với \"for a long time\" (một thời gian dài)."
+            },
+            {
+              "original_number": "26",
+              "type": "true_false_ng",
+              "prompt": "David's wife was in the boat beside him when he swam the Cook Strait.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Right"
+                },
+                {
+                  "key": "B",
+                  "text": "Wrong"
+                },
+                {
+                  "key": "C",
+                  "text": "Doesn't say"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "C circled in red pen",
+              "correct_answer": "C",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against passage in Image 30. Matches red-pen mark.",
+              "explanation_vi": "Không có thông tin (Doesn't say). Bài đọc chỉ nhắc đến đội hỗ trợ ở trên thuyền bên cạnh David (\"with the help of a team... They were in a boat next to me all the time!\"), không đề cập vợ ông có ngồi trên chiếc thuyền đó hay không."
+            },
+            {
+              "original_number": "27",
+              "type": "true_false_ng",
+              "prompt": "David had to stop for a short time while swimming the Cook Strait.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Right"
+                },
+                {
+                  "key": "B",
+                  "text": "Wrong"
+                },
+                {
+                  "key": "C",
+                  "text": "Doesn't say"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "B circled in red pen",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against passage in Image 30. Matches red-pen mark.",
+              "explanation_vi": "Sai (Wrong). David kể: \"After a few hours, I thought about stopping but I didn't and went on swimming.\" (Ông chỉ nghĩ đến việc dừng lại nhưng đã không dừng mà tiếp tục bơi), trái ngược với thông tin phải dừng lại một lát (\"had to stop for a short time\")."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 30,
+      "filename": "1797400652436_6703342410886711425_6703342410886711425_3d4f6d5c5f68f3bab1c43bc53d8ddb09.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Photo of a printed/photocopied Cambridge KET (A2 Key) Reading and Writing booklet page (Test 1, Paper 1, Part 4 reading passage, page 20). Top edge is slightly cropped, cutting off 'PART 4 / QUESTIONS 21-27 / Read the article about a swimmer.' and clipping the top half of the line 'Are sentences 21-27...'. Below a thin horizontal rule sits a large framed newspaper/magazine-style box with a fine dotted border. Inside the box: large serif headline 'David swims the Cook Strait' on the top-left, a square black-and-white photograph of a swimmer wearing a swim cap in dark choppy water on the top-right, and three serif paragraphs wrapping beneath the photo. Student study markings appear in yellow-green highlighter across evidence sentences with small red-pen labels ('C21', 'C22', 'C23', 'C24', 'C25', 'C27'). Left margin edges show the facing page (Part 3, Image 31). Questions 21-27 for this passage are on the next exam page (Image 29).",
+      "page_header": null,
+      "sections": [
+        {
+          "part_label": "PART 4 — QUESTIONS 21–27",
+          "skill_category": "Reading Comprehension",
+          "instructions": "Are sentences 21–27 'Right' (A) or 'Wrong' (B)?\nIf there is not enough information to answer 'Right' (A) or 'Wrong' (B), choose 'Doesn't say' (C).\nFor questions 21–27, mark A, B or C on your answer sheet.",
+          "passage_title": "David swims the Cook Strait",
+          "passage_text": "David Johnson has loved swimming all his life. When he was 27, he swam in a race near his home in the USA. The sea was very cold and David started to feel unwell. He was taken to hospital but he soon got better and started swimming again. In 1983, he became the first person to swim from Santa Cruz Island to the Californian coast.\n\nIn January 2004, at the age of 52, David crossed New Zealand's Cook Strait in 9 hours and 38 minutes. The oldest swimmer before David was only 42 years old. David spent over a year getting ready to swim the Strait. Then, he and his wife flew to New Zealand so that David could practise for a few weeks there. But, only days after they arrived, the weather improved so David decided to start his swim. He did it with the help of a team. 'They were great,' David said. 'They were in a boat next to me all the time! After a few hours, I thought about stopping but I didn't and went on swimming.'\n\nAfterwards, David and his wife travelled around New Zealand before returning to the USA.",
+          "continuation": "continues_to_next",
+          "questions": []
+        }
+      ]
+    },
+    {
+      "image_index": 31,
+      "filename": "1797400652463_6703342410886711425_6703342410886711425_63ce19558f6d1b08fe9134f337d9473d.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Photo of a printed/photocopied Cambridge KET (A2 Key) Reading and Writing booklet page (Test 1, Paper 1, Part 3, Questions 16-20, page 19). Top edge is cropped, cutting off 'QUESTIONS 16-20' instructions and most of Lily's Example 0 line (only 'on Friday.', 'Jennifer: 0 ... B ...', and the official Cambridge bubble answer box 'Answer: 0 [A B(filled) C D E F G H]' remain visible above a full-width horizontal divider). Below the divider is a two-column layout separated by a thin vertical line: the left column displays the conversation between italic speaker labels 'Lily:' and 'Jennifer:' with numbered dotted blanks (16-20); the right column lists eight lettered response options (A-H). Student/teacher red-pen marks fill the chosen letters into the dotted blanks (16: E, 17: G, 18: C, 19: H, 20: D) and note corresponding question numbers beside the options on the right (18 next to C, 20 next to D, 16 next to E, 17 next to G, 19 next to H). Bottom-right corner shows page number '19'.",
+      "page_header": "Page 19",
+      "sections": [
+        {
+          "part_label": "PART 3 — QUESTIONS 16–20",
+          "skill_category": "Dialogue",
+          "instructions": "Example:\nLily: [...] on Friday.\nJennifer: 0 ...... B ...... (Answer: 0 B)",
+          "passage_title": "Conversation between Lily and Jennifer",
+          "passage_text": "Lily: [...] on Friday.\nJennifer: 0 ...... B ......\n\nLily: What time is your train?\nJennifer: 16 ..............................\nLily: OK. I'll meet you. Would you like to go out that evening?\nJennifer: 17 ..............................\nLily: If you want to. Then on Saturday we can go to the new shopping centre.\nJennifer: 18 ..............................\nLily: And in the evening we can go to Oliver's party.\nJennifer: 19 ..............................\nLily: Oh anything. It doesn't matter.\nJennifer: 20 ..............................\nLily: Yes. It's a good place for a party. See you Friday, then.\n\nOptions:\nA I have to go home at 6 o'clock.\nB Yes, I haven't seen you for so long.\nC I've heard it's really big.\nD Is he still living in the same house?\nE It should arrive early afternoon.\nF How long will we stay with him there?\nG I think I'll be tired. Shall we just stay at home?\nH Great! What should I bring to wear?",
+          "continuation": "continues_from_prev",
+          "questions": [
+            {
+              "original_number": "16",
+              "type": "matching",
+              "prompt": "Lily: What time is your train?\nJennifer: 16 ..............................\nLily: OK. I'll meet you.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "I have to go home at 6 o'clock."
+                },
+                {
+                  "key": "B",
+                  "text": "Yes, I haven't seen you for so long."
+                },
+                {
+                  "key": "C",
+                  "text": "I've heard it's really big."
+                },
+                {
+                  "key": "D",
+                  "text": "Is he still living in the same house?"
+                },
+                {
+                  "key": "E",
+                  "text": "It should arrive early afternoon."
+                },
+                {
+                  "key": "F",
+                  "text": "How long will we stay with him there?"
+                },
+                {
+                  "key": "G",
+                  "text": "I think I'll be tired. Shall we just stay at home?"
+                },
+                {
+                  "key": "H",
+                  "text": "Great! What should I bring to wear?"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "E written in red pen in blank 16, and '16' written in red pen beside option E",
+              "correct_answer": "E",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches red-pen mark. (Note: Option B is already used for Example 0.)",
+              "explanation_vi": "Chọn E. Lily hỏi giờ tàu đến (\"What time is your train?\"), nên Jennifer trả lời về thời gian tàu tới: \"It should arrive early afternoon.\" (Chắc nó sẽ đến vào đầu giờ chiều), hợp với câu tiếp theo của Lily \"OK. I'll meet you.\" (Được, mình sẽ ra đón bạn)."
+            },
+            {
+              "original_number": "17",
+              "type": "matching",
+              "prompt": "Lily: OK. I'll meet you. Would you like to go out that evening?\nJennifer: 17 ..............................\nLily: If you want to.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "I have to go home at 6 o'clock."
+                },
+                {
+                  "key": "B",
+                  "text": "Yes, I haven't seen you for so long."
+                },
+                {
+                  "key": "C",
+                  "text": "I've heard it's really big."
+                },
+                {
+                  "key": "D",
+                  "text": "Is he still living in the same house?"
+                },
+                {
+                  "key": "E",
+                  "text": "It should arrive early afternoon."
+                },
+                {
+                  "key": "F",
+                  "text": "How long will we stay with him there?"
+                },
+                {
+                  "key": "G",
+                  "text": "I think I'll be tired. Shall we just stay at home?"
+                },
+                {
+                  "key": "H",
+                  "text": "Great! What should I bring to wear?"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "G written in red pen in blank 17, and '17' written in red pen beside option G",
+              "correct_answer": "G",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches red-pen mark.",
+              "explanation_vi": "Chọn G. Lily hỏi Jennifer có muốn đi ra ngoài chơi tối hôm đó không (\"Would you like to go out that evening?\"). Câu G (\"Mình nghĩ mình sẽ mệt đấy. Chúng mình ở nhà thôi nhé?\") đưa ra đề nghị trái ngược, khớp với câu đồng ý của Lily \"If you want to.\" (Nếu bạn muốn thế)."
+            },
+            {
+              "original_number": "18",
+              "type": "matching",
+              "prompt": "Lily: If you want to. Then on Saturday we can go to the new shopping centre.\nJennifer: 18 ..............................\nLily: And in the evening we can go to Oliver's party.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "I have to go home at 6 o'clock."
+                },
+                {
+                  "key": "B",
+                  "text": "Yes, I haven't seen you for so long."
+                },
+                {
+                  "key": "C",
+                  "text": "I've heard it's really big."
+                },
+                {
+                  "key": "D",
+                  "text": "Is he still living in the same house?"
+                },
+                {
+                  "key": "E",
+                  "text": "It should arrive early afternoon."
+                },
+                {
+                  "key": "F",
+                  "text": "How long will we stay with him there?"
+                },
+                {
+                  "key": "G",
+                  "text": "I think I'll be tired. Shall we just stay at home?"
+                },
+                {
+                  "key": "H",
+                  "text": "Great! What should I bring to wear?"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "C written in red pen in blank 18, and '18' written in red pen beside option C",
+              "correct_answer": "C",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches red-pen mark.",
+              "explanation_vi": "Chọn C. Lily rủ đi trung tâm thương mại mới (\"the new shopping centre\"). Jennifer nhận xét về nơi đó bằng đại từ \"it\": \"I've heard it's really big.\" (Mình nghe nói nó lớn lắm)."
+            },
+            {
+              "original_number": "19",
+              "type": "matching",
+              "prompt": "Lily: And in the evening we can go to Oliver's party.\nJennifer: 19 ..............................\nLily: Oh anything. It doesn't matter.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "I have to go home at 6 o'clock."
+                },
+                {
+                  "key": "B",
+                  "text": "Yes, I haven't seen you for so long."
+                },
+                {
+                  "key": "C",
+                  "text": "I've heard it's really big."
+                },
+                {
+                  "key": "D",
+                  "text": "Is he still living in the same house?"
+                },
+                {
+                  "key": "E",
+                  "text": "It should arrive early afternoon."
+                },
+                {
+                  "key": "F",
+                  "text": "How long will we stay with him there?"
+                },
+                {
+                  "key": "G",
+                  "text": "I think I'll be tired. Shall we just stay at home?"
+                },
+                {
+                  "key": "H",
+                  "text": "Great! What should I bring to wear?"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "H written in red pen in blank 19, and '19' written in red pen beside option H",
+              "correct_answer": "H",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches red-pen mark.",
+              "explanation_vi": "Chọn H. Câu trả lời kế tiếp của Lily là \"Oh anything. It doesn't matter.\" (Ồ gì cũng được, không quan trọng đâu), khớp hoàn hảo với câu hỏi về trang phục đi tiệc ở câu H: \"Great! What should I bring to wear?\" (Tuyệt! Mình nên mang theo gì để mặc?)."
+            },
+            {
+              "original_number": "20",
+              "type": "matching",
+              "prompt": "Lily: Oh anything. It doesn't matter.\nJennifer: 20 ..............................\nLily: Yes. It's a good place for a party. See you Friday, then.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "I have to go home at 6 o'clock."
+                },
+                {
+                  "key": "B",
+                  "text": "Yes, I haven't seen you for so long."
+                },
+                {
+                  "key": "C",
+                  "text": "I've heard it's really big."
+                },
+                {
+                  "key": "D",
+                  "text": "Is he still living in the same house?"
+                },
+                {
+                  "key": "E",
+                  "text": "It should arrive early afternoon."
+                },
+                {
+                  "key": "F",
+                  "text": "How long will we stay with him there?"
+                },
+                {
+                  "key": "G",
+                  "text": "I think I'll be tired. Shall we just stay at home?"
+                },
+                {
+                  "key": "H",
+                  "text": "Great! What should I bring to wear?"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "D written in red pen in blank 20, and '20' written in red pen beside option D",
+              "correct_answer": "D",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches red-pen mark.",
+              "explanation_vi": "Chọn D. Lily đáp lại bằng \"Yes. It's a good place for a party.\" (Đúng rồi. Đó là một nơi tốt để tổ chức tiệc), cho thấy Jennifer đã đặt một câu hỏi Yes/No về địa điểm tổ chức tiệc của Oliver -> câu D: \"Is he still living in the same house?\" (Cậu ấy vẫn sống ở ngôi nhà cũ chứ?)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 32,
+      "filename": "1797400652494_6703342410886711425_6703342410886711425_dfd59059aebf9f31b4fab754a249cac3.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Photo of a printed/photocopied Cambridge KET (A2 Key) Reading and Writing booklet page (Test 1, Paper 1, Part 3, Questions 11-15, page 18). Top edge is cropped, cutting off 'PART 3 / QUESTIONS 11-15 / Complete the five conversations.' and Example 0 option A (the left edges of this header are faintly visible on the right margin of Image 33). Visible top section shows the classic Cambridge KET Example 0 cartoon illustration (portraits of two women with speech bubbles: 'Where do you come from?' and response bubbles 'B School.', 'C Home.' plus bubble box 'Answer: 0 [A(filled) B C]') above a full-width horizontal rule. Below the rule, five numbered conversation openings (11-15) sit in the left column, each aligned with three stacked choices (A, B, C) in the right column. Red-pen circles mark answers (11: B, 12: A, 13: C, 14: A, 15: C). Bottom-left corner shows partially clipped page number '18'.",
+      "page_header": "Page 18",
+      "sections": [
+        {
+          "part_label": "PART 3 — QUESTIONS 11–15",
+          "skill_category": "Dialogue",
+          "instructions": "Example:\n0 Where do you come from? ([A cropped] / B School. / C Home. — Answer: 0 A)",
+          "passage_title": null,
+          "passage_text": null,
+          "continuation": "continues_to_next",
+          "questions": [
+            {
+              "original_number": "11",
+              "type": "dialogue",
+              "prompt": "Is it a good film?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "That's right."
+                },
+                {
+                  "key": "B",
+                  "text": "It's OK."
+                },
+                {
+                  "key": "C",
+                  "text": "I don't agree."
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "B circled in red pen",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches red-pen mark.",
+              "explanation_vi": "Chọn B. Câu hỏi \"Is it a good film?\" (Phim có hay không?) hỏi nhận xét về bộ phim. \"It's OK.\" (Cũng được / tạm ổn) là câu trả lời tự nhiên nhất. A (\"Đúng vậy\") và C (\"Tôi không đồng ý\") dùng để phản hồi một câu khẳng định."
+            },
+            {
+              "original_number": "12",
+              "type": "dialogue",
+              "prompt": "I'm going to Tom's party tonight.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Can I go too?"
+                },
+                {
+                  "key": "B",
+                  "text": "Let's go."
+                },
+                {
+                  "key": "C",
+                  "text": "Was it good?"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "A circled in red pen",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches red-pen mark.",
+              "explanation_vi": "Chọn A. Người nói thông báo dự định tối nay sẽ dự tiệc nhà Tom (\"tonight\" -> tương lai). \"Can I go too?\" (Mình đi cùng được không?) là phản hồi phù hợp. B (\"Đi thôi\") dùng khi rủ đi ngay lúc đó; C (\"Nó có vui không?\") sai thì quá khứ."
+            },
+            {
+              "original_number": "13",
+              "type": "dialogue",
+              "prompt": "When did you lose your watch?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Once a week."
+                },
+                {
+                  "key": "B",
+                  "text": "For six days."
+                },
+                {
+                  "key": "C",
+                  "text": "A month ago."
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "C circled in red pen",
+              "correct_answer": "C",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches red-pen mark.",
+              "explanation_vi": "Chọn C. Câu hỏi \"When did you...?\" (Khi nào?) yêu cầu mốc thời gian trong quá khứ -> \"A month ago.\" (Một tháng trước). A trả lời cho \"How often\" (tần suất), B trả lời cho \"How long\" (khoảng thời gian)."
+            },
+            {
+              "original_number": "14",
+              "type": "dialogue",
+              "prompt": "Sorry, I don't understand you.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Let me explain."
+                },
+                {
+                  "key": "B",
+                  "text": "I don't know."
+                },
+                {
+                  "key": "C",
+                  "text": "What does it mean?"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "A circled in red pen",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches red-pen mark.",
+              "explanation_vi": "Chọn A. Khi người nghe nói \"Xin lỗi, tôi không hiểu bạn\", cách đáp lịch sự và hợp logic nhất là \"Let me explain.\" (Để tôi giải thích lại nhé). B (\"Tôi không biết\") và C (\"Nó có nghĩa là gì?\") không hợp vai trò người nói."
+            },
+            {
+              "original_number": "15",
+              "type": "dialogue",
+              "prompt": "Shall we ask Paul to come with us?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "I believe it."
+                },
+                {
+                  "key": "B",
+                  "text": "I'm sure."
+                },
+                {
+                  "key": "C",
+                  "text": "If you like."
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "C circled in red pen",
+              "correct_answer": "C",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches red-pen mark.",
+              "explanation_vi": "Chọn C. \"Shall we...?\" là câu đề nghị (Chúng ta rủ Paul đi cùng nhé?). \"If you like.\" (Nếu bạn thích / Được thôi) là cách đồng ý tự nhiên với lời đề nghị. A (\"Tôi tin điều đó\") và B (\"Tôi chắc chắn\") không phù hợp."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 33,
+      "filename": "1797400652521_6703342410886711425_6703342410886711425_9f33b813d3ced167f3fec841bf2cb00d.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Photo of a printed/photocopied Cambridge KET (A2 Key) Reading and Writing booklet page (Test 1, Paper 1, Part 2, Questions 6-10, page 17). Top-left shows partially clipped 'PART 2' above 'QUESTIONS 6-10' and three lines of instructions; top-right shows a decorative black-and-white photograph of a campsite with white plastic patio chairs and a round table under trees. Below is 'Example:' with sentence 0, three options (A keep, B stay, C travel), and official bubble box 'Answer: 0 [A B(filled) C]' above a full-width horizontal divider. Below the divider are 5 numbered fill-in-the-blank sentences about camping (6-10), each followed by three horizontally spaced options (A, B, C). Student/teacher annotations: red-pen circles on answers (6: A, 7: C, 8: B, 9: A, 10: C), faint pencil slash marks on eliminated options (B in Q6, C in Q8, C in Q9), red wavy underline under 'making' in Q10, and handwritten pencil Vietnamese vocabulary notes in Q9 ('vỡ' above 'break', 'đau, làm cho ai đau' above 'hurt'). Right edge peeks onto page 18 (Part 3, Image 32).",
+      "page_header": "PART 2 | QUESTIONS 6–10",
+      "sections": [
+        {
+          "part_label": "PART 2 — QUESTIONS 6–10",
+          "skill_category": "Vocabulary & Grammar",
+          "instructions": "Read the sentences about camping.\nChoose the best word (A, B or C) for each space.\nFor questions 6–10, mark A, B or C on your answer sheet.\n\nExample:\n0 A lot of families prefer to ....................... on a campsite because it is cheaper than a hotel.\nA keep   B stay   C travel   (Answer: 0 B)",
+          "passage_title": null,
+          "passage_text": null,
+          "continuation": null,
+          "questions": [
+            {
+              "original_number": "6",
+              "type": "cloze",
+              "prompt": "For some campsites, you have to phone and ....................... before you go.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "book"
+                },
+                {
+                  "key": "B",
+                  "text": "take"
+                },
+                {
+                  "key": "C",
+                  "text": "spend"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "A circled in red pen; faint pencil slash on B",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches red-pen mark.",
+              "explanation_vi": "Chọn A (book). Động từ \"book\" có nghĩa là đặt chỗ trước (\"phone and book\" = gọi điện đặt chỗ tại khu cắm trại trước khi đi). \"take\" (lấy/mang) và \"spend\" (dành thời gian/tiêu tiền) không phù hợp nghĩa."
+            },
+            {
+              "original_number": "7",
+              "type": "cloze",
+              "prompt": "Some people play loud music on campsites so it can be very ....................... .",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "angry"
+                },
+                {
+                  "key": "B",
+                  "text": "busy"
+                },
+                {
+                  "key": "C",
+                  "text": "noisy"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "C circled in red pen",
+              "correct_answer": "C",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches red-pen mark.",
+              "explanation_vi": "Chọn C (noisy). Vì một số người mở nhạc lớn (\"play loud music\") nên khu cắm trại có thể rất ồn ào (\"noisy\"). \"angry\" (tức giận) và \"busy\" (đông đúc/bận rộn) không tương ứng trực tiếp với âm thanh lớn."
+            },
+            {
+              "original_number": "8",
+              "type": "cloze",
+              "prompt": "One of the nicest things about camping is ....................... breakfast outside.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "doing"
+                },
+                {
+                  "key": "B",
+                  "text": "having"
+                },
+                {
+                  "key": "C",
+                  "text": "putting"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "B circled in red pen; faint pencil slash on C",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches red-pen mark.",
+              "explanation_vi": "Chọn B (having). Cụm động từ cố định (collocation) mang nghĩa ăn sáng là \"have breakfast\" -> chia V-ing sau \"is\": \"having breakfast outside\" (ăn sáng ngoài trời)."
+            },
+            {
+              "original_number": "9",
+              "type": "cloze",
+              "prompt": "It is better to use plastic cups and plates for camping because they don't ....................... easily.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "break"
+                },
+                {
+                  "key": "B",
+                  "text": "hurt"
+                },
+                {
+                  "key": "C",
+                  "text": "fail"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "A circled in red pen; faint pencil slash on C; handwritten pencil glosses 'vỡ' above 'break' and 'đau, làm cho ai đau' above 'hurt'",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches red-pen mark.",
+              "explanation_vi": "Chọn A (break). Cốc và đĩa nhựa tốt hơn khi đi cắm trại vì chúng không dễ bị vỡ (\"break\"). \"hurt\" (đau/làm bị thương) dùng cho cơ thể, còn \"fail\" (thất bại/trục trặc) không dùng cho đồ dùng ăn uống."
+            },
+            {
+              "original_number": "10",
+              "type": "cloze",
+              "prompt": "One problem with camping is making ....................... insects don't get into the tent.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "careful"
+                },
+                {
+                  "key": "B",
+                  "text": "clear"
+                },
+                {
+                  "key": "C",
+                  "text": "sure"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "C circled in red pen; red wavy underline drawn under 'making'",
+              "correct_answer": "C",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches red-pen mark.",
+              "explanation_vi": "Chọn C (sure). Cụm cố định \"make sure (that) + S + V\" có nghĩa là đảm bảo/chắc chắn rằng điều gì xảy ra hoặc không xảy ra (\"making sure insects don't get into the tent\" = đảm bảo côn trùng không chui vào lều)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 34,
+      "filename": "1797400652547_6703342410886711425_6703342410886711425_0a07758344cf43093e4dea62ae24ad98.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Photo of the opening page of a printed/photocopied Cambridge KET (A2 Key, classic format) Reading and Writing exam booklet (Test 1, Paper 1, Part 1, Questions 1-5, page 16). Top header prints italic 'Test 1', bold 'PAPER 1   READING AND WRITING (1 hour 10 minutes)', 'PART 1', 'QUESTIONS 1–5', instructions, and Example 0 with official Cambridge bubble box 'Answer: 0 [A B C D E(filled) F G H]' above a horizontal divider line. Below the divider is a two-column layout: the left column lists 5 numbered statements (1-5) in clean sans-serif font; the right column stacks 8 distinct framed real-world notice/sign boxes labeled A-H (A: thick rounded-corner rectangle, sans-serif; B: thin rectangle, sans-serif; C: double-line rectangle, underlined heading 'City Museum'; D & E: thin rectangle, typewriter/monospace font; F: thin rectangle, large 'Homestore' heading + bold lower line; G: thin rectangle, all bold sans-serif; H: thin rectangle, serif font). Student/teacher red-pen annotations write matched question numbers beside notice letters (4 next to A, 1 next to B, 3 next to D, 2 next to F, 5 next to G) and slash through E (used in Example 0); faint earlier pencil numbers ('3' next to C, faint '4' next to H) are also visible. Bottom-left corner displays page number '16'.",
+      "page_header": "Test 1 | PAPER 1 READING AND WRITING (1 hour 10 minutes) | Page 16",
+      "sections": [
+        {
+          "part_label": "PART 1 — QUESTIONS 1–5",
+          "skill_category": "Signs & Notices",
+          "instructions": "Which notice (A–H) says this (1–5)?\nFor questions 1–5, mark the correct letter A–H on your answer sheet.\n\nExample:\n0 You can buy photographs in this shop that were taken by someone who lives nearby.   (Answer: 0 E)",
+          "passage_title": "Notices A–H",
+          "passage_text": "A: [Rounded thick-border sign] Passport photographs\nare ready in 5 minutes\n\nB: [Rectangular notice] Monica's art class will\nbe in room 31 today\n\nC: [Double-bordered notice] <u>City Museum</u>\nTalk on 16th-century artists\nWednesday, 6.30 pm  £2\n\nD: [Monospace notice] The Art Centre library is\nnow closed on Fridays\n\nE: [Monospace notice — Example 0] Winton Stores\nPostcards by our village\nphotographer on sale inside\n\nF: [Rectangular shop sign] Homestore\n**all paint half-price – for one month only**\n\nG: [Bold warning sign] **Wet Paint!**\n**Please use other entrance**\n\nH: [Serif notice] Burley Art Club\nSale of paintings starts Monday",
+          "continuation": null,
+          "questions": [
+            {
+              "original_number": "1",
+              "type": "sign_notice",
+              "prompt": "You can learn how to paint here.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Passport photographs\nare ready in 5 minutes"
+                },
+                {
+                  "key": "B",
+                  "text": "Monica's art class will\nbe in room 31 today"
+                },
+                {
+                  "key": "C",
+                  "text": "<u>City Museum</u>\nTalk on 16th-century artists\nWednesday, 6.30 pm  £2"
+                },
+                {
+                  "key": "D",
+                  "text": "The Art Centre library is\nnow closed on Fridays"
+                },
+                {
+                  "key": "E",
+                  "text": "Winton Stores\nPostcards by our village\nphotographer on sale inside"
+                },
+                {
+                  "key": "F",
+                  "text": "Homestore\n**all paint half-price – for one month only**"
+                },
+                {
+                  "key": "G",
+                  "text": "**Wet Paint!**\n**Please use other entrance**"
+                },
+                {
+                  "key": "H",
+                  "text": "Burley Art Club\nSale of paintings starts Monday"
+                }
+              ],
+              "has_visual_figure": true,
+              "figure_description": "Panel of 8 framed public notices/signs (A–H) on the right column. A (rounded thick border): 'Passport photographs / are ready in 5 minutes'. B (single rectangle): 'Monica's art class will / be in room 31 today'. C (double rectangle): 'City Museum (underlined) / Talk on 16th-century artists / Wednesday, 6.30 pm  £2'. D (monospace box): 'The Art Centre library is / now closed on Fridays'. E (monospace box, Example 0): 'Winton Stores / Postcards by our village / photographer on sale inside'. F (shop sign box): 'Homestore / all paint half-price – for one month only (bold)'. G (warning box, bold): 'Wet Paint! / Please use other entrance'. H (serif box): 'Burley Art Club / Sale of paintings starts Monday'.",
+              "marked_in_image": "Red pen '1' written next to notice B",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches red-pen mark. (Note: Notice E is already used for Example 0.)",
+              "explanation_vi": "Chọn B. Biển báo B ghi \"Monica's art class will be in room 31 today\" (Lớp học vẽ của Monica hôm nay ở phòng 31), tương ứng với \"You can learn how to paint here\" (Bạn có thể học vẽ ở đây). Biển C chỉ là buổi nói chuyện về họa sĩ, còn biển H là bán tranh."
+            },
+            {
+              "original_number": "2",
+              "type": "sign_notice",
+              "prompt": "If you go shopping here this week, you'll pay much less than usual.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Passport photographs\nare ready in 5 minutes"
+                },
+                {
+                  "key": "B",
+                  "text": "Monica's art class will\nbe in room 31 today"
+                },
+                {
+                  "key": "C",
+                  "text": "<u>City Museum</u>\nTalk on 16th-century artists\nWednesday, 6.30 pm  £2"
+                },
+                {
+                  "key": "D",
+                  "text": "The Art Centre library is\nnow closed on Fridays"
+                },
+                {
+                  "key": "E",
+                  "text": "Winton Stores\nPostcards by our village\nphotographer on sale inside"
+                },
+                {
+                  "key": "F",
+                  "text": "Homestore\n**all paint half-price – for one month only**"
+                },
+                {
+                  "key": "G",
+                  "text": "**Wet Paint!**\n**Please use other entrance**"
+                },
+                {
+                  "key": "H",
+                  "text": "Burley Art Club\nSale of paintings starts Monday"
+                }
+              ],
+              "has_visual_figure": true,
+              "figure_description": "Same panel of 8 framed public notices/signs (A–H). Key matching notice F (rectangular shop sign): 'Homestore / all paint half-price – for one month only (bold)'.",
+              "marked_in_image": "Red pen '2' written next to notice F",
+              "correct_answer": "F",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches red-pen mark.",
+              "explanation_vi": "Chọn F. Biển F ghi \"Homestore: all paint half-price – for one month only\" (tất cả sơn giảm nửa giá – chỉ trong một tháng). \"half-price\" (giảm 50%) tương ứng với \"pay much less than usual\" (trả ít hơn nhiều so với bình thường)."
+            },
+            {
+              "original_number": "3",
+              "type": "sign_notice",
+              "prompt": "This place is not open every day.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Passport photographs\nare ready in 5 minutes"
+                },
+                {
+                  "key": "B",
+                  "text": "Monica's art class will\nbe in room 31 today"
+                },
+                {
+                  "key": "C",
+                  "text": "<u>City Museum</u>\nTalk on 16th-century artists\nWednesday, 6.30 pm  £2"
+                },
+                {
+                  "key": "D",
+                  "text": "The Art Centre library is\nnow closed on Fridays"
+                },
+                {
+                  "key": "E",
+                  "text": "Winton Stores\nPostcards by our village\nphotographer on sale inside"
+                },
+                {
+                  "key": "F",
+                  "text": "Homestore\n**all paint half-price – for one month only**"
+                },
+                {
+                  "key": "G",
+                  "text": "**Wet Paint!**\n**Please use other entrance**"
+                },
+                {
+                  "key": "H",
+                  "text": "Burley Art Club\nSale of paintings starts Monday"
+                }
+              ],
+              "has_visual_figure": true,
+              "figure_description": "Same panel of 8 framed public notices/signs (A–H). Key matching notice D (monospace rectangular box): 'The Art Centre library is / now closed on Fridays'.",
+              "marked_in_image": "Red pen '3' written next to notice D (faint earlier pencil '3' also visible beside C)",
+              "correct_answer": "D",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches red-pen mark D (overrides faint pencil '3' next to C).",
+              "explanation_vi": "Chọn D. Biển D thông báo \"The Art Centre library is now closed on Fridays\" (Thư viện Trung tâm Nghệ thuật hiện đóng cửa vào các ngày thứ Sáu), nghĩa là nơi này không mở cửa hằng ngày (\"not open every day\")."
+            },
+            {
+              "original_number": "4",
+              "type": "sign_notice",
+              "prompt": "You won't have to wait long before you get your pictures.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Passport photographs\nare ready in 5 minutes"
+                },
+                {
+                  "key": "B",
+                  "text": "Monica's art class will\nbe in room 31 today"
+                },
+                {
+                  "key": "C",
+                  "text": "<u>City Museum</u>\nTalk on 16th-century artists\nWednesday, 6.30 pm  £2"
+                },
+                {
+                  "key": "D",
+                  "text": "The Art Centre library is\nnow closed on Fridays"
+                },
+                {
+                  "key": "E",
+                  "text": "Winton Stores\nPostcards by our village\nphotographer on sale inside"
+                },
+                {
+                  "key": "F",
+                  "text": "Homestore\n**all paint half-price – for one month only**"
+                },
+                {
+                  "key": "G",
+                  "text": "**Wet Paint!**\n**Please use other entrance**"
+                },
+                {
+                  "key": "H",
+                  "text": "Burley Art Club\nSale of paintings starts Monday"
+                }
+              ],
+              "has_visual_figure": true,
+              "figure_description": "Same panel of 8 framed public notices/signs (A–H). Key matching notice A (rounded thick-bordered sign): 'Passport photographs / are ready in 5 minutes'.",
+              "marked_in_image": "Red pen '4' written next to notice A (faint earlier pencil '4' also visible beside H)",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches red-pen mark A (overrides faint pencil mark beside H).",
+              "explanation_vi": "Chọn A. Biển A ghi \"Passport photographs are ready in 5 minutes\" (Ảnh hộ chiếu lấy ngay sau 5 phút). \"photographs\" đồng nghĩa với \"pictures\" và \"ready in 5 minutes\" nghĩa là bạn không phải chờ lâu (\"won't have to wait long\")."
+            },
+            {
+              "original_number": "5",
+              "type": "sign_notice",
+              "prompt": "Someone has just painted a door in this building.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Passport photographs\nare ready in 5 minutes"
+                },
+                {
+                  "key": "B",
+                  "text": "Monica's art class will\nbe in room 31 today"
+                },
+                {
+                  "key": "C",
+                  "text": "<u>City Museum</u>\nTalk on 16th-century artists\nWednesday, 6.30 pm  £2"
+                },
+                {
+                  "key": "D",
+                  "text": "The Art Centre library is\nnow closed on Fridays"
+                },
+                {
+                  "key": "E",
+                  "text": "Winton Stores\nPostcards by our village\nphotographer on sale inside"
+                },
+                {
+                  "key": "F",
+                  "text": "Homestore\n**all paint half-price – for one month only**"
+                },
+                {
+                  "key": "G",
+                  "text": "**Wet Paint!**\n**Please use other entrance**"
+                },
+                {
+                  "key": "H",
+                  "text": "Burley Art Club\nSale of paintings starts Monday"
+                }
+              ],
+              "has_visual_figure": true,
+              "figure_description": "Same panel of 8 framed public notices/signs (A–H). Key matching notice G (bold warning box): 'Wet Paint! / Please use other entrance'.",
+              "marked_in_image": "Red pen '5' written next to notice G",
+              "correct_answer": "G",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches red-pen mark.",
+              "explanation_vi": "Chọn G. Biển G cảnh báo \"Wet Paint! Please use other entrance\" (Sơn ướt! Vui lòng dùng lối vào khác). \"Wet Paint!\" cho thấy ai đó vừa mới sơn (\"has just painted\") và phải đổi lối vào chứng tỏ cửa/lối vào trong tòa nhà vừa được sơn."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

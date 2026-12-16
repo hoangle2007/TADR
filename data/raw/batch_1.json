@@ -1,0 +1,758 @@
+{
+  "batch": 1,
+  "images": [
+    {
+      "image_index": 1,
+      "filename": "1797400651643_6703342410886711425_6703342410886711425_d60f800721e6c8efa29cadc224295a1e.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Upright photo of right-hand booklet page (p. 55) from Cambridge Key English Test 6 (KET 6), Test 2, Paper 2: Listening — Part 5 (Questions 21–25). Note: Batch 1 images 1–7 are photographed in reverse page order (p. 55 down to p. 49). Top part header ('PART 5 / QUESTIONS 21–25') and instructions are mostly cropped off at the top edge, leaving only the tail of the last two instruction lines. Main content is framed inside a large bordered note-card box with a thick grey drop shadow along the right and bottom edges. Centered at top of card is bold serif title 'Telephone message' flanked by small black rotary telephone icons on left and right. Metadata rows 'To: Jamie' and 'From: Michael' sit above a thin horizontal divider line. Below are 5 form-completion rows: left-aligned serif labels paired with rectangular outlined answer boxes, each with a grey shaded square containing the bold question number (21–25) on the left and a dotted fill-in line inside (box 25 has no dotted line). Below the card in bold sans-serif text: '[Y]ou now have 8 minutes to write your answers on the answer sheet.' Bottom-left edge to the left of the spine shows facing page number '54' (partially cropped, belonging to p. 54 / Image 2). Handwritten blue ballpoint pen student answers appear in boxes 21–25; box 25 also has a red pen official-key correction ('0774 32316') written to the right of the blue pen answer.",
+      "page_header": "Page 55 (facing p. 54 number partially visible at bottom-left across spine); top instructions cropped: '...questions 21–25. / ...information twice.'",
+      "sections": [
+        {
+          "part_label": "PART 5 — QUESTIONS 21–25 (top header cropped)",
+          "skill_category": "Listening",
+          "instructions": "[Partially cropped at top] ...questions 21–25.\n...information twice.\n[Footer below card] [Y]ou now have 8 minutes to write your answers on the answer sheet.",
+          "passage_title": "Telephone message",
+          "passage_text": "☎ Telephone message ☎\n\nTo: Jamie\nFrom: Michael\n---\nName of play: The (21) ______ Party\nDate: (22) ______ August\nThe theatre is opposite: the (23) ______\nMeet Michael at: (24) ______ pm\nMobile number: (25) ______",
+          "continuation": null,
+          "questions": [
+            {
+              "original_number": "21",
+              "type": "fill_blank",
+              "prompt": "Name of play: The (21) ______ Party",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Printed note-card titled 'Telephone message' flanked by two rotary telephone icons (To: Jamie; From: Michael). Row 'Name of play:' has rectangular box [21] with printed text 'The ...................... Party'.",
+              "marked_in_image": "Handwritten in blue pen: 'Dinner' (student answer, matches official key)",
+              "correct_answer": "Dinner",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against Cambridge KET 6 Test 2 Listening Part 5 transcript ('There's a play on called The Dinner Party.'). Matches student's blue pen answer.",
+              "explanation_vi": "Trong băng ghi âm (Cambridge KET 6 — Test 2, Listening Part 5), Michael để lại tin nhắn cho Jamie: 'There's a play on called The Dinner Party.' Vì phiếu đã in sẵn 'The' và 'Party', từ cần điền vào chỗ trống (21) là 'Dinner'."
+            },
+            {
+              "original_number": "22",
+              "type": "fill_blank",
+              "prompt": "Date: (22) ______ August",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Row 'Date:' in 'Telephone message' note-card; box [22] has dotted fill-in line followed by printed 'August'.",
+              "marked_in_image": "Handwritten in blue pen: '29' (student answer, matches official key)",
+              "correct_answer": "29",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against KET 6 Test 2 transcript ('I know it's your birthday on 27th August. Well, the play is on the 29th.'). Both '29' and '29th' are accepted.",
+              "explanation_vi": "Bẫy nghe (distractor): Michael nhắc sinh nhật Jamie vào ngày 27/8 ('27th August'), nhưng vở kịch diễn ra vào ngày 29 ('Well, the play is on the 29th.'). Đáp án điền vào ô (22) là '29' (hoặc '29th')."
+            },
+            {
+              "original_number": "23",
+              "type": "fill_blank",
+              "prompt": "The theatre is opposite: the (23) ______",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Row 'The theatre is opposite:' in 'Telephone message' note-card; box [23] has printed 'the' followed by a dotted line.",
+              "marked_in_image": "Handwritten in blue pen: 'library' (student answer, matches official key)",
+              "correct_answer": "library",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against KET 6 Test 2 transcript ('It's that big building in Church Street just across the road from the library.'). 'across the road from' paraphrases 'opposite'.",
+              "explanation_vi": "Trong bài nghe, cụm 'across the road from the library' (ngay bên kia đường đối diện thư viện) đồng nghĩa với 'opposite' (đối diện). Đã in sẵn 'the' nên điền 'library'."
+            },
+            {
+              "original_number": "24",
+              "type": "fill_blank",
+              "prompt": "Meet Michael at: (24) ______ pm",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Row 'Meet Michael at:' in 'Telephone message' note-card; box [24] has dotted fill-in line followed by printed 'pm'.",
+              "marked_in_image": "Handwritten in blue pen: '6.45' (student answer, matches official key)",
+              "correct_answer": "6.45",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against KET 6 Test 2 transcript ('The play starts at 8 o'clock... I'll see you there at 6.45'). Both '6.45' and '6:45' are accepted.",
+              "explanation_vi": "Bẫy nghe: Vở kịch bắt đầu lúc 8 giờ ('8 o'clock'), nhưng Michael hẹn gặp Jamie ở quán cà phê trước giờ diễn lúc 6:45 ('I'll see you there at 6.45'). Đáp án: '6.45' (hoặc '6:45')."
+            },
+            {
+              "original_number": "25",
+              "type": "fill_blank",
+              "prompt": "Mobile number: (25) ______",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Row 'Mobile number:' in 'Telephone message' note-card; box [25] is a blank rectangular field without a dotted line.",
+              "marked_in_image": "Handwritten in blue pen: '07743 982165' (student incorrect attempt); handwritten in red pen to the right: '0774 32316' (teacher/official key correction)",
+              "correct_answer": "0774 32316",
+              "answer_confidence": "high",
+              "answer_verification_note": "Student's blue pen entry '07743 982165' disagrees with the official KET 6 Test 2 key '0774 32316' (written in red ink in the box; '077432316' without space is equivalent).",
+              "explanation_vi": "Trong bài nghe, Michael đọc số điện thoại di động là '0774 32316' (oh, double seven, four, three, two, three, one, six). Chữ bút xanh ('07743 982165') là học viên nghe nhầm; đáp án chuẩn ghi bằng bút đỏ là '0774 32316' (hoặc viết liền '077432316')."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 2,
+      "filename": "1797400651671_6703342410886711425_6703342410886711425_7d78554a6125fa24ca5e506d324bef43.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Upright photo of left-hand booklet page (p. 54) from Cambridge KET 6, Test 2, Paper 2: Listening — Part 4 (Questions 16–20), directly facing Image 1 (p. 55; right edge of image peeks onto p. 55 showing 'To:', 'Fro', 'N', and cropped top instructions). Top of page shows bold sans-serif 'QUESTIONS 16–20' ('PART 4' above it is cropped out) followed by 3 lines of listening instructions and a thin horizontal rule. Below sits a large bordered form-completion card with thick grey right/bottom drop shadow and centered bold serif title 'Bus to Kendal'. First line is an unboxed example ('First bus leaves at: 6.45 am'). Below are 5 rows (Questions 16–20): left-aligned serif labels (label 'next to:' on Q19 is indented as a sub-field under 'Address of bus station:') paired with rectangular outlined answer boxes, each having a grey shaded number square (16–20) on the left. Box 16 has printed '£' inside; box 18 has a dotted line + printed 'Street'; box 20 has a dotted line + printed 'and newspapers'. All 5 answers are neatly handwritten in blue pen and match the official key.",
+      "page_header": "QUESTIONS 16–20 (top 'PART 4' header cropped)",
+      "sections": [
+        {
+          "part_label": "PART 4 — QUESTIONS 16–20",
+          "skill_category": "Listening",
+          "instructions": "You will hear a girl asking for information about going to Kendal by bus.\nListen and complete questions 16–20.\nYou will hear the conversation twice.",
+          "passage_title": "Bus to Kendal",
+          "passage_text": "Bus to Kendal\n\nFirst bus leaves at: 6.45 am\nCost of single ticket: £ (16) ______\nBuy ticket from: (17) ______\nAddress of bus station: (18) ______ Street\nnext to: (19) ______\nAt bus station, you can buy: (20) ______ and newspapers",
+          "continuation": null,
+          "questions": [
+            {
+              "original_number": "16",
+              "type": "fill_blank",
+              "prompt": "Cost of single ticket: £ (16) ______",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Bordered card titled 'Bus to Kendal' (Example row: 'First bus leaves at: 6.45 am'). Row 'Cost of single ticket:' has box [16] with printed '£' sign inside.",
+              "marked_in_image": "Handwritten in blue pen: '18.25' (student answer, matches official key)",
+              "correct_answer": "18.25",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against KET 6 Test 2 Part 4 transcript ('It's £18.25 for a single, and a return is £26.'). Printed '£' is already inside box 16.",
+              "explanation_vi": "Trong hội thoại (KET 6 Test 2 Part 4), nhân viên báo giá vé một chiều (single ticket) là £18.25, còn vé khứ hồi (return) là £26 (bẫy). Ô (16) đã in sẵn ký hiệu '£' nên chỉ điền '18.25'."
+            },
+            {
+              "original_number": "17",
+              "type": "fill_blank",
+              "prompt": "Buy ticket from: (17) ______",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Row 'Buy ticket from:' in 'Bus to Kendal' card; blank rectangular box [17].",
+              "marked_in_image": "Handwritten in blue pen: 'driver' (student answer, matches official key)",
+              "correct_answer": "driver",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against KET 6 Test 2 Part 4 transcript ('when you get on the bus the driver will sell you a ticket'). '(the) (bus) driver' accepted.",
+              "explanation_vi": "Sáng sớm phòng vé (ticket office) chưa mở cửa, nên nhân viên hướng dẫn lên xe mua vé trực tiếp từ tài xế ('when you get on the bus the driver will sell you a ticket'). Đáp án: 'driver' (hoặc 'bus driver')."
+            },
+            {
+              "original_number": "18",
+              "type": "fill_blank",
+              "prompt": "Address of bus station: (18) ______ Street",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Row 'Address of bus station:' in 'Bus to Kendal' card; box [18] has dotted fill-in line followed by printed 'Street'.",
+              "marked_in_image": "Handwritten in blue pen: 'GATELY' (student answer, matches official key)",
+              "correct_answer": "Gately",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against KET 6 Test 2 Part 4 transcript ('Yes, it's in Gately Street', spelled G-A-T-E-L-Y). Case-insensitive ('Gately' or 'GATELY').",
+              "explanation_vi": "Nhân viên cho biết bến xe nằm trên đường Gately ('Gately Street') và đánh vần G-A-T-E-L-Y. Đã in sẵn chữ 'Street' nên điền 'Gately'."
+            },
+            {
+              "original_number": "19",
+              "type": "fill_blank",
+              "prompt": "next to: (19) ______",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Indented sub-row 'next to:' below 'Address of bus station:' in 'Bus to Kendal' card; blank rectangular box [19].",
+              "marked_in_image": "Handwritten in blue pen: 'museum' (student answer, matches official key)",
+              "correct_answer": "museum",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against KET 6 Test 2 Part 4 transcript ('It's in the city centre. Do you know the museum? It's next to that.'). '(the) museum' accepted.",
+              "explanation_vi": "Nhân viên mô tả bến xe nằm ngay cạnh viện bảo tàng ở trung tâm thành phố ('Do you know the museum? It's next to that.'). Đáp án: 'museum' (hoặc 'the museum')."
+            },
+            {
+              "original_number": "20",
+              "type": "fill_blank",
+              "prompt": "At bus station, you can buy: (20) ______ and newspapers",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Row 'At bus station, you can buy:' in 'Bus to Kendal' card; box [20] has dotted fill-in line followed by printed 'and newspapers'.",
+              "marked_in_image": "Handwritten in blue pen: 'drinks' (student answer, matches official key)",
+              "correct_answer": "drinks",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against KET 6 Test 2 Part 4 transcript ('there is a small shop. You can get newspapers and drinks there.').",
+              "explanation_vi": "Ở bến xe không có quán cà phê bán đồ ăn ('there isn't a café'), nhưng có cửa hàng nhỏ bán báo và đồ uống ('You can get newspapers and drinks there'). Đã có sẵn 'and newspapers' nên điền 'drinks'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 3,
+      "filename": "1797400651696_6703342410886711425_6703342410886711425_1a1ea2a84ab6086d464ab36546730b7d.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Upright photo of right-hand booklet page (p. 53) from Cambridge KET 6, Test 2, Paper 2: Listening — Part 3 continuation (Questions 14–15, continuing from p. 52 on Image 4). Running header on left page margin shows 'Listening' and top-left of this page shows '[T]est 2'. Question numbers '14' and '15' sit slightly in the inner gutter ('4' and '5' visible). Classic KET Part 3 two-column layout: question stem on the left, three vertically stacked options (A, B, C) in the middle-right, and small outlined square checkboxes aligned on the far right. Faint paper bleed-through from p. 54 ('Bus to Kendal') and p. 55 ('Telephone message') is visible on the blank lower half. Markings: student's blue diagonal slash next to option C on both Q14 and Q15; official-key red checkmarks inside checkbox A (Q14) and checkbox B (Q15).",
+      "page_header": "Test 2 (cropped as 'est 2'; left facing margin shows 'Listening')",
+      "sections": [
+        {
+          "part_label": "PART 3 — QUESTIONS 14–15 (continuation of Questions 11–15 from Image 4)",
+          "skill_category": "Listening",
+          "instructions": "[Continued from Part 3 on Image 4 (p. 52): Listen to Joe asking about a French language course. For questions 11–15, tick (✓) A, B or C. You will hear the conversation twice.]",
+          "passage_title": null,
+          "passage_text": null,
+          "continuation": "continues_from_prev",
+          "questions": [
+            {
+              "original_number": "14",
+              "type": "mcq",
+              "prompt": "What should Joe take to his first class?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "a dictionary"
+                },
+                {
+                  "key": "B",
+                  "text": "a coursebook"
+                },
+                {
+                  "key": "C",
+                  "text": "a notebook"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "Red checkmark in checkbox A (official key); blue diagonal slash next to letter C (student incorrect mark)",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against Cambridge KET 6 Test 2 Part 3 official key. Red tick on A ('a dictionary') is correct; student's blue mark next to C ('a notebook') is incorrect.",
+              "explanation_vi": "Trong bài nghe (KET 6 Test 2 Part 3), trung tâm sẽ phát sách giáo trình (coursebook) và vở ghi (notebook) tại lớp, nên Joe chỉ cần mang theo một cuốn từ điển ('a dictionary') đến buổi học đầu tiên. Đáp án đúng là A (dấu tick đỏ)."
+            },
+            {
+              "original_number": "15",
+              "type": "mcq",
+              "prompt": "Joe will pay",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "£25."
+                },
+                {
+                  "key": "B",
+                  "text": "£145."
+                },
+                {
+                  "key": "C",
+                  "text": "£170."
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "Red checkmark in checkbox B (official key); blue diagonal slash next to letter C (student incorrect mark)",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against Cambridge KET 6 Test 2 Part 3 official key. Standard fee is £170, minus £25 city-resident discount = £145 (B). Red tick on B is correct; student's blue mark next to C is incorrect.",
+              "explanation_vi": "Học phí gốc là £170 (C), nhưng vì Joe sống trong thành phố nên được giảm £25 (A là số tiền được giảm, không phải số tiền phải đóng). Do đó Joe sẽ trả £170 − £25 = £145. Đáp án đúng là B (dấu tick đỏ)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 4,
+      "filename": "1797400651724_6703342410886711425_6703342410886711425_3fa2a7f832ed367b040404395f263643.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Photo of left-hand booklet page (p. 52) from Cambridge KET 6, Test 2, Paper 2: Listening — Part 3 (Example & Questions 11–13; continues to Q14–15 on Image 3 / p. 53), ROTATED 90 DEGREES CLOCKWISE (page top is on the right edge of the photo; page bottom is on the left edge; a colorful plastic pen/clip holds down the top-right corner of the page, partially covering the word 'course.'). Top cropped edge shows '...–15' from 'QUESTIONS 11–15', followed by 3 lines of instructions and the Example block ('Example: 0 Lessons for beginners are on A Monday. / B Wednesday. [printed ✓] / C Friday.'), separated by a thin horizontal line from Questions 11–13. Each question has bold number + stem on the left, options A/B/C stacked vertically to the right, and empty square checkboxes at the far right. Bottom-right corner across the crease peeks onto Image 3 ('15 Jo...'). Faint bleed-through from p. 51 (Part 2) is visible. Markings: student's blue slashes near options (Q11 A, Q12 B/C, Q13 C) and official-key red checkmarks inside boxes (Q11 C, Q12 A, Q13 B).",
+      "page_header": "...–15 (cropped from 'PART 3 / QUESTIONS 11–15'; photo rotated 90° clockwise)",
+      "sections": [
+        {
+          "part_label": "PART 3 — QUESTIONS 11–15 (Example & Q11–13; continues to Q14–15 on Image 3)",
+          "skill_category": "Listening",
+          "instructions": "Listen to Joe asking about a French language [cour]se.\nFor questions 11–15, tick (✓) A, B or C.\nYou will hear the conversation twice.",
+          "passage_title": null,
+          "passage_text": "Example:\n0 Lessons for beginners are on\nA Monday. [ ]\nB Wednesday. [✓ printed]\nC Friday. [ ]",
+          "continuation": "continues_to_next",
+          "questions": [
+            {
+              "original_number": "11",
+              "type": "mcq",
+              "prompt": "The best class for Joe is",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "French Conversation."
+                },
+                {
+                  "key": "B",
+                  "text": "Business French."
+                },
+                {
+                  "key": "C",
+                  "text": "French for Tourists."
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "Red checkmark in checkbox C (official key); faint blue slash next to letter A (student incorrect mark)",
+              "correct_answer": "C",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against Cambridge KET 6 Test 2 Part 3 official key. Joe is a beginner going on holiday who wants to talk to people in shops and museums -> C ('French for Tourists.'). Red tick on C is correct.",
+              "explanation_vi": "Joe là người mới bắt đầu, chuẩn bị đi du lịch và muốn giao tiếp cơ bản khi mua sắm, đi bảo tàng nên lớp phù hợp nhất là 'French for Tourists' (Tiếng Pháp cho khách du lịch). Đáp án đúng là C (dấu tick đỏ)."
+            },
+            {
+              "original_number": "12",
+              "type": "mcq",
+              "prompt": "Joe's class begins at",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "6.30."
+                },
+                {
+                  "key": "B",
+                  "text": "7.15."
+                },
+                {
+                  "key": "C",
+                  "text": "8.30."
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "Red checkmark in checkbox A (official key); faint blue slashes next to letters B and C (student marks)",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against Cambridge KET 6 Test 2 Part 3 official key. Class begins at half past six (6.30). Red tick on A is correct.",
+              "explanation_vi": "Trong hội thoại, lớp học của Joe bắt đầu lúc 6 giờ 30 tối ('half past six' = 6.30). Các mốc 7.15 và 8.30 là giờ kết thúc hoặc giờ của lớp khác (distractors). Đáp án đúng là A (dấu tick đỏ)."
+            },
+            {
+              "original_number": "13",
+              "type": "mcq",
+              "prompt": "How many other students will there be in Joe's class?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "9"
+                },
+                {
+                  "key": "B",
+                  "text": "14"
+                },
+                {
+                  "key": "C",
+                  "text": "15"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "Red checkmark in checkbox B (official key); blue slash next to letter C (student incorrect mark)",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against verbatim KET 6 Test 2 Part 3 transcript: 'We never have fewer than nine students or more than fifteen and... let me see, there are fourteen at the moment, so with you, the class will be full.' Notice the question asks how many OTHER students -> 14 (B).",
+              "explanation_vi": "Cẩn thận bẫy từ 'other' (các học viên khác)! Trong bài nghe: 'We never have fewer than 9 or more than 15... there are 14 at the moment, so with you, the class will be full.' Hiện đã có 14 học viên, thêm Joe nữa là đủ 15, nên số học viên KHÁC trong lớp của Joe là 14. Đáp án đúng là B (dấu tick đỏ)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 5,
+      "filename": "1797400651757_6703342410886711425_6703342410886711425_2209df14ab1dd2216b7f5cbf73f42edb.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Photo of right-hand booklet page (p. 51) from Cambridge KET 6, Test 2, Paper 2: Listening — Part 2 (Example & Questions 6–10), ROTATED 90 DEGREES CLOCKWISE (page top is on the right edge; page bottom is on the left edge; left margin of the page containing question numbers 6–10 is cropped at the top of the image — note that the cropped heading 'QUESTIONS 6–10 / Listen to R... / What is the... / Places / 6 B... / 7 / 8' is partially visible on the facing right edge of Image 6!). Top right of Image 5 shows the tail of the instructions ('...etter A–H next to each place. / [Yo]u will hear the conversation twice.') and Example block ('[Ex]ample: / [0] University Hotel [G printed in shaded box]'). Below a horizontal divider is a two-column matching table: left column '[Pl]aces' lists 5 venues with an outlined square answer box to the right of each; right column (separated by a vertical line) 'Problems' lists options A–H. Markings: red pen letters written inside the 5 answer boxes (6: A, 7: D, 8: F, 9: E, 10: H) match the official key; student's blue pen question numbers written next to the Problems column (6 next to A, 7 next to F, 8 next to E, 9 next to H, 10 next to C) show the student's initial attempt (4 wrong, 1 right).",
+      "page_header": "[Cropped at top; visible tail: '...etter A–H next to each place. / [Yo]u will hear the conversation twice.'; photo rotated 90° clockwise]",
+      "sections": [
+        {
+          "part_label": "PART 2 — QUESTIONS 6–10 (matching)",
+          "skill_category": "Listening",
+          "instructions": "[Partially cropped; reconstructed from facing edge of Image 6 + visible lines on Image 5]\nListen to R[osie talking to a friend about places for a party.]\nWhat is the [problem with each place?]\nFor quest[ions 6–10, write a l]etter A–H next to each place.\n[Yo]u will hear the conversation twice.",
+          "passage_title": "Places — Problems",
+          "passage_text": "Example:\n0 University Hotel -> [G] (old)\n---\nPlaces:\n6 Brown's Café [  ]\n7 Rivers Hotel [  ]\n8 Bridge Restaurant [  ]\n9 Garden House [  ]\n10 Opera Café [  ]\n\nProblems:\nA closed\nB cold\nC dark\nD dirty\nE expensive\nF full\nG old\nH small",
+          "continuation": null,
+          "questions": [
+            {
+              "original_number": "6",
+              "type": "matching",
+              "prompt": "Brown's Café — What is the problem with this place?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "closed"
+                },
+                {
+                  "key": "B",
+                  "text": "cold"
+                },
+                {
+                  "key": "C",
+                  "text": "dark"
+                },
+                {
+                  "key": "D",
+                  "text": "dirty"
+                },
+                {
+                  "key": "E",
+                  "text": "expensive"
+                },
+                {
+                  "key": "F",
+                  "text": "full"
+                },
+                {
+                  "key": "G",
+                  "text": "old"
+                },
+                {
+                  "key": "H",
+                  "text": "small"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "Red pen 'A' written inside answer box (official key); blue pen '6' written beside option A 'closed' (student attempt, matches key)",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against verbatim KET 6 Test 2 Part 2 transcript: 'Why didn't you like Brown's Café? — I loved it, but they're putting in a new kitchen, so they won't be open for two months.' -> A (closed).",
+              "explanation_vi": "Trong hội thoại, Rosie nói rất thích Brown's Café nhưng họ đang làm lại bếp nên sẽ không mở cửa trong hai tháng ('won't be open for two months' = closed). Đáp án: A (closed)."
+            },
+            {
+              "original_number": "7",
+              "type": "matching",
+              "prompt": "Rivers Hotel — What is the problem with this place?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "closed"
+                },
+                {
+                  "key": "B",
+                  "text": "cold"
+                },
+                {
+                  "key": "C",
+                  "text": "dark"
+                },
+                {
+                  "key": "D",
+                  "text": "dirty"
+                },
+                {
+                  "key": "E",
+                  "text": "expensive"
+                },
+                {
+                  "key": "F",
+                  "text": "full"
+                },
+                {
+                  "key": "G",
+                  "text": "old"
+                },
+                {
+                  "key": "H",
+                  "text": "small"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "Red pen 'D' written inside answer box (official key); blue pen '7' written beside option F 'full' (student incorrect attempt)",
+              "correct_answer": "D",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against verbatim KET 6 Test 2 Part 2 transcript: 'And the Rivers Hotel? It was very cold when I went there last year. — It's quite warm now, but it's not very clean.' -> D (dirty). Student's blue '7' beside F is incorrect.",
+              "explanation_vi": "Bẫy nghe: Người bạn nhắc Rivers Hotel năm ngoái rất lạnh (cold - B), nhưng Rosie đáp giờ đã ấm rồi, chỉ có điều không được sạch sẽ lắm ('it's not very clean' = dirty). Đáp án: D (dirty)."
+            },
+            {
+              "original_number": "8",
+              "type": "matching",
+              "prompt": "Bridge Restaurant — What is the problem with this place?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "closed"
+                },
+                {
+                  "key": "B",
+                  "text": "cold"
+                },
+                {
+                  "key": "C",
+                  "text": "dark"
+                },
+                {
+                  "key": "D",
+                  "text": "dirty"
+                },
+                {
+                  "key": "E",
+                  "text": "expensive"
+                },
+                {
+                  "key": "F",
+                  "text": "full"
+                },
+                {
+                  "key": "G",
+                  "text": "old"
+                },
+                {
+                  "key": "H",
+                  "text": "small"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "Red pen 'F' written inside answer box (official key); blue pen '8' written beside option E 'expensive' (student incorrect attempt)",
+              "correct_answer": "F",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against verbatim KET 6 Test 2 Part 2 transcript: 'What about the Bridge Restaurant? Or is it too dark there? — No, but the problem is none of their rooms is free on my birthday.' -> F (full). Student's blue '8' beside E is incorrect.",
+              "explanation_vi": "Bẫy nghe: Người bạn hỏi có phải bị tối (dark - C) hoặc đắt (expensive - E) không, nhưng Rosie phủ nhận và nói vấn đề là không còn phòng trống vào ngày sinh nhật ('none of their rooms is free' = full). Đáp án: F (full)."
+            },
+            {
+              "original_number": "9",
+              "type": "matching",
+              "prompt": "Garden House — What is the problem with this place?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "closed"
+                },
+                {
+                  "key": "B",
+                  "text": "cold"
+                },
+                {
+                  "key": "C",
+                  "text": "dark"
+                },
+                {
+                  "key": "D",
+                  "text": "dirty"
+                },
+                {
+                  "key": "E",
+                  "text": "expensive"
+                },
+                {
+                  "key": "F",
+                  "text": "full"
+                },
+                {
+                  "key": "G",
+                  "text": "old"
+                },
+                {
+                  "key": "H",
+                  "text": "small"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "Red pen 'E' written inside answer box (official key); blue pen '9' written beside option H 'small' (student incorrect attempt)",
+              "correct_answer": "E",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against verbatim KET 6 Test 2 Part 2 transcript: 'And it's expensive? — Not really, but the Garden House is.' -> E (expensive). Student's blue '9' beside H is incorrect.",
+              "explanation_vi": "Khi người bạn hỏi Bridge Restaurant có đắt ('expensive') không, Rosie trả lời: 'Not really, but the Garden House is.' (Không hẳn, nhưng Garden House thì đắt). Đáp án: E (expensive)."
+            },
+            {
+              "original_number": "10",
+              "type": "matching",
+              "prompt": "Opera Café — What is the problem with this place?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "closed"
+                },
+                {
+                  "key": "B",
+                  "text": "cold"
+                },
+                {
+                  "key": "C",
+                  "text": "dark"
+                },
+                {
+                  "key": "D",
+                  "text": "dirty"
+                },
+                {
+                  "key": "E",
+                  "text": "expensive"
+                },
+                {
+                  "key": "F",
+                  "text": "full"
+                },
+                {
+                  "key": "G",
+                  "text": "old"
+                },
+                {
+                  "key": "H",
+                  "text": "small"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "Red pen 'H' written inside answer box (official key); blue pen '10' written beside option C 'dark' (student incorrect attempt)",
+              "correct_answer": "H",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against verbatim KET 6 Test 2 Part 2 transcript: 'I had a great dinner party at the Opera Café last week. It's fine for a dinner, but it's not big enough for a party.' -> H (small). Student's blue '10' beside C is incorrect.",
+              "explanation_vi": "Rosie nói Opera Café ổn cho bữa tối nhưng không đủ rộng cho một bữa tiệc ('it's not big enough for a party' = small). Đáp án: H (small)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 6,
+      "filename": "1797400651784_6703342410886711425_6703342410886711425_219c33b2950098242a6d2db959ff330f.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Photo of left-hand booklet page (p. 50) from Cambridge KET 6, Test 2, Paper 2: Listening — Part 1 continuation (Questions 3–5, continuing from p. 49 on Image 7), ROTATED 90 DEGREES CLOCKWISE (page top is on the right edge; page bottom is on the left edge; right edge across the spine peeks onto the top of Part 2 / p. 51 showing 'QUESTIONS... / Listen to R... / What is the... / For quest... / You will h... / Example: / 0 Uni... / Places / 6 B... / 7 / 8'). Three picture-choice questions (3, 4, 5) stacked vertically. Each question has its bold number and prompt above three equal-sized side-by-side rectangular frames (implicitly options A, B, C from left to right; no A/B/C letters are printed beside the checkboxes in this edition), with a small centered square checkbox below each frame. Markings: red checkmarks inside the correct checkboxes (Q3 middle [B], Q4 middle [B], Q5 left [A]) matching the official key, overlapping faint blue/dark ticks.",
+      "page_header": "[None visible; Part 1 continuation (p. 50); photo rotated 90° clockwise]",
+      "sections": [
+        {
+          "part_label": "PART 1 — QUESTIONS 3–5 (continuation of Questions 1–5 from Image 7)",
+          "skill_category": "Listening",
+          "instructions": "[Continued from Part 1 on Image 7 (p. 49): You will hear five short conversations. You will hear each conversation twice. There is one question for each conversation. For questions 1–5, put a tick (✓) under the right answer.]",
+          "passage_title": null,
+          "passage_text": null,
+          "continuation": "continues_from_prev",
+          "questions": [
+            {
+              "original_number": "3",
+              "type": "mcq",
+              "prompt": "Which train will the woman take?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "11.30"
+                },
+                {
+                  "key": "B",
+                  "text": "12.45"
+                },
+                {
+                  "key": "C",
+                  "text": "2.15"
+                }
+              ],
+              "has_visual_figure": true,
+              "figure_description": "Three side-by-side rectangular boxes displaying bold departure times: [A] '11.30', [B] '12.45', [C] '2.15', each with an unlabelled square checkbox centered underneath.",
+              "marked_in_image": "Red checkmark in middle checkbox [B: 12.45] (official key), with faint blue mark in same box",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against KET 6 Test 2 Part 1 transcript: woman missed the 11.30 train; next train is 12.45 (requires changing trains); 2.15 is direct; woman says 'I don't mind changing trains' -> chooses 12.45 (B).",
+              "explanation_vi": "Người phụ nữ đã lỡ chuyến tàu 11.30 (A). Chuyến kế tiếp lúc 12.45 (B) phải đổi tàu, còn chuyến 2.15 (C) đi thẳng, nhưng cô ấy nói không ngại đổi tàu ('I don't mind changing trains') và mua vé luôn. Đáp án: B (12.45)."
+            },
+            {
+              "original_number": "4",
+              "type": "mcq",
+              "prompt": "How much did the man pay for the camera?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "£150"
+                },
+                {
+                  "key": "B",
+                  "text": "£160"
+                },
+                {
+                  "key": "C",
+                  "text": "£175"
+                }
+              ],
+              "has_visual_figure": true,
+              "figure_description": "Three side-by-side rectangular frames each containing a line-art price tag with string: [A] '£150', [B] '£160', [C] '£175', each with an unlabelled square checkbox underneath.",
+              "marked_in_image": "Red checkmark in middle checkbox [B: £160] (official key), overlapping a faint dark/blue mark",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against KET 6 Test 2 Part 1 transcript: camera originally cost £175, shop assistant reduced it by £15 because it was a display model without a box -> paid £160 (B).",
+              "explanation_vi": "Máy ảnh có giá niêm yết £175 (C), nhưng vì là chiếc trưng bày không có hộp nên người bán bớt £15 -> người đàn ông trả £175 − £15 = £160. Đáp án: B (£160)."
+            },
+            {
+              "original_number": "5",
+              "type": "mcq",
+              "prompt": "Which race did the girl win?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "[Picture: cycling / bicycle race — two cyclists racing on bicycles]"
+                },
+                {
+                  "key": "B",
+                  "text": "[Picture: swimming race — two swimmers racing in a pool with lane ropes]"
+                },
+                {
+                  "key": "C",
+                  "text": "[Picture: running race — two runners sprinting on a track]"
+                }
+              ],
+              "has_visual_figure": true,
+              "figure_description": "Three side-by-side black-and-white line-art illustrations: [A] two cyclists racing on road bicycles; [B] two swimmers doing front crawl in a swimming pool divided by lane lines; [C] two female athletes sprinting on a running track. Unlabelled square checkbox centered below each illustration.",
+              "marked_in_image": "Red checkmark in left checkbox [A: cycling/bicycle race] (official key), overlapping a faint dark/blue mark",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against KET 6 Test 2 Part 1 official key: cycling / bicycle race (A).",
+              "explanation_vi": "Trong hội thoại nhắc đến ba môn thi (đạp xe, bơi lội, chạy bộ) và cô gái xác nhận mình về nhất ở cuộc đua xe đạp (bicycle/cycling race — hình A). Đáp án: A."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 7,
+      "filename": "1797400651809_6703342410886711425_6703342410886711425_13b43414e2160cca66ef8bda202b1e36.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Upright photo of right-hand booklet page (p. 49) from Cambridge KET 6, Test 2, Paper 2: Listening — Part 1 (Example & Questions 1–2; continues to Q3–5 on Image 6 / p. 50). Top portion (PART 1 title, instructions, and left part of Example 0 prompt) and narrow left margin (question numbers 0, 1, 2) are cropped out. Top visible row is the Example: '...e at the meeting?' above 3 rectangular frames showing bold numerals '3', '13', '30', with a printed black checkmark inside the third checkbox ('30'). Thin horizontal rule separates the Example from Q1 ('Which day is the man's appointment?') and Q2 ('What is the woman going to eat?'). Each question has 3 side-by-side rectangular frames (implicitly A, B, C left-to-right; no letters printed beside the checkboxes) with centered square checkboxes underneath. Faint reverse-side bleed-through from p. 50 (price tags & sports pictures of Image 6) is visible. Markings: official-key red checkmarks in Q1 third box [C: Monday] and Q2 middle box [B: chicken and salad]; tiny blue pen dots in Q1 first box [A] and Q2 third box [C] (student marks).",
+      "page_header": "[Top PART 1 header and instructions cropped; visible Example tail: '...e at the meeting?']",
+      "sections": [
+        {
+          "part_label": "PART 1 — Example & QUESTIONS 1–2 (continues to Q3–5 on Image 6)",
+          "skill_category": "Listening",
+          "instructions": "[Cropped at top of page; standard Cambridge KET Listening Part 1: You will hear five short conversations. You will hear each conversation twice. There is one question for each conversation. For questions 1–5, put a tick (✓) under the right answer.]",
+          "passage_title": null,
+          "passage_text": "Example (partially cropped at top):\n[0 How many people wer]e at the meeting?\n[A] 3 [ ] | [B] 13 [ ] | [C] 30 [✓ printed]",
+          "continuation": "continues_to_next",
+          "questions": [
+            {
+              "original_number": "1",
+              "type": "mcq",
+              "prompt": "Which day is the man's appointment?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Thursday"
+                },
+                {
+                  "key": "B",
+                  "text": "Friday"
+                },
+                {
+                  "key": "C",
+                  "text": "Monday"
+                }
+              ],
+              "has_visual_figure": true,
+              "figure_description": "Three side-by-side rectangular frames containing printed serif day names: [A] 'Thursday', [B] 'Friday', [C] 'Monday', each with an unlabelled square checkbox centered underneath.",
+              "marked_in_image": "Red checkmark in third checkbox [C: Monday] (official key); tiny blue dot in bottom-right corner of first checkbox [A: Thursday] (student mark)",
+              "correct_answer": "C",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against verbatim KET 6 Test 2 Part 1 transcript: man asks for tomorrow morning (Thursday), receptionist says Dr Owen isn't free Thursday, offers Friday afternoon or Monday morning; man says 'I can't come any afternoon. I suppose I'll have to have the morning appointment then.' -> C (Monday).",
+              "explanation_vi": "Người đàn ông muốn đặt lịch khám sáng mai là thứ Năm (Thursday - A) nhưng bác sĩ Owen kín lịch cả ngày. Tiếp tân gợi ý chiều thứ Sáu (Friday afternoon - B) hoặc sáng thứ Hai (Monday morning - C). Vì anh ấy không thể đi vào bất kỳ buổi chiều nào ('I can't come any afternoon'), anh ấy chọn lịch sáng thứ Hai. Đáp án: C (Monday)."
+            },
+            {
+              "original_number": "2",
+              "type": "mcq",
+              "prompt": "What is the woman going to eat?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "[Picture: plate of triangular sandwiches]"
+                },
+                {
+                  "key": "B",
+                  "text": "[Picture: plate of roast chicken and salad]"
+                },
+                {
+                  "key": "C",
+                  "text": "[Picture: steaming bowl of hot soup]"
+                }
+              ],
+              "has_visual_figure": true,
+              "figure_description": "Three side-by-side black-and-white line-art food illustrations: [A] a round plate with stacked triangular sandwiches; [B] a round plate with a piece of roast chicken and mixed green salad (lettuce, sliced cucumber, etc.); [C] a steaming bowl of hot soup. Unlabelled square checkbox centered below each illustration.",
+              "marked_in_image": "Red checkmark in middle checkbox [B: chicken and salad] (official key); tiny blue dot in bottom-right corner of third checkbox [C: soup] (student mark)",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified against KET 6 Test 2 Part 1 transcript: man chooses chicken and salad; woman considers soup and sandwiches before deciding 'I think I'll have the same as you.' -> B (chicken and salad).",
+              "explanation_vi": "Người đàn ông gọi món gà và salad (hình B). Người phụ nữ ban đầu cân nhắc bánh mì kẹp (A) hoặc súp (C), nhưng cuối cùng quyết định ăn giống anh ấy ('I think I'll have the same as you'). Đáp án: B (gà và salad)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

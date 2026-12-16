@@ -1,0 +1,1017 @@
+{
+  "batch": 2,
+  "images": [
+    {
+      "image_index": 8,
+      "filename": "1797400651832_6703342410886711425_6703342410886711425_7fbf69ec2c67c1877c09624d2688d91b.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Photo of a printed Cambridge KET (A2 Key, old format) Reading and Writing exam booklet page (right-hand page; spine on left). The very top lines of Part 8 header and instructions are cropped out, leaving only the bottom line '...write the information on your answer sheet.' Below are two side-by-side rectangular bordered boxes: on the left, an advertisement box with curved double-line top/bottom borders titled 'CAMP BELLAMY / SPRING ACTIVITIES' laid out in two sub-columns (Climbing vs Sailing) above Times and Courses begin; on the right, an email box with a shaded grey header ('From: Connor', 'To: Marco') and two short paragraphs. Beneath both boxes is a large full-width bordered form box titled 'Marco's notes / Spring activities' with an unnumbered printed example row ('Name of camp: Camp Bellamy' in casual handwriting-style font) followed by five rows (51–55), each with a label on the left and a boxed answer field featuring a grey-shaded question number cell on the left and handwritten blue-pen student answers on the right.",
+      "page_header": "[Top header cropped; visible last line of instructions:] ...write the information on your answer sheet. (Cambridge KET Reading & Writing PART 8, Questions 51–55)",
+      "sections": [
+        {
+          "part_label": "PART 8 / QUESTIONS 51–55",
+          "skill_category": "Reading Comprehension",
+          "instructions": "[Top lines cropped in photo; visible bottom line:] ...write the information on your answer sheet. [Standard KET Part 8 header partially glimpsed on facing page Image 9: Read the advertisement and the email. Fill in the information in Marco's notes. For questions 51–55, write the information on your answer sheet.]",
+          "passage_title": "CAMP BELLAMY — SPRING ACTIVITIES & Email from Connor to Marco",
+          "passage_text": "[Advertisement Box]\n**CAMP BELLAMY**\n**SPRING ACTIVITIES**\n\n**Climbing** (Ages 13–16): £60\n**Sailing** (Ages 17–19): £80\n\n**Times:** 8.30 am or 2.30 pm\n\n**Courses begin:**\n14 April and 21 April\n\n---\n\n[Email Box]\n**From:** Connor\n**To:** Marco\n\nI've booked us on the climbing course in the afternoon at Camp Bellamy because we're not old enough to go sailing.\n\nI know you're on holiday until 15 April, so we will start on 21 April. You need to bring some food with you but we are given special shoes when we arrive.\n\n---\n\n[Notes Form Box]\n**Marco's notes**\nSpring activities\n\nName of camp: Camp Bellamy\nActivity booked: (51) ______\nStart date: (52) ______\nTime: (53) ______\nPrice per person: (54) ______\nTake: (55) ______",
+          "continuation": null,
+          "questions": [
+            {
+              "original_number": "51",
+              "type": "fill_blank",
+              "prompt": "Marco's notes — Spring activities | Activity booked: [51] ______",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Three-box Information Transfer layout: (1) Advertisement box 'CAMP BELLAMY / SPRING ACTIVITIES' listing Climbing (Ages 13–16) £60, Sailing (Ages 17–19) £80, Times: 8.30 am or 2.30 pm, Courses begin: 14 April and 21 April; (2) Email box From: Connor To: Marco; (3) Form box 'Marco's notes / Spring activities' with shaded box [51].",
+              "marked_in_image": "climbing (handwritten in blue pen — student answer)",
+              "correct_answer": "climbing",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches student handwritten answer 'climbing'.",
+              "explanation_vi": "Trong email, Connor viết: 'I've booked us on the climbing course in the afternoon at Camp Bellamy...' → Hoạt động đã đặt (Activity booked) là **climbing** (leo núi)."
+            },
+            {
+              "original_number": "52",
+              "type": "fill_blank",
+              "prompt": "Marco's notes — Spring activities | Start date: [52] ______",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Form row in 'Marco's notes / Spring activities' box: 'Start date: [52] ______', cross-referencing the Camp Bellamy advertisement ('Courses begin: 14 April and 21 April') and Connor's email.",
+              "marked_in_image": "21 April (handwritten in blue pen — student answer)",
+              "correct_answer": "21 April",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches student handwritten answer '21 April'.",
+              "explanation_vi": "Quảng cáo có 2 ngày khai giảng (14 April và 21 April), nhưng trong email Connor nói rõ: 'I know you're on holiday until 15 April, so we will start on 21 April.' → Ngày bắt đầu (Start date) là **21 April**."
+            },
+            {
+              "original_number": "53",
+              "type": "fill_blank",
+              "prompt": "Marco's notes — Spring activities | Time: [53] ______",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Form row in 'Marco's notes / Spring activities' box: 'Time: [53] ______', cross-referencing the Camp Bellamy advertisement ('Times: 8.30 am or 2.30 pm') and Connor's email ('in the afternoon').",
+              "marked_in_image": "2.30 p.m (handwritten in blue pen — student answer)",
+              "correct_answer": "2.30 pm",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches student handwritten answer '2.30 p.m' (equivalent formatting to printed '2.30 pm').",
+              "explanation_vi": "Quảng cáo có 2 khung giờ: '8.30 am' (buổi sáng) hoặc '2.30 pm' (buổi chiều). Email của Connor nêu: 'on the climbing course in the afternoon' (buổi chiều) → Giờ học (Time) là **2.30 pm**."
+            },
+            {
+              "original_number": "54",
+              "type": "fill_blank",
+              "prompt": "Marco's notes — Spring activities | Price per person: [54] ______",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Form row in 'Marco's notes / Spring activities' box: 'Price per person: [54] ______', cross-referencing the Camp Bellamy advertisement ('Climbing (Ages 13–16) £60' vs 'Sailing (Ages 17–19) £80').",
+              "marked_in_image": "£ 60 (handwritten in blue pen — student answer)",
+              "correct_answer": "£60",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches student handwritten answer '£ 60'.",
+              "explanation_vi": "Connor đặt khóa **Climbing** (không phải Sailing vì chưa đủ tuổi). Theo bảng giá trong quảng cáo, khóa Climbing có giá **£60** mỗi người."
+            },
+            {
+              "original_number": "55",
+              "type": "fill_blank",
+              "prompt": "Marco's notes — Spring activities | Take: [55] ______",
+              "options": [],
+              "has_visual_figure": true,
+              "figure_description": "Form row in 'Marco's notes / Spring activities' box: 'Take: [55] ______', cross-referencing Connor's email ('You need to bring some food with you but we are given special shoes when we arrive.').",
+              "marked_in_image": "food (handwritten in blue pen — student answer)",
+              "correct_answer": "food",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches student handwritten answer 'food' (also acceptable: 'some food').",
+              "explanation_vi": "Câu cuối email ghi: 'You need to bring some food with you but we are given special shoes when we arrive.' (Cần mang theo thức ăn, còn giày chuyên dụng sẽ được phát khi đến). Do đó thứ cần mang theo (Take) là **food**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 9,
+      "filename": "1797400651855_6703342410886711425_6703342410886711425_1987ab7a35bbbfe350a1c00b5ad7ce63.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Photo of a printed Cambridge KET (A2 Key, old format) Reading and Writing exam booklet page (left-hand page; spine on the right, where the left edge of the facing Part 8 'CAMP BELLAMY' page is visible). Top section displays 'PART 7', 'QUESTIONS 41–50', concise instructions, and an Example box '[ 0 | f o r ]'. Below is a full-width bordered email box with a dark-grey header bar containing two white input-style strips ('From: Margaret', 'To: Lidija') and a four-paragraph email containing numbered dotted gaps (0) and (41)–(50). Student handwritten answers appear in blue pen on every dotted blank, with a red-pen alternative 'in' written above blank (45) next to blue 'at /'. The final letter 'y' of 'Please say' curves tightly into the right gutter.",
+      "page_header": "PART 7 | QUESTIONS 41–50",
+      "sections": [
+        {
+          "part_label": "PART 7 / QUESTIONS 41–50",
+          "skill_category": "Cloze Test",
+          "instructions": "Complete the email.\nWrite ONE word for each space.\nFor questions 41–50, write the words on your answer sheet.\nExample: 0 | for",
+          "passage_title": "Email from Margaret to Lidija",
+          "passage_text": "**From:** Margaret\n**To:** Lidija\n\nThank you (0) ............ letting me stay (41) ............ you in Ljubljana last week. Slovenia's a great country and (42) ............ was really nice to spend a (43) ............ days with you and your family. I learned so (44) ............ about Slovenian cooking from your mother!\n\nI really enjoyed meeting your friends (45) ............ the university too. Please say hello to all of (46) ............ .\n\nI (47) ............ like to come back to Slovenia. If I do that, I'll make sure I can speak more (48) ............ your language. What (49) ............ the best Slovene textbook?\n\nI (50) ............ everyone in your family is well.",
+          "continuation": null,
+          "questions": [
+            {
+              "original_number": "41",
+              "type": "cloze",
+              "prompt": "Thank you (0) [for] letting me stay (41) ______ you in Ljubljana last week.",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "with (handwritten in blue pen — student answer)",
+              "correct_answer": "with",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches student handwritten answer 'with'.",
+              "explanation_vi": "Cụm động từ **stay with someone** = ở nhờ / ở cùng với ai đó. ('letting me stay with you' = cho mình ở cùng nhà bạn)."
+            },
+            {
+              "original_number": "42",
+              "type": "cloze",
+              "prompt": "Slovenia's a great country and (42) ______ was really nice to spend a (43) ______ days with you and your family.",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "it (handwritten in blue pen — student answer)",
+              "correct_answer": "it",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches student handwritten answer 'it'.",
+              "explanation_vi": "Cấu trúc chủ ngữ giả: **It + be + adj + to-V** ('it was really nice to spend...' = thật tuyệt khi được dành vài ngày...)."
+            },
+            {
+              "original_number": "43",
+              "type": "cloze",
+              "prompt": "...it was really nice to spend a (43) ______ days with you and your family.",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "few (handwritten in blue pen — student answer)",
+              "correct_answer": "few",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches student handwritten answer 'few'.",
+              "explanation_vi": "Lượng từ **a few + danh từ đếm được số nhiều** ('a few days' = một vài ngày). Lưu ý đã có mạo từ 'a' phía trước nên chỉ điền **few**."
+            },
+            {
+              "original_number": "44",
+              "type": "cloze",
+              "prompt": "I learned so (44) ______ about Slovenian cooking from your mother!",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "much (handwritten in blue pen — student answer)",
+              "correct_answer": "much",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches student handwritten answer 'much'.",
+              "explanation_vi": "Cụm **learn so much about sth** = học được rất nhiều điều về cái gì đó (dùng **much** để chỉ lượng kiến thức không đếm được sau 'so')."
+            },
+            {
+              "original_number": "45",
+              "type": "cloze",
+              "prompt": "I really enjoyed meeting your friends (45) ______ the university too.",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "at / (blue pen) and in (red pen added above)",
+              "correct_answer": "at",
+              "answer_confidence": "high",
+              "answer_verification_note": "Both 'at' (standard Cambridge KET answer; also 'from' is commonly accepted) and 'in' (added in red pen in image) appear. 'at' is the most idiomatic choice ('meeting your friends at the university').",
+              "explanation_vi": "Giới từ chỉ địa điểm tại trường đại học dùng **at the university** (hoặc đôi khi chấp nhận **from** / **in** trong chấm điểm mở, nhưng **at** là chuẩn xác và tự nhiên nhất)."
+            },
+            {
+              "original_number": "46",
+              "type": "cloze",
+              "prompt": "Please say hello to all of (46) ______ .",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "them (handwritten in blue pen — student answer)",
+              "correct_answer": "them",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches student handwritten answer 'them'.",
+              "explanation_vi": "Sau giới từ **of** cần đại từ tân ngữ thay cho danh từ số nhiều 'your friends' ở câu trước → **all of them** (tất cả họ)."
+            },
+            {
+              "original_number": "47",
+              "type": "cloze",
+              "prompt": "I (47) ______ like to come back to Slovenia.",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "would (handwritten in blue pen — student answer)",
+              "correct_answer": "would",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches student handwritten answer 'would'.",
+              "explanation_vi": "Cấu trúc lịch sự diễn tả mong muốn: **would like to + V** ('I would like to come back' = Tôi muốn quay lại)."
+            },
+            {
+              "original_number": "48",
+              "type": "cloze",
+              "prompt": "If I do that, I'll make sure I can speak more (48) ______ your language.",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "of (handwritten in blue pen — student answer)",
+              "correct_answer": "of",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches student handwritten answer 'of'.",
+              "explanation_vi": "Cấu trúc lượng từ trước tính từ sở hữu: **more of + determiner + noun** ('speak more of your language' = nói được nhiều tiếng nước bạn hơn)."
+            },
+            {
+              "original_number": "49",
+              "type": "cloze",
+              "prompt": "What (49) ______ the best Slovene textbook?",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "is (handwritten in blue pen — student answer)",
+              "correct_answer": "is",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches student handwritten answer 'is'.",
+              "explanation_vi": "Câu hỏi hiện tại đơn với chủ ngữ số ít 'the best Slovene textbook' → cần động từ to be **is** ('What is the best Slovene textbook?')."
+            },
+            {
+              "original_number": "50",
+              "type": "cloze",
+              "prompt": "I (50) ______ everyone in your family is well.",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "hope (handwritten in blue pen — student answer)",
+              "correct_answer": "hope",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches student handwritten answer 'hope'.",
+              "explanation_vi": "Mẫu câu kết thư/email thông dụng: **I hope (that) + mệnh đề** ('I hope everyone in your family is well' = Tôi hy vọng mọi người trong gia đình bạn đều khỏe mạnh)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 10,
+      "filename": "1797400651879_6703342410886711425_6703342410886711425_419606429965548b67ff1a2cae7a31e7.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Photo of a printed Cambridge KET (A2 Key, old format) Reading and Writing exam booklet page (right-hand page; spine on left). Top edge is slightly cropped, removing 'PART 6 / QUESTIONS 36–40' and part of the first instruction sentence ('Read [the descriptions of some] things people often carry with them in their bags or pockets.'). Below the instructions is an Example row ('0  If you drive a car, you should carry this with you.   l _ _ _ _ _ _   Answer: [ 0 | licence ]'), separated by a horizontal line from Questions 36–40. Each question has the definition on the left and a bold printed first letter followed by exact letter-count blank spaces on the right, filled in by a student in blue pen.",
+      "page_header": "[Top header cropped: PART 6 / QUESTIONS 36–40]",
+      "sections": [
+        {
+          "part_label": "PART 6 / QUESTIONS 36–40",
+          "skill_category": "Vocabulary & Grammar",
+          "instructions": "Read [the descriptions of some — partially cropped] things people often carry with them in their bags or pockets.\nWhat is the word for each one?\nThe first letter is already there. There is one space for each other letter in the word.\nFor questions 36–40, write the words on your answer sheet.\nExample:\n0  If you drive a car, you should carry this with you.   **l** _ _ _ _ _ _   Answer: 0 | licence",
+          "passage_title": null,
+          "passage_text": null,
+          "continuation": null,
+          "questions": [
+            {
+              "original_number": "36",
+              "type": "fill_blank",
+              "prompt": "People often write their appointments in this.   **d** _ _ _ _",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "diary (handwritten 'i a r y' in blue pen on blanks — student answer)",
+              "correct_answer": "diary",
+              "answer_confidence": "high",
+              "answer_verification_note": "5 letters starting with 'd'; matches student answer 'diary'.",
+              "explanation_vi": "**diary** (5 chữ cái, bắt đầu bằng d) = sổ ghi lịch hẹn / nhật ký công việc (trong tiếng Anh-Anh, 'diary' dùng để ghi các cuộc hẹn 'appointments')."
+            },
+            {
+              "original_number": "37",
+              "type": "fill_blank",
+              "prompt": "Some people wear these so they can see better.   **g** _ _ _ _ _ _",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "glasses (handwritten 'l a s s e s' in blue pen on blanks — student answer)",
+              "correct_answer": "glasses",
+              "answer_confidence": "high",
+              "answer_verification_note": "7 letters starting with 'g'; matches student answer 'glasses'.",
+              "explanation_vi": "**glasses** (7 chữ cái, bắt đầu bằng g, luôn ở dạng số nhiều tương ứng với 'these') = kính mắt, đeo để nhìn rõ hơn ('see better')."
+            },
+            {
+              "original_number": "38",
+              "type": "fill_blank",
+              "prompt": "You will need to keep this with you when you travel by train.   **t** _ _ _ _ _",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "ticket (handwritten 'i c k e t' in blue pen on blanks — student answer)",
+              "correct_answer": "ticket",
+              "answer_confidence": "high",
+              "answer_verification_note": "6 letters starting with 't'; matches student answer 'ticket'.",
+              "explanation_vi": "**ticket** (6 chữ cái, bắt đầu bằng t) = vé (tàu/xe) cần giữ bên mình khi đi tàu ('travel by train')."
+            },
+            {
+              "original_number": "39",
+              "type": "fill_blank",
+              "prompt": "You can read about famous people in this and it also has lots of pictures.   **m** _ _ _ _ _ _ _",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "magazine (handwritten 'a g a z i n e' in blue pen on blanks — student answer)",
+              "correct_answer": "magazine",
+              "answer_confidence": "high",
+              "answer_verification_note": "8 letters starting with 'm'; matches student answer 'magazine'.",
+              "explanation_vi": "**magazine** (8 chữ cái, bắt đầu bằng m) = tạp chí, nơi đọc tin về người nổi tiếng ('famous people') và có nhiều hình ảnh ('lots of pictures')."
+            },
+            {
+              "original_number": "40",
+              "type": "fill_blank",
+              "prompt": "Many people keep their money inside this.   **w** _ _ _ _ _",
+              "options": [],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "wallet (handwritten 'a l l e t' in blue pen on blanks — student answer)",
+              "correct_answer": "wallet",
+              "answer_confidence": "high",
+              "answer_verification_note": "6 letters starting with 'w'; matches student answer 'wallet'.",
+              "explanation_vi": "**wallet** (6 chữ cái, bắt đầu bằng w) = ví tiền, nơi nhiều người cất tiền bên trong ('keep their money inside')."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 11,
+      "filename": "1797400651906_6703342410886711425_6703342410886711425_345052080b463f0027f717624bcafe5b.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Photo of a printed Cambridge KET (A2 Key, old format) Reading and Writing exam booklet page (Part 5 Multiple-Choice Cloze options page, Questions 28–35; left-hand page). Top displays 'Example: 0  A large  B larger  C largest' with 'Answer: [0][...]' clipped at top-right, above a horizontal line. Below are Questions 28–35 in a clean 3-column grid (A, B, C). One option letter per question is circled in red pen (with light pencil/blue marks underneath). IMPORTANT: The accompanying reading passage ('Tigers', blanks 0 and 28–35) is on the reverse/preceding page (faintly visible in mirror-image bleed-through through the thin paper, NOT photographed as its own page in Batch 2).",
+      "page_header": "Example: [PART 5 / QUESTIONS 28–35 — Options page; passage 'Tigers' is on preceding page]",
+      "sections": [
+        {
+          "part_label": "PART 5 / QUESTIONS 28–35",
+          "skill_category": "Cloze Test",
+          "instructions": "[Printed on preceding passage page; options page shows:] Example: 0  A large   B larger   C largest",
+          "passage_title": "Tigers [Passage printed on preceding page — not photographed in Batch 2]",
+          "passage_text": null,
+          "continuation": "continues_from_prev",
+          "questions": [
+            {
+              "original_number": "28",
+              "type": "cloze",
+              "prompt": "Question 28 — Choose the best word (A, B or C) for space (28) in the 'Tigers' article.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "that"
+                },
+                {
+                  "key": "B",
+                  "text": "it"
+                },
+                {
+                  "key": "C",
+                  "text": "there"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "C circled in red pen (likely teacher/verified student key)",
+              "correct_answer": "C",
+              "answer_confidence": "high",
+              "answer_verification_note": "Passage 'Tigers' is on the reverse side of this sheet (missing from Batch 2); reverse bleed-through confirms sentence '...but today (28) ___ are only about 6,000...'. Matches red-circled C.",
+              "explanation_vi": "Ngữ cảnh bài 'Tigers' (nhìn thấy qua trang mặt sau): '...but today **there** are only about 6,000...' → Cấu trúc tồn tại **there are + số lượng/danh từ số nhiều** ('ngày nay chỉ còn khoảng 6.000 con')."
+            },
+            {
+              "original_number": "29",
+              "type": "cloze",
+              "prompt": "Question 29 — Choose the best word (A, B or C) for space (29) in the 'Tigers' article.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "much"
+                },
+                {
+                  "key": "B",
+                  "text": "many"
+                },
+                {
+                  "key": "C",
+                  "text": "any"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "B circled in red pen",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": "Reverse bleed-through confirms '...only about 6,000, with (29) ___ living in zoos around the world.' Matches red-circled B.",
+              "explanation_vi": "Ngữ cảnh bài 'Tigers': '...with **many** living in zoos around the world.' Dùng đại từ lượng từ **many** thay cho danh từ đếm được số nhiều (nhiều con hổ); loại 'much' (không đếm được) và 'any' (không dùng trong câu khẳng định này)."
+            },
+            {
+              "original_number": "30",
+              "type": "cloze",
+              "prompt": "Question 30 — Choose the best word (A, B or C) for space (30) in the 'Tigers' article.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "each"
+                },
+                {
+                  "key": "B",
+                  "text": "every"
+                },
+                {
+                  "key": "C",
+                  "text": "some"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "C circled in red pen",
+              "correct_answer": "C",
+              "answer_confidence": "medium",
+              "answer_verification_note": "Passage 'Tigers' page is not in Batch 2; reverse bleed-through shows '...of them live (31)...' with plural verb 'live' (ruling out singular 'each of them lives' and ungrammatical 'every of them'). Matches red-circled C; recommend confirming exact wording once the 'Tigers' passage page is matched.",
+              "explanation_vi": "Theo ngữ pháp: **every** không đi trực tiếp với 'of', **each of them** thường đi với động từ số ít, còn **some of them + live** (động từ số nhiều, 'một số con sống từ 12 đến 18 năm') chuẩn cả ngữ pháp lẫn ngữ nghĩa."
+            },
+            {
+              "original_number": "31",
+              "type": "cloze",
+              "prompt": "Question 31 — Choose the best word (A, B or C) for space (31) in the 'Tigers' article.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "from"
+                },
+                {
+                  "key": "B",
+                  "text": "in"
+                },
+                {
+                  "key": "C",
+                  "text": "through"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "A circled in red pen",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": "Reverse bleed-through clearly confirms '...live (31) ___ 12 to 18 years...'. Matches red-circled A.",
+              "explanation_vi": "Cấu trúc chỉ khoảng thời gian/số lượng: **from ... to ...** ('live **from** 12 to 18 years' = sống từ 12 đến 18 năm)."
+            },
+            {
+              "original_number": "32",
+              "type": "cloze",
+              "prompt": "Question 32 — Choose the best word (A, B or C) for space (32) in the 'Tigers' article.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "during"
+                },
+                {
+                  "key": "B",
+                  "text": "until"
+                },
+                {
+                  "key": "C",
+                  "text": "above"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "B circled in red pen",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": "Reverse bleed-through clearly confirms '...but in zoos they can live (32) ___ they are 25.' Matches red-circled B.",
+              "explanation_vi": "Phía sau chỗ trống là một mệnh đề ('they are 25'). Trong 3 đáp án chỉ có liên từ **until** (cho đến khi) đứng trước mệnh đề; 'during' và 'above' chỉ là giới từ."
+            },
+            {
+              "original_number": "33",
+              "type": "cloze",
+              "prompt": "Question 33 — Choose the best word (A, B or C) for space (33) in the 'Tigers' article.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "these"
+                },
+                {
+                  "key": "B",
+                  "text": "those"
+                },
+                {
+                  "key": "C",
+                  "text": "this"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "A circled in red pen",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": "Reverse bleed-through clearly confirms 'The coats of (33) ___ beautiful animals are orange and black...'. Matches red-circled A.",
+              "explanation_vi": "Danh từ 'beautiful animals' ở số nhiều nên loại 'this'. Trong văn viết khi nhắc lại đối tượng trung tâm đang bàn trực tiếp (loài hổ), dùng **these** ('these beautiful animals' = những loài vật xinh đẹp này)."
+            },
+            {
+              "original_number": "34",
+              "type": "cloze",
+              "prompt": "Question 34 — Choose the best word (A, B or C) for space (34) in the 'Tigers' article.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "same"
+                },
+                {
+                  "key": "B",
+                  "text": "one"
+                },
+                {
+                  "key": "C",
+                  "text": "other"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "A circled in red pen",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": "Reverse bleed-through clearly confirms '...surprisingly, no two coats are ever the (34) ___ .' Matches red-circled A.",
+              "explanation_vi": "Cụm từ cố định **the same** = giống nhau ('no two coats are ever **the same**' = không có hai bộ lông nào hoàn toàn giống nhau)."
+            },
+            {
+              "original_number": "35",
+              "type": "cloze",
+              "prompt": "Question 35 — Choose the best word (A, B or C) for space (35) in the 'Tigers' article.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "such"
+                },
+                {
+                  "key": "B",
+                  "text": "too"
+                },
+                {
+                  "key": "C",
+                  "text": "enough"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "B circled in red pen",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": "Reverse bleed-through clearly confirms '...often go into rivers when the weather gets (35) ___ hot.' Matches red-circled B.",
+              "explanation_vi": "Cấu trúc **too + tính từ** ('gets **too** hot' = trở nên quá nóng). Loại 'such' (phải có danh từ: 'such hot weather') và 'enough' (đứng sau tính từ: 'hot enough')."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 12,
+      "filename": "1797400651935_6703342410886711425_6703342410886711425_618590efece69d3dbe5df3e0aa3c4026.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Photo of a printed Cambridge KET (A2 Key, old format) Reading and Writing exam booklet page (Part 4 Questions 21–27; left-hand page with spine on the right; facing right page begins Part 5 'Tigers' instructions). Top shows 'Example: 0  Anna was born in a large town.  A Right  B Wrong  C Doesn't say' with printed Answer box '[ 0 | A B C ]' shading B. Below a horizontal rule are Questions 21–27, each followed by horizontal choices 'A Right   B Wrong   C Doesn't say'. A red-pen circle marks the chosen answer on every question. Faint reverse bleed-through shows the pink-highlighted passage 'We meet twice' printed on the reverse side (photographed in Image 13). Note: Images in this set are ordered backwards by page number (Image 12 = Questions p.41; Image 13 = Passage p.40).",
+      "page_header": "Example: [PART 4 / QUESTIONS 21–27 — linked to passage 'We meet twice' on Image 13]",
+      "sections": [
+        {
+          "part_label": "PART 4 / QUESTIONS 21–27",
+          "skill_category": "Reading Comprehension",
+          "instructions": "[Printed on passage page (Image 13): Read the article about two strange meetings. Are sentences 21–27 'Right' (A) or 'Wrong' (B)? If there is not enough information to answer 'Right' (A) or 'Wrong' (B), choose 'Doesn't say' (C). For questions 21–27, mark A, B or C on your answer sheet.]\nExample:\n0  Anna was born in a large town.   A Right   B Wrong   C Doesn't say   Answer: 0 | B",
+          "passage_title": "We meet twice (passage on Image 13)",
+          "passage_text": null,
+          "continuation": "continues_from_prev",
+          "questions": [
+            {
+              "original_number": "21",
+              "type": "true_false_ng",
+              "prompt": "Anna left home and began working in a department store.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Right"
+                },
+                {
+                  "key": "B",
+                  "text": "Wrong"
+                },
+                {
+                  "key": "C",
+                  "text": "Doesn't say"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "A circled in red pen",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified directly against passage 'We meet twice' in Image 13. Matches red-circled A.",
+              "explanation_vi": "Đoạn 1 bài đọc (Ảnh 13) ghi: 'When I was twenty, I moved to the east coast, to a town just south of New York, to start a job in a department store.' → Hoàn toàn trùng khớp, chọn **A (Right)**."
+            },
+            {
+              "original_number": "22",
+              "type": "true_false_ng",
+              "prompt": "The young man who spoke to Anna wanted to buy a new jacket.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Right"
+                },
+                {
+                  "key": "B",
+                  "text": "Wrong"
+                },
+                {
+                  "key": "C",
+                  "text": "Doesn't say"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "C circled in red pen",
+              "correct_answer": "C",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified directly against Image 13. Matches red-circled C.",
+              "explanation_vi": "Đoạn 1 chỉ nói chàng trai 'was shopping in the store' (đang mua sắm trong cửa hàng), không hề đề cập anh ta muốn mua áo khoác (jacket) hay món đồ gì → Chọn **C (Doesn't say)**."
+            },
+            {
+              "original_number": "23",
+              "type": "true_false_ng",
+              "prompt": "Anna was younger than Michelle.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Right"
+                },
+                {
+                  "key": "B",
+                  "text": "Wrong"
+                },
+                {
+                  "key": "C",
+                  "text": "Doesn't say"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "A circled in red pen",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified directly against Image 13. Matches red-circled A.",
+              "explanation_vi": "Đoạn 2 viết về Michelle: 'She wasn't much older than me' (Cô ấy không lớn tuổi hơn tôi nhiều) → Nghĩa là Michelle vẫn lớn tuổi hơn Anna, tức Anna trẻ hơn Michelle → Chọn **A (Right)**."
+            },
+            {
+              "original_number": "24",
+              "type": "true_false_ng",
+              "prompt": "Michelle and the young man were students together.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Right"
+                },
+                {
+                  "key": "B",
+                  "text": "Wrong"
+                },
+                {
+                  "key": "C",
+                  "text": "Doesn't say"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "A circled in red pen",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified directly against Image 13. Matches red-circled A.",
+              "explanation_vi": "Đoạn 2 nêu: 'Then the young man told me that Michelle was in the same history class at university as he was.' (Cùng học một lớp lịch sử ở đại học) → Họ là sinh viên học cùng nhau, chọn **A (Right)**."
+            },
+            {
+              "original_number": "25",
+              "type": "true_false_ng",
+              "prompt": "Anna got a job with the same company in San Francisco.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Right"
+                },
+                {
+                  "key": "B",
+                  "text": "Wrong"
+                },
+                {
+                  "key": "C",
+                  "text": "Doesn't say"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "B circled in red pen",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified directly against Image 13. Matches red-circled B.",
+              "explanation_vi": "Đoạn 3 ghi rõ: 'I got a better job with **another** department store and moved to the west coast to work at their San Francisco store.' → Là công ty/cửa hàng **khác** (another), KHÔNG phải cùng công ty (the same company) → Chọn **B (Wrong)**."
+            },
+            {
+              "original_number": "26",
+              "type": "true_false_ng",
+              "prompt": "Anna was at work when she met the young man for the second time.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Right"
+                },
+                {
+                  "key": "B",
+                  "text": "Wrong"
+                },
+                {
+                  "key": "C",
+                  "text": "Doesn't say"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "B circled in red pen",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified directly against Image 13. Matches red-circled B.",
+              "explanation_vi": "Đoạn 3 ghi: 'One day **on my way home from work**, a young man with short brown hair passed me **in the street**...' → Cô ấy đang trên đường đi làm về ngoài phố, KHÔNG phải đang ở chỗ làm (at work) → Chọn **B (Wrong)**."
+            },
+            {
+              "original_number": "27",
+              "type": "true_false_ng",
+              "prompt": "Anna was angry when the young man spoke to her a second time.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Right"
+                },
+                {
+                  "key": "B",
+                  "text": "Wrong"
+                },
+                {
+                  "key": "C",
+                  "text": "Doesn't say"
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "C circled in red pen",
+              "correct_answer": "C",
+              "answer_confidence": "high",
+              "answer_verification_note": "Verified directly against Image 13. Matches red-circled C.",
+              "explanation_vi": "Đoạn cuối chỉ tường thuật lại câu trả lời của Anna ('No,' I answered. 'You asked me that when we met in a shop several thousand miles away, near New York.') mà không hề nói cô ấy cảm thấy tức giận hay vui vẻ → Chọn **C (Doesn't say)**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "image_index": 13,
+      "filename": "1797400651965_6703342410886711425_6703342410886711425_ee48f3bcfd43f2a57fece904feaa748c.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Photo of a printed Cambridge KET (A2 Key, old format) Reading and Writing exam booklet page (page number '40' printed at bottom-left; spine on left with edge of page 39 visible). Top instructions for Part 4 are cropped vertically along the upper edge, leaving visible fragments ('Re... / Are sent... / If there is not e... / \"Doesn't say\" (C). / For questions 21–27, mark A, B or C on your answer sheet.'). The main body is a large rectangular bordered article box titled 'We meet twice' (serif display title) with text wrapping around a black-and-white photograph in the top-right corner showing a smiling young woman holding a clipboard inside a clothing/department store. A student has highlighted evidence sentences in pink highlighter and annotated them with blue-pen labels C21, C22, C23, C24, C25, and C26.",
+      "page_header": "Page 40 | [Cropped top instructions:] ...'Doesn't say' (C). For questions 21–27, mark A, B or C on your answer sheet.",
+      "sections": [
+        {
+          "part_label": "PART 4 / QUESTIONS 21–27 (Passage)",
+          "skill_category": "Reading Comprehension",
+          "instructions": "[Partially cropped at top:] Read [the article about two strange meetings.]\nAre sent[ences 21–27 'Right' (A) or 'Wrong' (B)?]\nIf there is not e[nough information to answer 'Right' (A) or 'Wrong' (B), choose]\n'Doesn't say' (C).\nFor questions 21–27, mark A, B or C on your answer sheet.",
+          "passage_title": "We meet twice",
+          "passage_text": "My name is Anna King and I was born in a small town called Madison in Wyoming in the centre of the USA. When I was twenty, I moved to the east coast, to a town just south of New York, to start a job in a department store. One day, a young man with short brown hair who was shopping in the store looked at me and asked, 'Are you Michelle Golden?'\n\n'No,' I said. 'But do you mean Michelle Golden from Madison?' He did. I told him that I was at school with Michelle. She wasn't much older than me and people often said that we looked just like each other. Then the young man told me that Michelle was in the same history class at university as he was.\n\nSix months later, I got a better job with another department store and moved to the west coast to work at their San Francisco store. One day on my way home from work, a young man with short brown hair passed me in the street and asked, 'Are you Michelle Golden?'\n\n'No,' I answered. 'You asked me that when we met in a shop several thousand miles away, near New York.'",
+          "continuation": "continues_to_next",
+          "questions": []
+        }
+      ]
+    },
+    {
+      "image_index": 14,
+      "filename": "1797400651992_6703342410886711425_6703342410886711425_77fb75e8d81f8fa33a6f9e7a30a971e0.jpg",
+      "source_type": "photo_of_paper",
+      "visual_layout_notes": "Photo of a printed Cambridge KET (A2 Key, old format) Reading and Writing exam booklet page (Part 3, Questions 16–20 — Dialogue Matching; left-hand page with spine on right). The upper margin is cropped, cutting off the Part 3 header/instructions and clipping the right half of the Example line ('Father: Hi Sara. Did you [have a good day?]' and the top of the 'Answer:' box). Below the Example ('Sara: 0 ...... G ......') and a horizontal divider line is a two-column layout divided by a vertical rule: the left column displays the Father–Sara conversation with dotted gaps 16–20 (student wrote answers E, A, F, B, D in red pen); the right column displays the 8 response options A–H (student also penciled/wrote matching question numbers 17, 19, 20, 16, 18 in blue pen beside options A, B, D, E, F).",
+      "page_header": "[Top header cropped: PART 3 / QUESTIONS 16–20]",
+      "sections": [
+        {
+          "part_label": "PART 3 / QUESTIONS 16–20",
+          "skill_category": "Dialogue",
+          "instructions": "[Top instructions cropped in photo; standard KET Part 3: Complete the conversation between a father and his daughter. What does Sara say to her father? For questions 16–20, mark the correct letter A–H on your answer sheet.]\nExample:\nFather: Hi Sara. Did you [have a good day? — clipped]\nSara: 0 ...... G ......",
+          "passage_title": "Conversation between Father and Sara",
+          "passage_text": "Father: Hi Sara. Did you [have a good day? — clipped]\nSara: (0) G\n\nFather: Good, thanks. I played a game of golf.\nSara: (16) ..............\nFather: Oh! Why was that?\nSara: (17) ..............\nFather: Oh well. Did you play tennis this afternoon?\nSara: (18) ..............\nFather: Good for you! We must have a game at the weekend.\nSara: (19) ..............\nFather: Good idea. Would you like to go now?\nSara: (20) ..............\nFather: OK. Dinner will be ready at 7, so we can go at about 8.\n\n---\n\n**Options (A–H):**\n**A** Our teacher said we needed it – but it was so boring.\n**B** OK. But why don't we play today?\n**C** Where did you play?\n**D** Mm, I should do my homework first. Let's go later.\n**E** You're lucky! We had an extra maths lesson.\n**F** I did. It was really good. I won all my games!\n**G** Not bad. How was your day?\n**H** Then we can have dinner after our game.",
+          "continuation": null,
+          "questions": [
+            {
+              "original_number": "16",
+              "type": "dialogue",
+              "prompt": "Father: Good, thanks. I played a game of golf.\nSara: 16 ______\nFather: Oh! Why was that?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Our teacher said we needed it – but it was so boring."
+                },
+                {
+                  "key": "B",
+                  "text": "OK. But why don't we play today?"
+                },
+                {
+                  "key": "C",
+                  "text": "Where did you play?"
+                },
+                {
+                  "key": "D",
+                  "text": "Mm, I should do my homework first. Let's go later."
+                },
+                {
+                  "key": "E",
+                  "text": "You're lucky! We had an extra maths lesson."
+                },
+                {
+                  "key": "F",
+                  "text": "I did. It was really good. I won all my games!"
+                },
+                {
+                  "key": "G",
+                  "text": "Not bad. How was your day?"
+                },
+                {
+                  "key": "H",
+                  "text": "Then we can have dinner after our game."
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "E written in red pen on blank 16 (and '16' written in blue pen next to E)",
+              "correct_answer": "E",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches red-pen answer E.",
+              "explanation_vi": "Bố kể rằng bố đi chơi golf ('I played a game of golf'), và câu sau bố hỏi ngạc nhiên 'Oh! Why was that?' (Ồ! Sao lại thế?). Vậy Sara phải nói một chuyện xảy ra ở trường tương phản với sự may mắn của bố → **E** ('You're lucky! We had an extra maths lesson.' = Bố may thật! Bọn con phải học thêm một tiết Toán)."
+            },
+            {
+              "original_number": "17",
+              "type": "dialogue",
+              "prompt": "Father: Oh! Why was that?\nSara: 17 ______\nFather: Oh well. Did you play tennis this afternoon?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Our teacher said we needed it – but it was so boring."
+                },
+                {
+                  "key": "B",
+                  "text": "OK. But why don't we play today?"
+                },
+                {
+                  "key": "C",
+                  "text": "Where did you play?"
+                },
+                {
+                  "key": "D",
+                  "text": "Mm, I should do my homework first. Let's go later."
+                },
+                {
+                  "key": "E",
+                  "text": "You're lucky! We had an extra maths lesson."
+                },
+                {
+                  "key": "F",
+                  "text": "I did. It was really good. I won all my games!"
+                },
+                {
+                  "key": "G",
+                  "text": "Not bad. How was your day?"
+                },
+                {
+                  "key": "H",
+                  "text": "Then we can have dinner after our game."
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "A written in red pen on blank 17 (and '17' written in blue pen next to A)",
+              "correct_answer": "A",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches red-pen answer A.",
+              "explanation_vi": "Câu này giải thích lý do cho câu hỏi 'Why was that?' (Tại sao lại phải học thêm tiết Toán?) → **A** ('Our teacher said we needed it – but it was so boring.' = Cô giáo bảo bọn con cần học thêm – nhưng mà chán lắm). Tiếp đó bố an ủi 'Oh well...' và chuyển chủ đề."
+            },
+            {
+              "original_number": "18",
+              "type": "dialogue",
+              "prompt": "Father: Oh well. Did you play tennis this afternoon?\nSara: 18 ______\nFather: Good for you! We must have a game at the weekend.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Our teacher said we needed it – but it was so boring."
+                },
+                {
+                  "key": "B",
+                  "text": "OK. But why don't we play today?"
+                },
+                {
+                  "key": "C",
+                  "text": "Where did you play?"
+                },
+                {
+                  "key": "D",
+                  "text": "Mm, I should do my homework first. Let's go later."
+                },
+                {
+                  "key": "E",
+                  "text": "You're lucky! We had an extra maths lesson."
+                },
+                {
+                  "key": "F",
+                  "text": "I did. It was really good. I won all my games!"
+                },
+                {
+                  "key": "G",
+                  "text": "Not bad. How was your day?"
+                },
+                {
+                  "key": "H",
+                  "text": "Then we can have dinner after our game."
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "F written in red pen on blank 18 (and '18' written in blue pen next to F)",
+              "correct_answer": "F",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches red-pen answer F.",
+              "explanation_vi": "Bố hỏi câu Yes/No ở quá khứ đơn ('Did you play tennis...?') và sau đó khen 'Good for you!' (Con giỏi lắm!) → **F** ('I did. It was really good. I won all my games!' = Con có chơi. Vui lắm, con thắng hết các trận luôn!)."
+            },
+            {
+              "original_number": "19",
+              "type": "dialogue",
+              "prompt": "Father: Good for you! We must have a game at the weekend.\nSara: 19 ______\nFather: Good idea. Would you like to go now?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Our teacher said we needed it – but it was so boring."
+                },
+                {
+                  "key": "B",
+                  "text": "OK. But why don't we play today?"
+                },
+                {
+                  "key": "C",
+                  "text": "Where did you play?"
+                },
+                {
+                  "key": "D",
+                  "text": "Mm, I should do my homework first. Let's go later."
+                },
+                {
+                  "key": "E",
+                  "text": "You're lucky! We had an extra maths lesson."
+                },
+                {
+                  "key": "F",
+                  "text": "I did. It was really good. I won all my games!"
+                },
+                {
+                  "key": "G",
+                  "text": "Not bad. How was your day?"
+                },
+                {
+                  "key": "H",
+                  "text": "Then we can have dinner after our game."
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "B written in red pen on blank 19 (and '19' written in blue pen next to B)",
+              "correct_answer": "B",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches red-pen answer B.",
+              "explanation_vi": "Bố rủ chơi vào cuối tuần ('at the weekend'), câu sau bố khen 'Good idea. Would you like to go now?' (Ý hay đấy. Đi ngay bây giờ không?) → Sara đề xuất chơi luôn hôm nay: **B** ('OK. But why don't we play today?')."
+            },
+            {
+              "original_number": "20",
+              "type": "dialogue",
+              "prompt": "Father: Good idea. Would you like to go now?\nSara: 20 ______\nFather: OK. Dinner will be ready at 7, so we can go at about 8.",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Our teacher said we needed it – but it was so boring."
+                },
+                {
+                  "key": "B",
+                  "text": "OK. But why don't we play today?"
+                },
+                {
+                  "key": "C",
+                  "text": "Where did you play?"
+                },
+                {
+                  "key": "D",
+                  "text": "Mm, I should do my homework first. Let's go later."
+                },
+                {
+                  "key": "E",
+                  "text": "You're lucky! We had an extra maths lesson."
+                },
+                {
+                  "key": "F",
+                  "text": "I did. It was really good. I won all my games!"
+                },
+                {
+                  "key": "G",
+                  "text": "Not bad. How was your day?"
+                },
+                {
+                  "key": "H",
+                  "text": "Then we can have dinner after our game."
+                }
+              ],
+              "has_visual_figure": false,
+              "figure_description": null,
+              "marked_in_image": "D written in red pen on blank 20 (and '20' written in blue pen next to D)",
+              "correct_answer": "D",
+              "answer_confidence": "high",
+              "answer_verification_note": "Matches red-pen answer D.",
+              "explanation_vi": "Bố hỏi có muốn đi ngay bây giờ không ('go now?'), sau đó bố chốt 'OK. Dinner will be ready at 7, so we can go at about 8.' (Ăn tối lúc 7h rồi đi lúc 8h). Tức là Sara đề nghị đi muộn hơn chứ không đi ngay (loại H vì H nói ăn tối *sau* khi chơi) → **D** ('Mm, I should do my homework first. Let's go later.')."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
