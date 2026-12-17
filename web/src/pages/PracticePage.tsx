@@ -294,7 +294,7 @@ export const PracticePage: React.FC<PracticePageProps> = ({
   const paperMaxWidth = isSplitLayout ? 'max-w-[1280px]' : 'max-w-[960px]';
 
   return (
-    <div className="min-h-screen pb-14">
+    <div className="min-h-screen pb-24 md:pb-14">
       {/* Unified Sleek Sticky Practice Header + Integrated Horizontal Question Strip */}
       <header
         className="sticky top-0 z-20 border-b backdrop-blur-md"
@@ -306,12 +306,12 @@ export const PracticePage: React.FC<PracticePageProps> = ({
         }}
       >
         {/* Row 1: Navigation + Part Switcher + Utility Actions */}
-        <div className="mx-auto flex max-w-[1280px] flex-wrap items-center justify-between gap-2 px-3 py-1.5 sm:px-6">
-          <div className="flex min-w-0 items-center gap-1.5 sm:gap-2">
+        <div className="mx-auto flex max-w-[1280px] items-center justify-between gap-1.5 px-2.5 py-1.5 sm:gap-2 sm:px-6">
+          <div className="flex min-w-0 flex-1 items-center gap-1.5 sm:flex-none sm:gap-2">
             <Link
               to="/"
               aria-label="Quay về kho đề"
-              className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 rounded-lg px-2.5 text-xs font-semibold no-underline transition-colors hover:bg-[var(--color-muted)] sm:text-sm"
+              className="inline-flex min-h-[44px] min-w-[44px] shrink-0 items-center justify-center gap-1.5 rounded-lg px-2 text-xs font-semibold no-underline transition-colors hover:bg-[var(--color-muted)] sm:px-2.5 sm:text-sm"
               style={{ color: 'var(--color-foreground)' }}
             >
               <ArrowLeft className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -328,7 +328,7 @@ export const PracticePage: React.FC<PracticePageProps> = ({
                 const [nextTestId, nextPartId] = e.target.value.split('::');
                 navigate(`/practice/${nextTestId}/${nextPartId}`);
               }}
-              className="min-h-[44px] max-w-[205px] truncate rounded-lg border px-2.5 text-xs font-bold sm:max-w-[340px] sm:text-sm"
+              className="min-h-[44px] min-w-0 flex-1 max-w-[180px] truncate rounded-lg border px-2 text-base font-bold sm:max-w-[230px] sm:px-2.5 sm:text-sm lg:max-w-[340px]"
               style={{
                 backgroundColor: 'var(--color-background)',
                 borderColor: 'var(--color-border)',
@@ -346,14 +346,15 @@ export const PracticePage: React.FC<PracticePageProps> = ({
             </select>
           </div>
 
-          <div className="flex items-center gap-1 sm:gap-1.5">
+          <div className="flex shrink-0 items-center gap-1 sm:gap-1.5">
             {/* Instant Check Toggle */}
             <button
               type="button"
               role="switch"
               aria-checked={state.preferences.instantCheck}
+              aria-label={`Kiểm tra ngay: ${state.preferences.instantCheck ? 'Đang bật' : 'Đang tắt'}`}
               onClick={() => setInstantCheck(!state.preferences.instantCheck)}
-              className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-3 text-xs font-semibold transition-colors"
+              className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1 rounded-lg px-2 text-xs font-semibold transition-colors sm:px-3"
               style={{
                 backgroundColor: state.preferences.instantCheck
                   ? 'var(--color-success-surface)'
@@ -364,7 +365,7 @@ export const PracticePage: React.FC<PracticePageProps> = ({
               }}
             >
               <Zap className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              <span className="hidden md:inline">Kiểm tra ngay:</span>
+              <span className="hidden lg:inline">Kiểm tra ngay:</span>
               <span>{state.preferences.instantCheck ? 'Bật' : 'Tắt'}</span>
             </button>
 
@@ -427,7 +428,7 @@ export const PracticePage: React.FC<PracticePageProps> = ({
               onClick={onOpenShortcuts}
               aria-label="Mở bảng phím tắt"
               title="Phím tắt (?)"
-              className="hidden h-11 w-11 items-center justify-center rounded-lg transition-colors hover:bg-[var(--color-muted)] md:inline-flex"
+              className="hidden h-11 w-11 items-center justify-center rounded-lg transition-colors hover:bg-[var(--color-muted)] lg:inline-flex"
               style={{ color: 'var(--color-muted-foreground)' }}
             >
               <Keyboard className="h-4 w-4" aria-hidden="true" />
@@ -444,9 +445,9 @@ export const PracticePage: React.FC<PracticePageProps> = ({
           }}
         >
           <div className="mx-auto flex max-w-[1280px] items-center justify-between gap-3 px-3 py-1.5 sm:px-6">
-            {/* Scrollable Horizontal Numbered Question Pills */}
+            {/* Scrollable Horizontal Numbered Question Pills (scroll-snap) */}
             <div
-              className="flex min-w-0 flex-1 items-center gap-1.5 overflow-x-auto py-0.5"
+              className="snap-x-strip flex min-w-0 flex-1 items-center gap-1.5 overflow-x-auto py-0.5"
               role="navigation"
               aria-label={`Điều hướng câu hỏi ${part.part_label}`}
             >
@@ -647,32 +648,34 @@ export const PracticePage: React.FC<PracticePageProps> = ({
               ) : null}
             </div>
 
-            <div className="flex items-center justify-between gap-2 sm:justify-end">
+            <div className="grid grid-cols-2 gap-2 sm:flex sm:items-center sm:justify-end">
               {adjacent.prev ? (
                 <Link
                   to={`/practice/${adjacent.prev.test.id}/${adjacent.prev.part.id}`}
-                  className="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl border px-3.5 text-sm font-semibold no-underline transition-colors hover:bg-[var(--color-muted)]"
+                  className="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl border px-3 text-sm font-semibold no-underline transition-colors hover:bg-[var(--color-muted)] sm:px-3.5"
                   style={{
                     borderColor: 'var(--color-border)',
                     color: 'var(--color-foreground)',
                   }}
                 >
-                  <ChevronLeft className="h-4 w-4" aria-hidden="true" />
+                  <ChevronLeft className="h-4 w-4 shrink-0" aria-hidden="true" />
                   <span>Phần trước</span>
                 </Link>
-              ) : null}
+              ) : (
+                <span className="hidden sm:block" />
+              )}
 
               {adjacent.next ? (
                 <Link
                   to={`/practice/${adjacent.next.test.id}/${adjacent.next.part.id}`}
-                  className="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl px-4 text-sm font-semibold no-underline transition-opacity hover:opacity-90"
+                  className="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl px-3 text-sm font-semibold no-underline transition-opacity hover:opacity-90 sm:px-4"
                   style={{
                     backgroundColor: 'var(--color-primary)',
                     color: 'var(--color-on-primary)',
                   }}
                 >
-                  <span>Phần tiếp theo</span>
-                  <ChevronRight className="h-4 w-4" aria-hidden="true" />
+                  <span>Phần tiếp</span>
+                  <ChevronRight className="h-4 w-4 shrink-0" aria-hidden="true" />
                 </Link>
               ) : null}
             </div>

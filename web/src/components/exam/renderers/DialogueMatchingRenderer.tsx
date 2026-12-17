@@ -2,6 +2,7 @@ import React, { useMemo } from 'react';
 import { CheckCircle2, MessageSquare } from 'lucide-react';
 import { renderInlineRichText, renderParagraphsRichText } from '../../../utils/richText';
 import { ExplanationDrawer } from '../ExplanationDrawer';
+import { MobileStimulusPeek } from '../MobileStimulusPeek';
 import { QuestionActionBar } from './QuestionActionBar';
 import type { PartRendererProps } from './rendererTypes';
 
@@ -20,6 +21,8 @@ export const DialogueMatchingRenderer: React.FC<PartRendererProps> = ({
   onToggleFlag,
   onToggleHint,
   onOpenImageForQuestion,
+  studyRevealMode = false,
+  explanationsExpanded = true,
 }) => {
   const replyBankStimulus = useMemo(
     () =>
@@ -74,8 +77,94 @@ export const DialogueMatchingRenderer: React.FC<PartRendererProps> = ({
     return map;
   }, [part.questions, getAnswer]);
 
+  const renderReplyBankContent = () => (
+    <div className="space-y-2">
+      {bankOptions.map((opt) => {
+        const keyUpper = opt.key.toUpperCase();
+        const paired = usedByKey[keyUpper] ?? [];
+        const isSelectedForActive =
+          activeQuestion &&
+          getAnswer(activeQuestion.id).trim().toUpperCase() === keyUpper;
+
+        return (
+          <button
+            key={opt.key}
+            type="button"
+            disabled={mode === 'mock_review'}
+            onClick={() => {
+              if (activeQuestion && mode !== 'mock_review') {
+                onChangeAnswer(activeQuestion, keyUpper);
+              }
+            }}
+            className="flex min-h-[48px] w-full items-start gap-3 rounded-lg border px-3.5 py-2.5 text-left text-sm transition-colors disabled:cursor-default"
+            style={{
+              backgroundColor: isSelectedForActive
+                ? 'var(--color-info-surface)'
+                : 'var(--color-card)',
+              color: isSelectedForActive
+                ? 'var(--color-info-ink)'
+                : 'var(--paper-ink)',
+              borderColor: isSelectedForActive
+                ? 'var(--color-primary)'
+                : 'var(--color-border)',
+            }}
+          >
+            <span
+              className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-xs font-extrabold"
+              style={{
+                fontFamily: 'var(--font-mono)',
+                backgroundColor: isSelectedForActive
+                  ? 'var(--color-primary)'
+                  : 'var(--ket-badge-bg)',
+                color: isSelectedForActive
+                  ? 'var(--color-on-primary)'
+                  : 'var(--ket-badge-ink)',
+              }}
+            >
+              {opt.key}
+            </span>
+            <div className="flex-1 leading-relaxed">
+              <div>{renderInlineRichText(opt.text)}</div>
+              {paired.length > 0 ? (
+                <div className="mt-1 flex flex-wrap gap-1">
+                  {paired.map((num) => (
+                    <span
+                      key={num}
+                      className="inline-flex items-center gap-0.5 rounded px-1.5 py-0.5 text-[10px] font-bold"
+                      style={{
+                        fontFamily: 'var(--font-mono)',
+                        backgroundColor: 'var(--color-info-surface)',
+                        color: 'var(--color-info-ink)',
+                      }}
+                    >
+                      <CheckCircle2 className="h-3 w-3" aria-hidden="true" />
+                      <span>#{num}</span>
+                    </span>
+                  ))}
+                </div>
+              ) : null}
+            </div>
+          </button>
+        );
+      })}
+    </div>
+  );
+
   return (
-    <div className="space-y-5">
+    <div className="space-y-4">
+      {/* Mobile & Portrait-Tablet Sticky Quick-Peek for Reply Bank A-H */}
+      {bankOptions.length > 0 ? (
+        <MobileStimulusPeek
+          label={replyBankStimulus?.title || 'Xem khung phương án (A–H)'}
+          subtitle={
+            activeQuestion
+              ? `Đang chọn câu ${activeQuestion.original_number} — Bấm phương án để nối nhanh`
+              : 'Mở nhanh danh sách A–H ngay trên câu hỏi'
+          }
+        >
+          {renderReplyBankContent()}
+        </MobileStimulusPeek>
+      ) : null}
       {/* Optional dialogue script context card with live interactive numbered slots */}
       {scriptStimulus?.text ? (
         <div
@@ -240,7 +329,8 @@ export const DialogueMatchingRenderer: React.FC<PartRendererProps> = ({
                 >
                   {optionKeys.map((letter) => {
                     const isSelected = answer === letter;
-                    const isRightKey = checked && letter === correctKey;
+                    const showKey = checked || studyRevealMode;
+                    const isRightKey = showKey && letter === correctKey;
                     const isWrongSelected = checked && isSelected && !correct;
 
                     let bg = 'var(--color-background)';
@@ -301,6 +391,8 @@ export const DialogueMatchingRenderer: React.FC<PartRendererProps> = ({
                         : undefined
                     }
                     showHintControl={mode === 'practice'}
+                    studyRevealMode={studyRevealMode}
+                    defaultExpanded={explanationsExpanded}
                   />
                 ) : null}
               </article>
@@ -308,8 +400,8 @@ export const DialogueMatchingRenderer: React.FC<PartRendererProps> = ({
           })}
         </div>
 
-        {/* Right: Sticky A-H Reply / Option Bank */}
-        <div className="lg:sticky lg:top-28 lg:max-h-[calc(100vh-8.5rem)] lg:overflow-y-auto lg:pr-1 lg:col-span-5">
+        {/* Right: Sticky A-H Reply / Option Bank (Desktop) */}
+        <div className="hidden lg:sticky lg:top-28 lg:block lg:max-h-[calc(100vh-8.5rem)] lg:overflow-y-auto lg:pr-1 lg:col-span-5">
           <div
             className="rounded-xl border p-4"
             style={{
@@ -328,76 +420,7 @@ export const DialogueMatchingRenderer: React.FC<PartRendererProps> = ({
               {replyBankStimulus?.title || 'Ngân hàng phương án (A–H)'}
             </h3>
 
-            <div className="space-y-2">
-              {bankOptions.map((opt) => {
-                const keyUpper = opt.key.toUpperCase();
-                const paired = usedByKey[keyUpper] ?? [];
-                const isSelectedForActive =
-                  activeQuestion &&
-                  getAnswer(activeQuestion.id).trim().toUpperCase() === keyUpper;
-
-                return (
-                  <button
-                    key={opt.key}
-                    type="button"
-                    disabled={mode === 'mock_review'}
-                    onClick={() => {
-                      if (activeQuestion && mode !== 'mock_review') {
-                        onChangeAnswer(activeQuestion, keyUpper);
-                      }
-                    }}
-                    className="flex min-h-[48px] w-full items-start gap-3 rounded-lg border px-3.5 py-2.5 text-left text-sm transition-colors disabled:cursor-default"
-                    style={{
-                      backgroundColor: isSelectedForActive
-                        ? 'var(--color-info-surface)'
-                        : 'var(--color-card)',
-                      color: isSelectedForActive
-                        ? 'var(--color-info-ink)'
-                        : 'var(--paper-ink)',
-                      borderColor: isSelectedForActive
-                        ? 'var(--color-primary)'
-                        : 'var(--color-border)',
-                    }}
-                  >
-                    <span
-                      className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-xs font-extrabold"
-                      style={{
-                        fontFamily: 'var(--font-mono)',
-                        backgroundColor: isSelectedForActive
-                          ? 'var(--color-primary)'
-                          : 'var(--ket-badge-bg)',
-                        color: isSelectedForActive
-                          ? 'var(--color-on-primary)'
-                          : 'var(--ket-badge-ink)',
-                      }}
-                    >
-                      {opt.key}
-                    </span>
-                    <div className="flex-1 leading-relaxed">
-                      <div>{renderInlineRichText(opt.text)}</div>
-                      {paired.length > 0 ? (
-                        <div className="mt-1 flex flex-wrap gap-1">
-                          {paired.map((num) => (
-                            <span
-                              key={num}
-                              className="inline-flex items-center gap-0.5 rounded px-1.5 py-0.5 text-[10px] font-bold"
-                              style={{
-                                fontFamily: 'var(--font-mono)',
-                                backgroundColor: 'var(--color-info-surface)',
-                                color: 'var(--color-info-ink)',
-                              }}
-                            >
-                              <CheckCircle2 className="h-3 w-3" aria-hidden="true" />
-                              <span>#{num}</span>
-                            </span>
-                          ))}
-                        </div>
-                      ) : null}
-                    </div>
-                  </button>
-                );
-              })}
-            </div>
+            {renderReplyBankContent()}
           </div>
         </div>
       </div>

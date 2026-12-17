@@ -26,6 +26,7 @@ export const GuidedWritingRenderer: React.FC<PartRendererProps> = ({
   onOpenImageForQuestion,
   writingChecks = {},
   onToggleWritingCheck,
+  studyRevealMode = false,
 }) => {
   const [showSampleById, setShowSampleById] = useState<Record<string, boolean>>({});
   const promptStimulus = part.stimuli[0] ?? null;
@@ -45,7 +46,8 @@ export const GuidedWritingRenderer: React.FC<PartRendererProps> = ({
           'Trả lời đủ ý hỏi thứ ba và đúng độ dài 25–35 từ',
         ];
         const checks = writingChecks[question.id] ?? [];
-        const sampleOpen = Boolean(showSampleById[question.id]) || mode === 'mock_review';
+        const sampleOpen =
+          Boolean(showSampleById[question.id]) || mode === 'mock_review' || studyRevealMode;
         const flagged = isFlagged(question.id);
 
         return (

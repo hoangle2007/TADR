@@ -3,8 +3,10 @@ import { HashRouter, Navigate, Route, Routes, useLocation } from 'react-router-d
 import { ProgressProvider } from './store/progressStore';
 import { SkipLink } from './components/layout/SkipLink';
 import { TopNavBar } from './components/layout/TopNavBar';
+import { MobileBottomNav } from './components/layout/MobileBottomNav';
 import { ShortcutsModal } from './components/exam/ShortcutsModal';
 import { PartHubPage } from './pages/PartHubPage';
+import { FullStudyPage } from './pages/FullStudyPage';
 import { PracticePage } from './pages/PracticePage';
 import { MockExamPage } from './pages/MockExamPage';
 import { ReviewPage } from './pages/ReviewPage';
@@ -33,6 +35,7 @@ const AppShell: React.FC = () => {
 
       <Routes>
         <Route path="/" element={<PartHubPage />} />
+        <Route path="/full" element={<FullStudyPage />} />
         <Route
           path="/practice/:testId/:partId"
           element={
@@ -55,6 +58,7 @@ const AppShell: React.FC = () => {
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
 
+      <MobileBottomNav />
       <ShortcutsModal open={shortcutsOpen} onClose={() => setShortcutsOpen(false)} />
     </div>
   );

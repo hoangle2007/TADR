@@ -26,6 +26,8 @@ export const McqListRenderer: React.FC<PartRendererProps> = ({
   onToggleFlag,
   onToggleHint,
   onOpenImageForQuestion,
+  studyRevealMode = false,
+  explanationsExpanded = true,
 }) => {
   const [eliminated, setEliminated] = useState<Record<string, boolean>>({});
 
@@ -165,7 +167,8 @@ export const McqListRenderer: React.FC<PartRendererProps> = ({
               {options.map((opt) => {
                 const keyUpper = opt.key.toUpperCase();
                 const isSelected = answer === keyUpper;
-                const isRightOption = checked && keyUpper === correctKey;
+                const showKey = checked || studyRevealMode;
+                const isRightOption = showKey && keyUpper === correctKey;
                 const isWrongSelected = checked && isSelected && !correct;
                 const isEliminated = Boolean(eliminated[`${question.id}::${keyUpper}`]);
 
@@ -277,6 +280,8 @@ export const McqListRenderer: React.FC<PartRendererProps> = ({
                     : undefined
                 }
                 showHintControl={mode === 'practice'}
+                studyRevealMode={studyRevealMode}
+                defaultExpanded={explanationsExpanded}
               />
             ) : null}
           </article>

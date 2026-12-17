@@ -28,6 +28,7 @@ from typing import Any
 
 ROOT = Path(r"g:\onTADR")
 RAW_DIR = ROOT / "data" / "raw"
+ENRICHED_DIR = ROOT / "data" / "enriched"
 OUT_PATH = ROOT / "data" / "exam_master.json"
 
 ALLOWED_QUESTION_TYPES = {
@@ -431,6 +432,10 @@ def transform_question(
         "answer_confidence": conf,
         "answer_verification_note": note,
         "explanation_vi": explanation,
+        "translation_vi": None,
+        "step_by_step_vi": [],
+        "wrong_options_vi": None,
+        "exam_tip_vi": None,
         "hint_vi": build_hint_vi(explanation, q_type, part_label),
         "grammar_point": None,
         "key_vocab": [],
@@ -1866,6 +1871,70 @@ def build_test2_listening(by_idx: dict[int, dict[str, Any]]) -> dict[str, Any]:
     }
 
 
+def load_enrichment_slices() -> dict[str, dict[str, Any]]:
+    """Load g:\onTADR\data\enriched\slice_*.json into a validated {question_id: enrichment} map."""
+    slice_files = sorted(glob.glob(str(ENRICHED_DIR / "slice_*.json")))
+    if not slice_files:
+        raise RuntimeError(f"No enrichment slice files found in {ENRICHED_DIR}")
+    merged: dict[str, dict[str, Any]] = {}
+    for sf in slice_files:
+        with open(sf, encoding="utf-8") as fh:
+            data = json.load(fh)
+        raw_items = data.get("items")
+        if isinstance(raw_items, dict):
+            pairs = list(raw_items.items())
+        elif isinstance(raw_items, list):
+            pairs = [(it.get("id"), it) for it in raw_items]
+        else:
+            raise RuntimeError(f"Unexpected items container in {sf}: {type(raw_items).__name__}")
+        for qid, item in pairs:
+            key = str(qid or item.get("id") or "").strip()
+            if not key:
+                raise RuntimeError(f"Empty question id in {sf}")
+            if key in merged:
+                raise RuntimeError(f"Duplicate enriched question id {key!r} in {sf}")
+            merged[key] = item
+    return merged
+
+
+def merge_enrichment(master: dict[str, Any], enriched_map: dict[str, dict[str, Any]]) -> int:
+    """
+    Merge verified Vietnamese tutor enrichments onto every question by exact ID.
+    STRICTLY preserves existing correct_answer, accepted_answers, marked_in_image,
+    marked_matches_key, explanation_vi, stimuli, image_rotations, and dataset_notes.
+    """
+    master_ids: set[str] = set()
+    merged_count = 0
+    for t in master["tests"]:
+        for paper in t["papers"]:
+            for part in paper["parts"]:
+                for q in part["questions"]:
+                    qid = q["id"]
+                    master_ids.add(qid)
+                    enr = enriched_map.get(qid)
+                    if enr is None:
+                        raise RuntimeError(f"Missing enrichment entry for question id {qid!r}")
+                    q["translation_vi"] = str(enr["translation_vi"]).strip()
+                    q["step_by_step_vi"] = [str(step).strip() for step in enr["step_by_step_vi"]]
+                    q["wrong_options_vi"] = str(enr["wrong_options_vi"]).strip()
+                    q["exam_tip_vi"] = str(enr["exam_tip_vi"]).strip()
+                    q["grammar_point"] = str(enr["grammar_point"]).strip()
+                    q["hint_vi"] = str(enr["hint_vi"]).strip()
+                    q["key_vocab"] = [
+                        {
+                            "word": str(v["word"]).strip(),
+                            "meaning_vi": str(v["meaning_vi"]).strip(),
+                        }
+                        for v in enr["key_vocab"]
+                    ]
+                    merged_count += 1
+
+    unmatched = sorted(set(enriched_map.keys()) - master_ids)
+    if unmatched:
+        raise RuntimeError(f"Unmatched enrichment question IDs not in master: {unmatched}")
+    return merged_count
+
+
 def validate_master(master: dict[str, Any], by_idx: dict[int, dict[str, Any]]) -> dict[str, Any]:
     """Strict schema & referential integrity check against architecture.md Section 4.1."""
     assert master["schema_version"] == "1.0.0"
@@ -1877,6 +1946,7 @@ def validate_master(master: dict[str, Any], by_idx: dict[int, dict[str, Any]]) -
         "papers": 0,
         "parts": 0,
         "questions": 0,
+        "enriched": 0,
         "high": 0,
         "medium": 0,
         "needs_review": 0,
@@ -1912,6 +1982,30 @@ def validate_master(master: dict[str, Any], by_idx: dict[int, dict[str, Any]]) -
                         assert q["stimulus_id"] in stim_ids, f"Dangling stimulus_id {q['stimulus_id']} on {qid}"
                     assert q["correct_answer"], f"Empty correct_answer on {qid}"
                     assert q["explanation_vi"], f"Empty explanation_vi on {qid}"
+                    # Strict enrichment assertions across 160/160 questions
+                    for req_str in ("translation_vi", "wrong_options_vi", "exam_tip_vi", "grammar_point", "hint_vi"):
+                        val = q.get(req_str)
+                        assert isinstance(val, str) and val.strip(), f"Empty {req_str} on {qid}"
+                    steps = q.get("step_by_step_vi")
+                    assert (
+                        isinstance(steps, list)
+                        and len(steps) >= 2
+                        and all(isinstance(s, str) and s.strip() for s in steps)
+                    ), f"Invalid step_by_step_vi on {qid}"
+                    vocab = q.get("key_vocab")
+                    assert (
+                        isinstance(vocab, list)
+                        and len(vocab) >= 2
+                        and all(
+                            isinstance(v, dict)
+                            and isinstance(v.get("word"), str)
+                            and v["word"].strip()
+                            and isinstance(v.get("meaning_vi"), str)
+                            and v["meaning_vi"].strip()
+                            for v in vocab
+                        )
+                    ), f"Invalid key_vocab on {qid}"
+                    stats["enriched"] += 1
                     assert (ROOT / q["source_image"]).exists(), f"Missing image {q['source_image']} on {qid}"
                     used_images.add(q["source_image"])
                     conf = q["answer_confidence"]
@@ -1930,6 +2024,7 @@ def validate_master(master: dict[str, Any], by_idx: dict[int, dict[str, Any]]) -
     assert not unused, f"Unused raw images: {unused}"
     assert len(used_images) == 34, f"Expected 34 used images, got {len(used_images)}"
     assert stats["questions"] == 160, f"Expected 160 total questions, got {stats['questions']}"
+    assert stats["enriched"] == 160, f"Expected 160 enriched questions, got {stats['enriched']}"
     return stats
 
 
@@ -1992,6 +2087,9 @@ def main() -> None:
         "tests": tests,
     }
 
+    enriched_map = load_enrichment_slices()
+    merged_count = merge_enrichment(master, enriched_map)
+
     stats = validate_master(master, by_idx)
     master["meta"]["verification_summary"] = {
         "high_confidence": stats["high"],
@@ -2006,6 +2104,7 @@ def main() -> None:
 
     print("SUCCESS: Built and validated", OUT_PATH)
     print(f"  Tests: {stats['tests']} | Papers: {stats['papers']} | Parts: {stats['parts']} | Questions: {stats['questions']}")
+    print(f"  Enriched questions merged & verified: {merged_count}/160 (strict assertions passed)")
     print(f"  Source images verified on disk: 34/34 | Rotated images tagged: {len(image_rotations)}")
     print(
         f"  Verification: high={stats['high']}, medium={stats['medium']}, "

@@ -178,6 +178,10 @@ export interface ExamQuestion {
   answer_confidence: 'high' | 'medium' | 'needs_review';
   answer_verification_note: string | null;
   explanation_vi: string;
+  translation_vi?: string | null;
+  step_by_step_vi?: string[];
+  wrong_options_vi?: string | null;
+  exam_tip_vi?: string | null;
   hint_vi?: string | null;
   grammar_point?: string | null;
   key_vocab?: { word: string; meaning_vi: string }[];

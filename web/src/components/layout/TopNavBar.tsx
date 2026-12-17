@@ -2,6 +2,7 @@ import React, { useMemo, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import {
   BookOpenCheck,
+  BookOpenText,
   Database,
   Download,
   Flag,
@@ -136,12 +137,12 @@ export const TopNavBar: React.FC<TopNavBarProps> = ({ onOpenShortcuts }) => {
             </div>
           </Link>
 
-          {/* Right: 2 Primary Nav Tabs + Clean Borderless Utility Icon Group */}
+          {/* Right: Desktop Primary Nav Tabs (hidden < md, moved to MobileBottomNav) + Clean Utility Icons */}
           <nav aria-label="Điều hướng chính" className="flex items-center gap-1 sm:gap-2">
             <Link
               to="/"
               aria-label="Kho đề"
-              className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 rounded-lg px-3 text-xs font-semibold no-underline transition-colors sm:text-sm"
+              className="hidden min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 rounded-lg px-3 text-sm font-semibold no-underline transition-colors md:inline-flex"
               style={{
                 backgroundColor:
                   location.pathname === '/' ? 'var(--color-muted)' : 'transparent',
@@ -152,13 +153,32 @@ export const TopNavBar: React.FC<TopNavBarProps> = ({ onOpenShortcuts }) => {
               }}
             >
               <Home className="h-4 w-4 shrink-0" aria-hidden="true" />
-              <span className="hidden md:inline">Kho đề</span>
+              <span>Kho đề</span>
+            </Link>
+
+            <Link
+              to="/full"
+              aria-label="Menu Full Đề"
+              className="hidden min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 rounded-lg px-3 text-sm font-semibold no-underline transition-colors md:inline-flex"
+              style={{
+                backgroundColor:
+                  location.pathname === '/full'
+                    ? 'var(--color-info-surface)'
+                    : 'transparent',
+                color:
+                  location.pathname === '/full'
+                    ? 'var(--color-info-ink)'
+                    : 'var(--color-muted-foreground)',
+              }}
+            >
+              <BookOpenText className="h-4 w-4 shrink-0" aria-hidden="true" />
+              <span>Menu Full Đề</span>
             </Link>
 
             <Link
               to="/review"
               aria-label="Ôn sai và đánh dấu"
-              className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 rounded-lg px-3 text-xs font-semibold no-underline transition-colors sm:text-sm"
+              className="hidden min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 rounded-lg px-3 text-sm font-semibold no-underline transition-colors md:inline-flex"
               style={{
                 backgroundColor:
                   location.pathname === '/review'
@@ -171,7 +191,7 @@ export const TopNavBar: React.FC<TopNavBarProps> = ({ onOpenShortcuts }) => {
               }}
             >
               <Flag className="h-4 w-4 shrink-0" aria-hidden="true" />
-              <span className="hidden sm:inline">Ôn sai & Đánh dấu</span>
+              <span>Ôn sai & Đánh dấu</span>
               {reviewCount > 0 ? (
                 <span
                   className="inline-flex min-w-[20px] items-center justify-center rounded-full px-1.5 py-0.5 text-[11px] font-bold tabular-nums"
@@ -187,12 +207,12 @@ export const TopNavBar: React.FC<TopNavBarProps> = ({ onOpenShortcuts }) => {
             </Link>
 
             <span
-              className="mx-0.5 hidden h-5 w-px sm:block"
+              className="mx-0.5 hidden h-5 w-px md:block"
               style={{ backgroundColor: 'var(--color-border)' }}
               aria-hidden="true"
             />
 
-            {/* Borderless Utility Icon Group */}
+            {/* Clean Borderless Utility Icon Group (Spacious on 360px phones!) */}
             <div className="flex items-center gap-0.5">
               <button
                 type="button"
@@ -236,7 +256,7 @@ export const TopNavBar: React.FC<TopNavBarProps> = ({ onOpenShortcuts }) => {
                 onClick={onOpenShortcuts}
                 aria-label="Mở bảng phím tắt"
                 title="Phím tắt (?)"
-                className="hidden h-11 w-11 items-center justify-center rounded-lg transition-colors hover:bg-[var(--color-muted)] sm:inline-flex"
+                className="hidden h-11 w-11 items-center justify-center rounded-lg transition-colors hover:bg-[var(--color-muted)] md:inline-flex"
                 style={{ color: 'var(--color-muted-foreground)' }}
               >
                 <Keyboard className="h-4 w-4" aria-hidden="true" />

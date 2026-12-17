@@ -95,3 +95,54 @@ export function resolveImageUrl(filename: string): string {
   }
   return `./images/${filename}`;
 }
+
+export interface CanonicalImageMeta {
+  filename: string;
+  pageNumber: number | null;
+  caption: string;
+  defaultRotationDeg: number;
+}
+
+const canonicalImagesCache: CanonicalImageMeta[] = (() => {
+  const byFile = new Map<string, CanonicalImageMeta>();
+
+  for (const { test, paper, part } of allPartsCache) {
+    const paperShort = paper.paper_type === 'listening' ? 'Listening' : 'R&W';
+    part.source_images.forEach((filename, idx) => {
+      if (!filename || byFile.has(filename)) return;
+      const pageNum = part.source_pages[idx] ?? part.source_pages[0] ?? null;
+      byFile.set(filename, {
+        filename,
+        pageNumber: pageNum,
+        caption: `${test.title} • ${paperShort} • ${part.part_label}`,
+        defaultRotationDeg: getDefaultImageRotation(
+          filename,
+          part.image_rotations?.[filename] ?? part.default_rotation_deg
+        ),
+      });
+    });
+
+    for (const q of part.questions) {
+      if (!q.source_image || byFile.has(q.source_image)) continue;
+      byFile.set(q.source_image, {
+        filename: q.source_image,
+        pageNumber: q.page_number,
+        caption: `${test.title} • ${paperShort} • ${part.part_label}`,
+        defaultRotationDeg: getDefaultImageRotation(
+          q.source_image,
+          q.default_rotation_deg ?? part.image_rotations?.[q.source_image]
+        ),
+      });
+    }
+  }
+
+  return Array.from(byFile.values()).sort((a, b) => {
+    const pa = a.pageNumber ?? 9999;
+    const pb = b.pageNumber ?? 9999;
+    return pa - pb;
+  });
+})();
+
+export function getAllCanonicalImages(): CanonicalImageMeta[] {
+  return canonicalImagesCache;
+}

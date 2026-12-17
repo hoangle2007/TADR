@@ -20,6 +20,8 @@ export const OpenClozeRenderer: React.FC<PartRendererProps> = ({
   onToggleFlag,
   onToggleHint,
   onOpenImageForQuestion,
+  studyRevealMode = false,
+  explanationsExpanded = true,
 }) => {
   const passageStimulus = useMemo(
     () => part.stimuli.find((s) => Boolean(s.text && s.text.trim())),
@@ -156,8 +158,8 @@ export const OpenClozeRenderer: React.FC<PartRendererProps> = ({
                           onCheckSingle(q);
                         }
                       }}
-                      placeholder="..."
-                      className="ket-dotted-input w-28 sm:w-32"
+                      placeholder={studyRevealMode ? q.correct_answer : '...'}
+                      className="ket-dotted-input min-w-[84px] w-24 max-w-full text-base sm:w-32"
                       style={{
                         minHeight: '36px',
                         padding: '2px 6px',
@@ -165,14 +167,18 @@ export const OpenClozeRenderer: React.FC<PartRendererProps> = ({
                           ? correct
                             ? 'var(--color-success)'
                             : 'var(--color-destructive)'
-                          : isActive
-                            ? 'var(--color-primary)'
-                            : 'var(--color-border-strong)',
+                          : studyRevealMode
+                            ? 'var(--color-success)'
+                            : isActive
+                              ? 'var(--color-primary)'
+                              : 'var(--color-border-strong)',
                         backgroundColor: checked
                           ? correct
                             ? 'var(--color-success-surface)'
                             : 'var(--color-destructive-surface)'
-                          : undefined,
+                          : studyRevealMode && !answer.trim()
+                            ? 'var(--color-success-surface)'
+                            : undefined,
                         color: checked
                           ? correct
                             ? 'var(--color-success-ink)'
@@ -248,7 +254,7 @@ export const OpenClozeRenderer: React.FC<PartRendererProps> = ({
                     }
                   }}
                   placeholder="Nhập 1 từ tiếng Anh..."
-                  className="ket-dotted-input mt-2 w-full max-w-xs"
+                  className="ket-dotted-input mt-2 w-full max-w-xs text-base"
                 />
               </article>
             );
@@ -314,6 +320,8 @@ export const OpenClozeRenderer: React.FC<PartRendererProps> = ({
                         : undefined
                     }
                     showHintControl={mode === 'practice'}
+                    studyRevealMode={studyRevealMode}
+                    defaultExpanded={explanationsExpanded}
                   />
                 </div>
               );

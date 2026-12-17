@@ -2,6 +2,7 @@ import React, { useMemo } from 'react';
 import { ClipboardList, FileText, Mail } from 'lucide-react';
 import { renderInlineRichText, renderParagraphsRichText } from '../../../utils/richText';
 import { ExplanationDrawer } from '../ExplanationDrawer';
+import { MobileStimulusPeek } from '../MobileStimulusPeek';
 import { QuestionActionBar } from './QuestionActionBar';
 import type { PartRendererProps } from './rendererTypes';
 
@@ -20,6 +21,8 @@ export const InfoTransferRenderer: React.FC<PartRendererProps> = ({
   onToggleFlag,
   onToggleHint,
   onOpenImageForQuestion,
+  studyRevealMode = false,
+  explanationsExpanded = true,
 }) => {
   const sourceStimuli = useMemo(
     () =>
@@ -37,76 +40,93 @@ export const InfoTransferRenderer: React.FC<PartRendererProps> = ({
     [part.stimuli]
   );
 
-  return (
-    <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-start">
-      {/* Left: Sticky Dual Source Cards (Ad/Poster + Email/Note) */}
-      <div className="space-y-4 lg:sticky lg:top-28 lg:max-h-[calc(100vh-8.5rem)] lg:overflow-y-auto lg:pr-1 lg:col-span-6">
-        {sourceStimuli.map((stim) => (
-          <React.Fragment key={stim.id}>
-            {stim.text ? (
-              <article
-                className="rounded-xl border-2 p-5 sm:p-6"
-                style={{
-                  backgroundColor: 'var(--notice-bg)',
-                  borderColor: 'var(--notice-border-ink)',
-                }}
-              >
-                {stim.title ? (
-                  <div
-                    className="mb-3 flex items-center gap-2 border-b pb-2.5"
-                    style={{ borderColor: 'var(--color-border)' }}
+  const renderSourceCards = () => (
+    <div className="space-y-4">
+      {sourceStimuli.map((stim) => (
+        <React.Fragment key={stim.id}>
+          {stim.text ? (
+            <article
+              className="rounded-xl border-2 p-4 sm:p-6"
+              style={{
+                backgroundColor: 'var(--notice-bg)',
+                borderColor: 'var(--notice-border-ink)',
+              }}
+            >
+              {stim.title ? (
+                <div
+                  className="mb-3 flex items-center gap-2 border-b pb-2.5"
+                  style={{ borderColor: 'var(--color-border)' }}
+                >
+                  <FileText
+                    className="h-4 w-4 shrink-0"
+                    style={{ color: 'var(--color-primary)' }}
+                    aria-hidden="true"
+                  />
+                  <h3
+                    className="text-sm font-extrabold uppercase tracking-wide sm:text-base"
+                    style={{ color: 'var(--paper-ink)' }}
                   >
-                    <FileText
-                      className="h-4 w-4 shrink-0"
-                      style={{ color: 'var(--color-primary)' }}
-                      aria-hidden="true"
-                    />
-                    <h3
-                      className="text-base font-extrabold uppercase tracking-wide"
-                      style={{ color: 'var(--paper-ink)' }}
-                    >
-                      {stim.title}
-                    </h3>
-                  </div>
-                ) : null}
-                <div className="ket-reading-prose text-base">
-                  {renderParagraphsRichText(stim.text)}
+                    {stim.title}
+                  </h3>
                 </div>
-              </article>
-            ) : null}
+              ) : null}
+              <div className="ket-reading-prose text-base">
+                {renderParagraphsRichText(stim.text)}
+              </div>
+            </article>
+          ) : null}
 
-            {stim.secondary_card ? (
-              <article
-                className="rounded-xl border p-5 sm:p-6"
-                style={{
-                  backgroundColor: 'var(--color-card)',
-                  borderColor: 'var(--color-border)',
-                  boxShadow: 'var(--shadow-sm)',
-                }}
-              >
-                {stim.secondary_card.title ? (
-                  <div
-                    className="mb-3 flex items-center gap-2 border-b pb-2.5"
-                    style={{ borderColor: 'var(--color-border)' }}
-                  >
-                    <Mail
-                      className="h-4 w-4 shrink-0"
-                      style={{ color: 'var(--color-primary)' }}
-                      aria-hidden="true"
-                    />
-                    <h3 className="text-base font-bold" style={{ color: 'var(--paper-ink)' }}>
-                      {stim.secondary_card.title}
-                    </h3>
-                  </div>
-                ) : null}
-                <div className="ket-reading-prose text-base">
-                  {renderParagraphsRichText(stim.secondary_card.text)}
+          {stim.secondary_card ? (
+            <article
+              className="rounded-xl border p-4 sm:p-6"
+              style={{
+                backgroundColor: 'var(--color-card)',
+                borderColor: 'var(--color-border)',
+                boxShadow: 'var(--shadow-sm)',
+              }}
+            >
+              {stim.secondary_card.title ? (
+                <div
+                  className="mb-3 flex items-center gap-2 border-b pb-2.5"
+                  style={{ borderColor: 'var(--color-border)' }}
+                >
+                  <Mail
+                    className="h-4 w-4 shrink-0"
+                    style={{ color: 'var(--color-primary)' }}
+                    aria-hidden="true"
+                  />
+                  <h3 className="text-sm font-bold sm:text-base" style={{ color: 'var(--paper-ink)' }}>
+                    {stim.secondary_card.title}
+                  </h3>
                 </div>
-              </article>
-            ) : null}
-          </React.Fragment>
-        ))}
-      </div>
+              ) : null}
+              <div className="ket-reading-prose text-base">
+                {renderParagraphsRichText(stim.secondary_card.text)}
+              </div>
+            </article>
+          ) : null}
+        </React.Fragment>
+      ))}
+    </div>
+  );
+
+  return (
+    <div>
+      {sourceStimuli.length > 0 ? (
+        <MobileStimulusPeek
+          label="Xem 2 nguồn tin gốc (Quảng cáo & Email)"
+          subtitle="Mở xem thông tin gốc ngay phía trên phiếu điền"
+          defaultOpen
+        >
+          {renderSourceCards()}
+        </MobileStimulusPeek>
+      ) : null}
+
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-start">
+        {/* Left: Sticky Dual Source Cards (Desktop) */}
+        <div className="hidden lg:sticky lg:top-28 lg:block lg:max-h-[calc(100vh-8.5rem)] lg:overflow-y-auto lg:pr-1 lg:col-span-6">
+          {renderSourceCards()}
+        </div>
 
       {/* Right: Framed Booking / Notes Form Card with shaded [51]-[55] badges */}
       <div className="lg:col-span-6">
@@ -217,14 +237,16 @@ export const InfoTransferRenderer: React.FC<PartRendererProps> = ({
                           onCheckSingle(question);
                         }
                       }}
-                      placeholder="Điền thông tin..."
-                      className="ket-dotted-input min-w-[140px] flex-1"
+                      placeholder={studyRevealMode ? question.correct_answer : 'Điền thông tin...'}
+                      className="ket-dotted-input min-w-[84px] w-full max-w-full flex-1 text-base"
                       style={{
                         borderBottomColor: checked
                           ? correct
                             ? 'var(--color-success)'
                             : 'var(--color-destructive)'
-                          : undefined,
+                          : studyRevealMode
+                            ? 'var(--color-success)'
+                            : undefined,
                       }}
                     />
                     {question.blank_suffix ? (
@@ -251,6 +273,8 @@ export const InfoTransferRenderer: React.FC<PartRendererProps> = ({
                           : undefined
                       }
                       showHintControl={mode === 'practice'}
+                      studyRevealMode={studyRevealMode}
+                      defaultExpanded={explanationsExpanded}
                     />
                   ) : null}
                 </div>
@@ -271,6 +295,7 @@ export const InfoTransferRenderer: React.FC<PartRendererProps> = ({
           ) : null}
         </div>
       </div>
+    </div>
     </div>
   );
 };

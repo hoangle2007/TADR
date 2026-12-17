@@ -1,0 +1,733 @@
+{
+  "slice": 1,
+  "range": [0, 39],
+  "items": {
+    "t1-rw-p1-q1": {
+      "id": "t1-rw-p1-q1",
+      "translation_vi": "Bạn có thể học cách vẽ tranh ở đây.",
+      "step_by_step_vi": [
+        "Bước 1: Xác định từ khóa hành động 'learn how to paint' (học cách vẽ tranh) trong câu đề.",
+        "Bước 2: Quét các biển báo liên quan đến nghệ thuật (B, C, D, F, G, H) và đối chiếu biển B: 'Monica's art class will be in room 31 today' (Lớp học mỹ thuật của Monica hôm nay ở phòng 31).",
+        "Bước 3: Cụm 'art class' (lớp học mỹ thuật/vẽ) đồng nghĩa trực tiếp với 'learn how to paint' → Chọn B."
+      ],
+      "wrong_options_vi": "Biển C ('Talk on 16th-century artists') chỉ là buổi nói chuyện về lịch sử họa sĩ, không dạy vẽ. Biển F ('all paint half-price') bán sơn giảm giá, biển G ('Wet Paint!') cảnh báo sơn ướt, còn biển H ('Sale of paintings') là buổi bán tranh — đều không phải nơi học vẽ.",
+      "exam_tip_vi": "Mẹo: Trong KET Part 1, tránh bẫy lặp từ y hệt ('paint' ở F, G hay 'paintings' ở H) — đáp án đúng thường dùng từ đồng nghĩa như 'learn how to paint' ↔ 'art class'.",
+      "grammar_point": "Paraphrase biển báo (Synonyms)",
+      "hint_vi": "Tìm biển báo nhắc đến một lớp học về mỹ thuật thay vì chỉ bán sơn, bán tranh hay cảnh báo sơn ướt.",
+      "key_vocab": [
+        { "word": "learn how to + V (phr)", "meaning_vi": "học cách làm gì" },
+        { "word": "paint (v/n)", "meaning_vi": "vẽ tranh / sơn" },
+        { "word": "art class (n)", "meaning_vi": "lớp học mỹ thuật, lớp vẽ" }
+      ]
+    },
+    "t1-rw-p1-q2": {
+      "id": "t1-rw-p1-q2",
+      "translation_vi": "Nếu bạn đi mua sắm ở đây tuần này, bạn sẽ trả ít tiền hơn bình thường rất nhiều.",
+      "step_by_step_vi": [
+        "Bước 1: Gạch chân cụm từ khóa 'go shopping here this week' (mua sắm tuần này) và 'pay much less than usual' (trả ít hơn nhiều so với bình thường).",
+        "Bước 2: So sánh với biển F: 'Homestore — all paint half-price – for one month only' (Cửa hàng Homestore — tất cả sơn giảm nửa giá, chỉ trong một tháng).",
+        "Bước 3: 'half-price' (giảm 50%) khớp hoàn toàn với 'pay much less than usual', và ưu đãi kéo dài 1 tháng nên chắc chắn áp dụng cho tuần này → Chọn F."
+      ],
+      "wrong_options_vi": "Biển H ('Sale of paintings starts Monday') chỉ là buổi bán tranh bắt đầu từ thứ Hai, không hề nhắc tới việc giảm giá rẻ hơn bình thường. Biển E ('on sale inside') đã dùng cho câu ví dụ 0 và chỉ nghĩa là 'đang bày bán', không phải 'giảm giá'. Biển C chỉ thu phí £2 vào nghe nói chuyện, không phải cửa hàng mua sắm.",
+      "exam_tip_vi": "Mẹo: Nhớ phân biệt 'on sale' (đang được bày bán) với 'half-price / 50% off / cheaper / reduced' (giảm giá, trả ít tiền hơn).",
+      "grammar_point": "Paraphrase giá cả (Price & Discounts)",
+      "hint_vi": "Tìm biển báo của một cửa hàng đang có chương trình giảm giá mạnh (giảm một nửa giá).",
+      "key_vocab": [
+        { "word": "half-price (adj/adv)", "meaning_vi": "giảm một nửa giá (giảm 50%)" },
+        { "word": "less than usual (phr)", "meaning_vi": "ít hơn bình thường" },
+        { "word": "go shopping (phr)", "meaning_vi": "đi mua sắm" }
+      ]
+    },
+    "t1-rw-p1-q3": {
+      "id": "t1-rw-p1-q3",
+      "translation_vi": "Nơi này không mở cửa vào tất cả các ngày trong tuần.",
+      "step_by_step_vi": [
+        "Bước 1: Nắm rõ nghĩa câu đề: 'not open every day' = có ít nhất một ngày đóng cửa.",
+        "Bước 2: Tìm trong các biển báo từ trái nghĩa với 'open' là 'closed' → Biển D ghi: 'The Art Centre library is now closed on Fridays' (Thư viện Trung tâm Nghệ thuật hiện đóng cửa vào các ngày thứ Sáu).",
+        "Bước 3: Đóng cửa vào các ngày thứ Sáu đồng nghĩa với việc không mở cửa mỗi ngày → Chọn D."
+      ],
+      "wrong_options_vi": "Lưu ý vết bút chì cũ khoanh nhầm vào biển C trong ảnh đề gốc: biển C ('City Museum — Talk on 16th-century artists — Wednesday, 6.30 pm') chỉ báo lịch của một buổi thuyết trình diễn ra vào thứ Tư, KHÔNG nói bảo tàng chỉ mở thứ Tư hay đóng cửa các ngày khác. Biển H chỉ báo ngày bắt đầu mở bán tranh (thứ Hai), không nói lịch đóng cửa hàng tuần.",
+      "exam_tip_vi": "Mẹo: Cặp diễn đạt nghịch đảo kinh điển trong KET: 'not open every day' ↔ 'closed on [days]' (ví dụ: closed on Fridays / Mondays).",
+      "grammar_point": "Diễn đạt phủ định đồng nghĩa (Antonyms)",
+      "hint_vi": "Tìm biển báo dùng từ trái nghĩa với 'open' kèm tên một ngày trong tuần.",
+      "key_vocab": [
+        { "word": "closed (adj)", "meaning_vi": "đóng cửa" },
+        { "word": "library (n)", "meaning_vi": "thư viện" },
+        { "word": "on Fridays (phr)", "meaning_vi": "vào các ngày thứ Sáu (lặp lại hằng tuần)" }
+      ]
+    },
+    "t1-rw-p1-q4": {
+      "id": "t1-rw-p1-q4",
+      "translation_vi": "Bạn sẽ không phải chờ lâu trước khi nhận được ảnh của mình.",
+      "step_by_step_vi": [
+        "Bước 1: Xác định hai từ khóa cốt lõi: 'won't have to wait long' (không phải đợi lâu) và 'get your pictures' (lấy ảnh của bạn).",
+        "Bước 2: Đối chiếu với biển A: 'Passport photographs are ready in 5 minutes' (Ảnh hộ chiếu có sẵn sau 5 phút).",
+        "Bước 3: 'photographs' đồng nghĩa với 'pictures', còn 'ready in 5 minutes' khớp tuyệt đối với 'won't have to wait long' → Chọn A."
+      ],
+      "wrong_options_vi": "Lưu ý vết bút chì cũ đánh dấu nhầm biển H trong ảnh đề gốc: biển H có chữ 'paintings' (tranh vẽ) dễ làm nhầm với 'pictures', nhưng biển H chỉ bán tranh từ thứ Hai (thậm chí phải chờ tới thứ Hai) chứ không phải lấy ảnh nhanh. Biển E nói về bưu thiếp ('Postcards') đã dùng cho Ví dụ 0 và cũng không đề cập thời gian chờ.",
+      "exam_tip_vi": "Mẹo: Luôn kiểm tra đủ cả 2 vế ý nghĩa của câu đề (ở đây là 'nhận ảnh' + 'không phải đợi lâu') để không dính bẫy từ liên quan như 'paintings'.",
+      "grammar_point": "Paraphrase thời gian & Từ đồng nghĩa",
+      "hint_vi": "Tìm biển báo cho biết ảnh của bạn sẽ sẵn sàng chỉ trong một khoảng thời gian rất ngắn tính bằng phút.",
+      "key_vocab": [
+        { "word": "passport photograph (n)", "meaning_vi": "ảnh hộ chiếu, ảnh thẻ" },
+        { "word": "ready (adj)", "meaning_vi": "sẵn sàng, đã làm xong" },
+        { "word": "wait long (phr)", "meaning_vi": "chờ đợi lâu" },
+        { "word": "picture (n)", "meaning_vi": "bức ảnh, bức tranh" }
+      ]
+    },
+    "t1-rw-p1-q5": {
+      "id": "t1-rw-p1-q5",
+      "translation_vi": "Có người vừa mới sơn một cánh cửa trong tòa nhà này.",
+      "step_by_step_vi": [
+        "Bước 1: Phân tích manh mối thì Hiện tại hoàn thành 'has just painted' (vừa mới sơn xong → sơn vẫn còn ướt) và địa điểm 'a door in this building' (một cánh cửa/lối vào).",
+        "Bước 2: Đọc biển G: 'Wet Paint! Please use other entrance' (Sơn ướt! Vui lòng đi lối vào khác).",
+        "Bước 3: 'Wet Paint!' chứng tỏ vừa mới sơn xong và 'other entrance' (lối vào khác) chứng tỏ cửa lối vào này vừa được sơn → Chọn G."
+      ],
+      "wrong_options_vi": "Biển F ('all paint half-price') bán hộp sơn giảm giá chứ không sơn cửa. Biển B là lớp học vẽ tranh ('art class'), còn biển H là bán tranh ('Sale of paintings') — cả ba đều không có dấu hiệu cửa vừa mới sơn.",
+      "exam_tip_vi": "Mẹo: Biển báo 'Wet Paint!' (Sơn ướt!) luôn suy ra hành động vừa mới xảy ra ở thì Hiện tại hoàn thành ('has just painted').",
+      "grammar_point": "Suy luận ngữ cảnh & Hiện tại hoàn thành",
+      "hint_vi": "Khi một cánh cửa vừa mới sơn xong thì lớp sơn đang ở trạng thái như thế nào, và người qua lại phải đi lối nào?",
+      "key_vocab": [
+        { "word": "wet paint (n)", "meaning_vi": "sơn ướt (vừa mới sơn)" },
+        { "word": "entrance (n)", "meaning_vi": "lối vào, cổng vào" },
+        { "word": "has just + V3/ed (phr)", "meaning_vi": "vừa mới làm gì xong" }
+      ]
+    },
+    "t1-rw-p2-q6": {
+      "id": "t1-rw-p2-q6",
+      "translation_vi": "Với một số khu cắm trại, bạn phải gọi điện và đặt chỗ trước khi đi.",
+      "step_by_step_vi": [
+        "Bước 1: Đọc ngữ cảnh câu: trước khi đến một số khu cắm trại ('campsites'), bạn cần gọi điện ('phone') để làm gì?",
+        "Bước 2: Xét nghĩa động từ của 3 đáp án sau 'phone and': A 'book' (đặt chỗ trước), B 'take' (lấy/mang theo), C 'spend' (tiêu tiền/dành thời gian).",
+        "Bước 3: Cụm quen thuộc 'phone and book' (gọi điện đặt chỗ trước) là lựa chọn duy nhất hợp nghĩa tự nhiên → Chọn A."
+      ],
+      "wrong_options_vi": "B 'take' (lấy/mang theo) cần tân ngữ theo sau như 'take a tent' và không đi sau 'phone and' với nghĩa giữ chỗ. C 'spend' (dành thời gian / chi tiêu tiền) bắt buộc phải có danh từ chỉ tiền hoặc thời gian phía sau ('spend money / time').",
+      "exam_tip_vi": "Mẹo: Trong đề KET, 'book' không chỉ là danh từ (quyển sách) mà còn rất hay xuất hiện với vai trò động từ = đặt trước (book a hotel / table / ticket / campsite).",
+      "grammar_point": "Từ vựng: Động từ 'book' (Đặt chỗ)",
+      "hint_vi": "Khi muốn chắc chắn còn chỗ ở khách sạn hay khu cắm trại, bạn gọi điện để làm hành động gì trước khi đi?",
+      "key_vocab": [
+        { "word": "campsite (n)", "meaning_vi": "khu cắm trại" },
+        { "word": "book (v)", "meaning_vi": "đặt chỗ, đặt vé trước" },
+        { "word": "phone (v)", "meaning_vi": "gọi điện thoại" }
+      ]
+    },
+    "t1-rw-p2-q7": {
+      "id": "t1-rw-p2-q7",
+      "translation_vi": "Một số người bật nhạc to ở khu cắm trại nên ở đó có thể rất ồn ào.",
+      "step_by_step_vi": [
+        "Bước 1: Tìm manh mối nguyên nhân - kết quả qua liên từ 'so' (vì vậy): nguyên nhân là 'Some people play loud music' (một số người mở nhạc to).",
+        "Bước 2: Chọn tính từ mô tả trạng thái nơi chốn ('it' = khu cắm trại) tương ứng với âm thanh lớn ('loud music').",
+        "Bước 3: C 'noisy' (ồn ào) khớp trực tiếp với 'loud music' → Chọn C."
+      ],
+      "wrong_options_vi": "A 'angry' (tức giận) là cảm xúc của con người, không dùng để mô tả không gian 'it' (khu cắm trại). B 'busy' (đông đúc/bận rộn) nói về số lượng người hoặc công việc, không phải kết quả trực tiếp của việc bật nhạc to.",
+      "exam_tip_vi": "Mẹo: Gặp liên từ 'so' (nên/vì vậy), luôn tìm từ khóa cùng trường nghĩa ở vế trước: 'loud music' (nhạc to) → đi thẳng tới 'noisy' (ồn ào).",
+      "grammar_point": "Tính từ mô tả nơi chốn (Adjectives)",
+      "hint_vi": "Hãy nhìn cụm nguyên nhân 'play loud music' trước chữ 'so' để chọn tính từ miêu tả âm thanh của khu cắm trại.",
+      "key_vocab": [
+        { "word": "loud (adj)", "meaning_vi": "to, lớn (âm thanh)" },
+        { "word": "noisy (adj)", "meaning_vi": "ồn ào" },
+        { "word": "busy (adj)", "meaning_vi": "đông đúc, bận rộn" }
+      ]
+    },
+    "t1-rw-p2-q8": {
+      "id": "t1-rw-p2-q8",
+      "translation_vi": "Một trong những điều tuyệt nhất khi đi cắm trại là ăn sáng ở ngoài trời.",
+      "step_by_step_vi": [
+        "Bước 1: Quan sát danh từ đứng ngay sau chỗ trống là 'breakfast' (bữa sáng).",
+        "Bước 2: Nhớ cụm động từ cố định (collocation) đi với các bữa ăn trong tiếng Anh là 'have breakfast / lunch / dinner'.",
+        "Bước 3: Sau động từ to be 'is', ta dùng dạng danh động từ V-ing ('having') để chỉ một hoạt động → 'having breakfast outside' → Chọn B."
+      ],
+      "wrong_options_vi": "A 'doing' (làm) không bao giờ đi với bữa ăn (không nói 'do breakfast'). C 'putting' (đặt/để) mang nghĩa đặt đồ vật lên đâu đó, hoàn toàn sai nghĩa khi ghép với 'breakfast'.",
+      "exam_tip_vi": "Mẹo: Luôn dùng động từ 'have' (chứ không dùng 'do' hay 'make' khi nói ăn) cho các bữa ăn: have breakfast, have lunch, have dinner, have a meal.",
+      "grammar_point": "Collocation: have + bữa ăn",
+      "hint_vi": "Hãy nhớ động từ cố định nào đi với danh từ 'breakfast' để mang nghĩa là 'ăn sáng'.",
+      "key_vocab": [
+        { "word": "have breakfast (phr)", "meaning_vi": "ăn sáng" },
+        { "word": "outside (adv)", "meaning_vi": "ở ngoài trời, bên ngoài" },
+        { "word": "one of the + so sánh nhất (phr)", "meaning_vi": "một trong những ... nhất" }
+      ]
+    },
+    "t1-rw-p2-q9": {
+      "id": "t1-rw-p2-q9",
+      "translation_vi": "Dùng cốc và đĩa nhựa khi đi cắm trại thì tốt hơn vì chúng không dễ bị vỡ.",
+      "step_by_step_vi": [
+        "Bước 1: Xác định chủ ngữ 'they' thay thế cho 'plastic cups and plates' (cốc và đĩa bằng nhựa).",
+        "Bước 2: Hỏi ưu điểm của đồ nhựa so với đồ sứ/thủy tinh là gì? → Đồ nhựa không dễ bị vỡ ('don't break easily').",
+        "Bước 3: Động từ A 'break' (vỡ, gãy) khớp hoàn toàn với chủ ngữ là cốc, đĩa → Chọn A."
+      ],
+      "wrong_options_vi": "B 'hurt' nghĩa là đau hoặc làm ai đó bị thương (dùng cho người/bộ phận cơ thể như 'my leg hurts'), không dùng cho cốc đĩa. C 'fail' nghĩa là thất bại, thi trượt hoặc máy móc hỏng hóc, không dùng cho cốc đĩa nhựa.",
+      "exam_tip_vi": "Mẹo: Phân biệt rõ: đồ vật bị vỡ/gãy dùng 'break'; người/bộ phận cơ thể bị đau dùng 'hurt'; bài thi/kế hoạch thất bại dùng 'fail'.",
+      "grammar_point": "Từ vựng dễ nhầm (break vs hurt vs fail)",
+      "hint_vi": "So với cốc thủy tinh hay đĩa sứ, ưu điểm lớn nhất của cốc và đĩa nhựa khi bị rơi là gì?",
+      "key_vocab": [
+        { "word": "plastic (adj/n)", "meaning_vi": "bằng nhựa / chất liệu nhựa" },
+        { "word": "break (v)", "meaning_vi": "vỡ, làm vỡ, gãy" },
+        { "word": "hurt (v)", "meaning_vi": "đau, làm bị thương" },
+        { "word": "easily (adv)", "meaning_vi": "một cách dễ dàng" }
+      ]
+    },
+    "t1-rw-p2-q10": {
+      "id": "t1-rw-p2-q10",
+      "translation_vi": "Một rắc rối khi đi cắm trại là phải đảm bảo côn trùng không chui vào trong lều.",
+      "step_by_step_vi": [
+        "Bước 1: Quan sát từ đứng ngay trước chỗ trống là 'making' và phía sau là một mệnh đề đầy đủ 'insects don't get into the tent'.",
+        "Bước 2: Nhớ cấu trúc cụm cố định 'make sure (that) + S + V' mang nghĩa đảm bảo / chắc chắn rằng điều gì xảy ra hoặc không xảy ra.",
+        "Bước 3: Ghép vào câu: 'making sure insects don't get into the tent' vừa chuẩn ngữ pháp vừa trọn nghĩa → Chọn C."
+      ],
+      "wrong_options_vi": "A 'careful' đi với 'be careful' (cẩn thận), KHÔNG đi với động từ 'make' (không nói 'make careful'). B 'clear' có cụm 'make it clear that...' (nói rõ rằng...) nhưng phải có tân ngữ 'it' và sai nghĩa trong ngữ cảnh phòng côn trùng vào lều.",
+      "exam_tip_vi": "Mẹo: Học thuộc lòng cặp vàng 'make sure + mệnh đề' = đảm bảo rằng (còn 'careful' luôn đi với 'be careful').",
+      "grammar_point": "Collocation: make sure (that) + S + V",
+      "hint_vi": "Chú ý động từ 'making' đứng ngay trước chỗ trống — tính từ nào kết hợp với 'make' để tạo thành cụm nghĩa là 'đảm bảo rằng'?",
+      "key_vocab": [
+        { "word": "make sure (phr)", "meaning_vi": "đảm bảo, chắc chắn rằng" },
+        { "word": "insect (n)", "meaning_vi": "côn trùng" },
+        { "word": "get into (phr v)", "meaning_vi": "chui vào, đi vào trong" },
+        { "word": "tent (n)", "meaning_vi": "cái lều" }
+      ]
+    },
+    "t1-rw-p3a-q11": {
+      "id": "t1-rw-p3a-q11",
+      "translation_vi": "— Bộ phim đó có hay không? — Cũng ổn đấy.",
+      "step_by_step_vi": [
+        "Bước 1: Xác định loại câu mở đầu: 'Is it a good film?' là câu hỏi xin ý kiến/đánh giá về một bộ phim ('it').",
+        "Bước 2: Tìm câu trả lời trực tiếp nêu nhận xét về 'it' (bộ phim): B 'It's OK.' (Nó cũng được / tạm ổn).",
+        "Bước 3: Câu B khớp cả đại từ 'it' lẫn chức năng đánh giá mức độ hay của phim → Chọn B."
+      ],
+      "wrong_options_vi": "A 'That's right.' (Đúng vậy) và C 'I don't agree.' (Tôi không đồng ý) chỉ dùng để phản hồi một câu khẳng định nêu quan điểm (ví dụ: 'It's a great film!'), không dùng để trả lời câu hỏi Yes/No xin ý kiến.",
+      "exam_tip_vi": "Mẹo: Đừng vội nghĩ câu hỏi Yes/No bắt buộc phải trả lời có chữ 'Yes' hoặc 'No' — trong giao tiếp tự nhiên, 'It's OK.' / 'Not really.' rất hay là đáp án đúng.",
+      "grammar_point": "Hội thoại: Hỏi & Đưa ý kiến",
+      "hint_vi": "Người nói đang đặt câu hỏi xin nhận xét về bộ phim ('it'), không phải đưa ra lời khẳng định để bạn đồng ý hay phản đối.",
+      "key_vocab": [
+        { "word": "It's OK (phr)", "meaning_vi": "Cũng ổn, tạm được" },
+        { "word": "That's right (phr)", "meaning_vi": "Đúng vậy" },
+        { "word": "agree (v)", "meaning_vi": "đồng ý" }
+      ]
+    },
+    "t1-rw-p3a-q12": {
+      "id": "t1-rw-p3a-q12",
+      "translation_vi": "— Tối nay mình sẽ đi dự tiệc nhà Tom. — Mình đi cùng được không?",
+      "step_by_step_vi": [
+        "Bước 1: Chú ý thì và mốc thời gian của câu nói: 'I'm going to Tom's party tonight' (tối nay mới diễn ra → kế hoạch tương lai gần).",
+        "Bước 2: Kiểm tra từng câu đáp theo logic thời gian và ngữ cảnh: A 'Can I go too?' (Mình đi cùng với được không?) khớp hoàn hảo với việc một người thông báo sắp đi tiệc.",
+        "Bước 3: Hai phương án còn lại lệch thời điểm nên loại → Chọn A."
+      ],
+      "wrong_options_vi": "B 'Let's go.' (Đi thôi nào!) dùng để rủ nhau xuất phát ngay lập tức và hàm ý hai người đã hẹn đi cùng nhau từ trước. C 'Was it good?' (Bữa tiệc có vui không?) dùng thì Quá khứ đơn ('Was'), mâu thuẫn với 'tonight' (tối nay chưa diễn ra).",
+      "exam_tip_vi": "Mẹo: Trong KET Part 3, luôn soi kỹ THÌ động từ và trạng từ thời gian ('tonight' ≠ 'Was') — đây là cách loại đáp án nhiễu nhanh nhất.",
+      "grammar_point": "Hội thoại: Kế hoạch tương lai (Present Continuous)",
+      "hint_vi": "Chú ý mốc thời gian 'tonight' (tối nay, chưa xảy ra) để loại phương án sai thì và chọn câu hỏi xin đi cùng tự nhiên.",
+      "key_vocab": [
+        { "word": "tonight (adv)", "meaning_vi": "tối nay" },
+        { "word": "too (adv)", "meaning_vi": "cũng, đi cùng" },
+        { "word": "party (n)", "meaning_vi": "bữa tiệc" }
+      ]
+    },
+    "t1-rw-p3a-q13": {
+      "id": "t1-rw-p3a-q13",
+      "translation_vi": "— Bạn làm mất đồng hồ khi nào thế? — Một tháng trước.",
+      "step_by_step_vi": [
+        "Bước 1: Xác định từ để hỏi 'When' (Khi nào) và trợ động từ quá khứ 'did' trong 'When did you lose your watch?'.",
+        "Bước 2: Câu hỏi 'When did...?' yêu cầu một mốc thời gian trong quá khứ (thường đi với 'ago', 'yesterday', 'last week').",
+        "Bước 3: C 'A month ago.' (Một tháng trước) trả lời đúng mốc thời gian quá khứ → Chọn C."
+      ],
+      "wrong_options_vi": "A 'Once a week.' (Mỗi tuần một lần) dùng để trả lời câu hỏi tần suất 'How often...?'. B 'For six days.' (Trong 6 ngày) dùng để trả lời câu hỏi khoảng thời gian 'How long...?', không dùng cho 'When did...?'.",
+      "exam_tip_vi": "Mẹo: Nhớ bộ ba hỏi thời gian: When did...? → ... ago; How long...? → For ...; How often...? → Once/Twice a week.",
+      "grammar_point": "Câu hỏi quá khứ (When did... / ago)",
+      "hint_vi": "Câu hỏi dùng 'When did...?' hỏi một thời điểm cụ thể trong quá khứ, không hỏi tần suất hay khoảng thời gian kéo dài.",
+      "key_vocab": [
+        { "word": "lose (v)", "meaning_vi": "làm mất" },
+        { "word": "watch (n)", "meaning_vi": "đồng hồ đeo tay" },
+        { "word": "ago (adv)", "meaning_vi": "trước đây (dùng với Quá khứ đơn)" },
+        { "word": "once a week (phr)", "meaning_vi": "một lần một tuần" }
+      ]
+    },
+    "t1-rw-p3a-q14": {
+      "id": "t1-rw-p3a-q14",
+      "translation_vi": "— Xin lỗi, mình không hiểu ý bạn. — Để mình giải thích lại nhé.",
+      "step_by_step_vi": [
+        "Bước 1: Xác định tình huống: người thứ nhất nói 'Sorry, I don't understand you.' (Xin lỗi, mình không hiểu bạn đang nói gì).",
+        "Bước 2: Người thứ hai (chính là người vừa nói điều khó hiểu) cần phản hồi như thế nào để giúp người kia hiểu? → Đề nghị giải thích lại.",
+        "Bước 3: A 'Let me explain.' (Để mình giải thích) là lời đáp tự nhiên và hợp vai nhất → Chọn A."
+      ],
+      "wrong_options_vi": "B 'I don't know.' (Mình không biết) trả lời vô lý vì bản thân mình vừa nói ra điều đó. C 'What does it mean?' (Nó nghĩa là gì?) lại là câu hỏi ngược lại như thể người thứ hai cũng không hiểu, sai vai giao tiếp.",
+      "exam_tip_vi": "Mẹo: Nhớ cấu trúc lịch sự 'Let me + V (nguyên mẫu)' = Để tôi làm gì giúp bạn (Let me explain / Let me help you / Let me check).",
+      "grammar_point": "Hội thoại: Đề nghị giúp đỡ (Let me + V)",
+      "hint_vi": "Khi người nghe báo họ không hiểu lời bạn vừa nói, bạn nên chủ động làm gì để họ hiểu rõ hơn?",
+      "key_vocab": [
+        { "word": "understand (v)", "meaning_vi": "hiểu" },
+        { "word": "explain (v)", "meaning_vi": "giải thích" },
+        { "word": "mean (v)", "meaning_vi": "có nghĩa là" }
+      ]
+    },
+    "t1-rw-p3a-q15": {
+      "id": "t1-rw-p3a-q15",
+      "translation_vi": "— Chúng ta rủ Paul đi cùng nhé? — Nếu bạn thích (Được thôi).",
+      "step_by_step_vi": [
+        "Bước 1: Nhận diện cấu trúc đề nghị 'Shall we + V...?' trong 'Shall we ask Paul to come with us?' (Chúng ta rủ Paul đi cùng nhé?).",
+        "Bước 2: Để đáp lại một lời đề nghị/gợi ý, ta cần một câu đồng ý hoặc từ chối nhẹ nhàng.",
+        "Bước 3: C 'If you like.' (Nếu bạn thích / Tùy bạn, được thôi) là cách đồng ý rất phổ biến trong tiếng Anh giao tiếp → Chọn C."
+      ],
+      "wrong_options_vi": "A 'I believe it.' (Tôi tin điều đó) dùng khi nghe một thông tin/câu chuyện, không dùng để đáp lại lời rủ rê. B 'I'm sure.' (Tôi chắc chắn) dùng để xác nhận độ chắc chắn của sự việc, không khớp với câu đề nghị 'Shall we...?'.",
+      "exam_tip_vi": "Mẹo: Gặp câu đề nghị 'Shall we...?' hoặc 'Would you like to...?', các câu đáp đồng ý hay gặp nhất trong KET là: 'Yes, please.', 'Good idea!', 'All right.', và 'If you like.'.",
+      "grammar_point": "Hội thoại: Đáp lại lời đề nghị (Shall we...?)",
+      "hint_vi": "'Shall we...?' là một lời gợi ý — hãy chọn câu đáp thể hiện sự đồng ý nhẹ nhàng với gợi ý đó.",
+      "key_vocab": [
+        { "word": "Shall we...? (phr)", "meaning_vi": "Chúng ta ... nhé? (đề nghị)" },
+        { "word": "If you like (phr)", "meaning_vi": "Nếu bạn thích / Được thôi" },
+        { "word": "ask someone to V (phr)", "meaning_vi": "rủ / nhờ ai làm gì" }
+      ]
+    },
+    "t1-rw-p3b-q16": {
+      "id": "t1-rw-p3b-q16",
+      "translation_vi": "Lily: Tàu của bạn mấy giờ tới? — Jennifer: Chắc tàu sẽ đến vào đầu giờ chiều. — Lily: Được rồi. Mình sẽ ra đón bạn.",
+      "step_by_step_vi": [
+        "Bước 1: Đọc câu hỏi ngay trước chỗ trống (16): Lily hỏi 'What time is your train?' (Tàu của bạn mấy giờ tới?).",
+        "Bước 2: Tìm trong danh sách A–H câu có đại từ 'It' (thay cho 'your train') và nói về giờ tàu đến ('arrive') → Câu E: 'It should arrive early afternoon.'",
+        "Bước 3: Kiểm tra câu sau của Lily: 'OK. I'll meet you.' (Được, mình sẽ ra đón bạn) nối mạch cực kỳ tự nhiên → Chọn E."
+      ],
+      "wrong_options_vi": "Câu A ('I have to go home at 6 o'clock.') là bẫy rất dễ nhầm vì có giờ ('6 o'clock'), nhưng câu A nói về giờ phải về nhà chứ không phải giờ tàu của Jennifer tới chỗ Lily. Các câu khác (C, D, F, G, H) không hề nhắc đến tàu hay thời gian đến.",
+      "exam_tip_vi": "Mẹo: Khi nối hội thoại Part 3b, luôn đối chiếu đại từ thay thế: 'your train' (vật số ít) → câu đáp dùng 'It' + động từ liên quan ('arrive').",
+      "grammar_point": "Liên kết hội thoại (Đại từ 'it' & Thời gian)",
+      "hint_vi": "Lily hỏi giờ tàu ('your train') tới để ra đón — hãy tìm câu có đại từ 'It' và động từ chỉ việc đến nơi.",
+      "key_vocab": [
+        { "word": "arrive (v)", "meaning_vi": "đến nơi, tới nơi" },
+        { "word": "early afternoon (phr)", "meaning_vi": "đầu giờ chiều" },
+        { "word": "meet (v)", "meaning_vi": "đón, gặp gỡ" }
+      ]
+    },
+    "t1-rw-p3b-q17": {
+      "id": "t1-rw-p3b-q17",
+      "translation_vi": "Lily: Được rồi. Mình sẽ ra đón bạn. Tối hôm đó bạn có muốn đi chơi bên ngoài không? — Jennifer: Mình nghĩ mình sẽ mệt đấy. Chúng mình ở nhà thôi nhé? — Lily: Nếu bạn muốn vậy.",
+      "step_by_step_vi": [
+        "Bước 1: Đọc câu hỏi trước (17): Lily rủ 'Would you like to go out that evening?' (Tối hôm đó bạn có muốn ra ngoài chơi không?).",
+        "Bước 2: Đọc manh mối quan trọng ngay sau (17): Lily đáp 'If you want to.' (Nếu bạn muốn thế) → chứng tỏ Jennifer đã đưa ra một đề nghị khác để Lily chiều theo.",
+        "Bước 3: Đối chiếu câu G: 'I think I'll be tired. Shall we just stay at home?' (Mình nghĩ mình sẽ mệt. Ở nhà thôi nhé?) đối lập trực tiếp với 'go out' và khớp câu đồng ý 'If you want to.' → Chọn G."
+      ],
+      "wrong_options_vi": "Câu A ('I have to go home at 6 o'clock.') vô lý vì Jennifer đang đến chơi cuối tuần với Lily (đến tận thứ Bảy mới đi trung tâm thương mại). Câu H ('Great! What should I bring to wear?') dành cho buổi tiệc tối thứ Bảy (câu 19) chứ không khớp với câu đáp 'If you want to.' của Lily.",
+      "exam_tip_vi": "Mẹo: Trong Part 3b, câu ĐỨNG SAU chỗ trống thường là chìa khóa vàng: 'If you want to.' báo hiệu chỗ trống là một câu đề nghị ('Shall we...?').",
+      "grammar_point": "Liên kết hội thoại (Từ chối & Đề nghị thay thế)",
+      "hint_vi": "Để ý câu đáp 'If you want to.' ngay sau chỗ trống — Jennifer không muốn ra ngoài ('go out') mà đề nghị phương án ngược lại.",
+      "key_vocab": [
+        { "word": "go out (phr v)", "meaning_vi": "đi ra ngoài chơi" },
+        { "word": "stay at home (phr)", "meaning_vi": "ở nhà" },
+        { "word": "tired (adj)", "meaning_vi": "mệt mỏi" }
+      ]
+    },
+    "t1-rw-p3b-q18": {
+      "id": "t1-rw-p3b-q18",
+      "translation_vi": "Lily: Nếu bạn muốn vậy. Rồi thứ Bảy chúng mình có thể đi trung tâm thương mại mới. — Jennifer: Mình nghe nói chỗ đó lớn lắm. — Lily: Và buổi tối mình có thể đi tiệc nhà Oliver.",
+      "step_by_step_vi": [
+        "Bước 1: Xác định chủ đề mới Lily vừa đưa ra trước (18): 'the new shopping centre' (trung tâm thương mại mới).",
+        "Bước 2: Vì câu sau Lily chuyển tiếp luôn bằng 'And in the evening...' (không trả lời câu hỏi nào), nên chỗ trống (18) nhiều khả năng là một câu nhận xét chứ không phải câu hỏi.",
+        "Bước 3: Câu C ('I've heard it's really big.' — Mình nghe nói nó lớn lắm) dùng đại từ 'it' chỉ 'the new shopping centre' và là lời nhận xét rất khớp → Chọn C."
+      ],
+      "wrong_options_vi": "Các câu hỏi như D ('Is he still living...?'), F ('How long will we stay with him...?') đều dùng 'he/him' (chỉ người nam), trong khi Oliver thậm chí chưa được nhắc đến ở câu 18. Câu H hỏi về trang phục, không hợp vì câu sau Lily không trả lời câu hỏi đó.",
+      "exam_tip_vi": "Mẹo: Kiểm tra xem câu sau chỗ trống có trả lời một câu hỏi hay không — nếu câu sau mở đầu bằng 'And...' (thêm kế hoạch mới), chỗ trống thường là một câu bình luận/cảm thán.",
+      "grammar_point": "Liên kết hội thoại (Nhận xét địa điểm)",
+      "hint_vi": "Chỗ trống cần một câu nhận xét về 'the new shopping centre' bằng đại từ 'it', vì câu sau Lily không trả lời câu hỏi nào mà nói tiếp kế hoạch buổi tối.",
+      "key_vocab": [
+        { "word": "shopping centre (n)", "meaning_vi": "trung tâm thương mại" },
+        { "word": "I've heard (that)... (phr)", "meaning_vi": "Mình nghe nói là..." },
+        { "word": "really big (phr)", "meaning_vi": "rất lớn, rất to" }
+      ]
+    },
+    "t1-rw-p3b-q19": {
+      "id": "t1-rw-p3b-q19",
+      "translation_vi": "Lily: Và buổi tối chúng mình có thể đi tiệc nhà Oliver. — Jennifer: Tuyệt quá! Mình nên mang theo gì để mặc? — Lily: Ồ, mặc gì cũng được. Không quan trọng đâu.",
+      "step_by_step_vi": [
+        "Bước 1: Đọc câu trước (19): Lily rủ đi tiệc của Oliver ('go to Oliver's party').",
+        "Bước 2: Đọc kỹ câu trả lời ngay sau (19) của Lily: 'Oh anything. It doesn't matter.' (Ồ gì cũng được, không quan trọng đâu) → chứng tỏ Jennifer vừa hỏi một câu hỏi bắt đầu bằng 'What...?' về việc nên chọn/mang thứ gì.",
+        "Bước 3: Câu H ('Great! What should I bring to wear?') vừa hào hứng hưởng ứng buổi tiệc, vừa đặt câu hỏi 'What...?' khớp tuyệt đối với 'Oh anything.' → Chọn H."
+      ],
+      "wrong_options_vi": "Câu D ('Is he still living in the same house?') là câu hỏi Yes/No nên không thể trả lời bằng 'Oh anything.' (câu D thuộc vị trí 20). Câu F ('How long will we stay with him there?') hỏi khoảng thời gian, cũng không khớp với câu đáp 'Oh anything.'.",
+      "exam_tip_vi": "Mẹo: Câu đáp 'Anything. It doesn't matter.' (Gì cũng được) gần như luôn trả lời cho câu hỏi 'What...?' về đồ ăn, quà tặng hoặc trang phục.",
+      "grammar_point": "Liên kết hội thoại (Câu hỏi What...? ↔ Anything)",
+      "hint_vi": "Nhìn câu đáp ngay sau chỗ trống: 'Oh anything. It doesn't matter.' — Jennifer phải hỏi một câu bắt đầu bằng 'What' về thứ cần chuẩn bị đi tiệc.",
+      "key_vocab": [
+        { "word": "bring to wear (phr)", "meaning_vi": "mang theo để mặc" },
+        { "word": "anything (pron)", "meaning_vi": "bất cứ thứ gì" },
+        { "word": "It doesn't matter (phr)", "meaning_vi": "Không sao đâu / Không quan trọng đâu" }
+      ]
+    },
+    "t1-rw-p3b-q20": {
+      "id": "t1-rw-p3b-q20",
+      "translation_vi": "Lily: Ồ, gì cũng được. Không quan trọng đâu. — Jennifer: Cậu ấy vẫn sống ở ngôi nhà cũ chứ? — Lily: Ừ đúng rồi. Đó là một nơi rất hợp để tổ chức tiệc. Vậy hẹn gặp bạn thứ Sáu nhé.",
+      "step_by_step_vi": [
+        "Bước 1: Đọc câu trả lời ngay sau chỗ trống (20): Lily nói 'Yes. It's a good place for a party.' (Đúng rồi. Đó là một nơi tốt để tổ chức tiệc).",
+        "Bước 2: Xác định 2 yêu cầu từ câu đáp này: chỗ trống (20) phải là một câu hỏi Yes/No (vì Lily trả lời 'Yes.') VÀ phải nhắc đến một địa điểm/ngôi nhà (vì Lily nhắc tiếp 'It's a good place').",
+        "Bước 3: Câu D ('Is he still living in the same house?') có 'he' chỉ Oliver, là câu hỏi Yes/No và nhắc đến 'the same house' (khớp 'a good place') → Chọn D."
+      ],
+      "wrong_options_vi": "Câu F ('How long will we stay with him there?') dễ gây bẫy vì cũng có 'him' (Oliver), nhưng đây là câu hỏi Wh-question (hỏi bao lâu), không thể trả lời bằng 'Yes. It's a good place...'. Câu A ('I have to go home at 6 o'clock.') không phải câu hỏi và không nhắc đến địa điểm.",
+      "exam_tip_vi": "Mẹo: Thấy câu sau bắt đầu bằng 'Yes.' hoặc 'No.', hãy lập tức lọc chỉ còn các câu hỏi Yes/No (bắt đầu bằng Is/Are/Do/Did/Can/Will...) rồi đối chiếu danh từ địa điểm ('house' ↔ 'place').",
+      "grammar_point": "Liên kết hội thoại (Câu hỏi Yes/No & Địa điểm)",
+      "hint_vi": "Câu sau của Lily bắt đầu bằng 'Yes.' và nhắc đến 'a good place' — hãy tìm câu hỏi Yes/No có nhắc đến nơi ở của Oliver.",
+      "key_vocab": [
+        { "word": "still (adv)", "meaning_vi": "vẫn còn" },
+        { "word": "the same (adj)", "meaning_vi": "giống như cũ, cùng một" },
+        { "word": "a good place for... (phr)", "meaning_vi": "một nơi thích hợp cho..." }
+      ]
+    },
+    "t1-rw-p4-q21": {
+      "id": "t1-rw-p4-q21",
+      "translation_vi": "David Johnson đã gặp rắc rối trong một cuộc thi bơi ở Mỹ.",
+      "step_by_step_vi": [
+        "Bước 1: Tìm thông tin về cuộc thi bơi ở Mỹ ('swimming competition in the USA') ở đoạn 1 bài đọc.",
+        "Bước 2: Đối chiếu câu gốc: 'When he was 27, he swam in a race near his home in the USA. The sea was very cold and David started to feel unwell. He was taken to hospital...'",
+        "Bước 3: 'a race' = 'a swimming competition', còn việc bị lạnh, thấy không khỏe ('feel unwell') và phải nhập viện ('taken to hospital') chính là gặp rắc rối ('had problems') → Chọn A (Right)."
+      ],
+      "wrong_options_vi": "Loại B (Wrong) vì mọi chi tiết đều khớp với đoạn 1, không có thông tin nào mâu thuẫn. Loại C (Doesn't say) vì bài đọc nêu rất rõ cả địa điểm (USA), sự kiện (a race) lẫn sự cố sức khỏe (feel unwell, taken to hospital).",
+      "exam_tip_vi": "Mẹo: Đề KET Part 4 thường đổi từ cụ thể trong bài đọc ('feel unwell, taken to hospital') thành từ khái quát hơn ở câu hỏi ('had problems'), và đổi 'a race' thành 'a competition'.",
+      "grammar_point": "Đọc hiểu Right/Wrong/Doesn't say (Paraphrase)",
+      "hint_vi": "Đọc đoạn 1 khi David 27 tuổi và bơi trong một cuộc đua ('a race') ở Mỹ — chuyện gì đã xảy ra với sức khỏe của ông?",
+      "key_vocab": [
+        { "word": "competition (n)", "meaning_vi": "cuộc thi, giải đấu" },
+        { "word": "race (n)", "meaning_vi": "cuộc đua" },
+        { "word": "feel unwell (phr)", "meaning_vi": "cảm thấy không khỏe, bị ốm" },
+        { "word": "be taken to hospital (phr)", "meaning_vi": "được đưa đến bệnh viện" }
+      ]
+    },
+    "t1-rw-p4-q22": {
+      "id": "t1-rw-p4-q22",
+      "translation_vi": "Sau năm 1983, có nhiều người đã bơi giữa đảo Santa Cruz và bờ biển California.",
+      "step_by_step_vi": [
+        "Bước 1: Tìm mốc năm '1983' và địa danh 'Santa Cruz Island' ở cuối đoạn 1.",
+        "Bước 2: Đọc nguyên văn câu duy nhất nhắc đến sự kiện này: 'In 1983, he became the first person to swim from Santa Cruz Island to the Californian coast.'",
+        "Bước 3: Bài đọc chỉ khẳng định David là người ĐẦU TIÊN bơi qua đó năm 1983, hoàn toàn không nói sau năm 1983 có bao nhiêu người khác bơi theo hay không có ai cả → Chọn C (Doesn't say)."
+      ],
+      "wrong_options_vi": "Nhiều bạn dễ chọn nhầm A (Right) vì tự suy diễn 'là người đầu tiên' chắc sau đó có nhiều người khác bơi — nhưng trong bài đọc không hề nói 'many people'. Cũng không thể chọn B (Wrong) vì bài không nói 'không ai bơi nữa' hay 'chỉ có vài người'.",
+      "exam_tip_vi": "Mẹo: Nguyên tắc sống còn phân biệt Wrong vs Doesn't say: chỉ chọn Wrong khi bài đọc nói NGƯỢC LẠI; nếu bài hoàn toàn im lặng về số lượng ('many people' sau 1983), chắc chắn chọn Doesn't say.",
+      "grammar_point": "Đọc hiểu: Phân biệt Wrong và Doesn't say",
+      "hint_vi": "Đọc câu cuối đoạn 1 về năm 1983 và kiểm tra xem bài đọc có nhắc gì đến những người bơi khác sau David hay không.",
+      "key_vocab": [
+        { "word": "coast (n)", "meaning_vi": "bờ biển" },
+        { "word": "island (n)", "meaning_vi": "hòn đảo" },
+        { "word": "become the first person to V (phr)", "meaning_vi": "trở thành người đầu tiên làm gì" }
+      ]
+    },
+    "t1-rw-p4-q23": {
+      "id": "t1-rw-p4-q23",
+      "translation_vi": "Vào tháng 1 năm 2004, David là người đầu tiên ở độ tuổi của ông bơi qua eo biển Cook.",
+      "step_by_step_vi": [
+        "Bước 1: Tìm mốc thời gian 'January 2004' ở đầu đoạn 2 và kiểm tra độ tuổi của David.",
+        "Bước 2: Đọc hai câu đầu đoạn 2: 'In January 2004, at the age of 52, David crossed New Zealand's Cook Strait... The oldest swimmer before David was only 42 years old.'",
+        "Bước 3: Vì người lớn tuổi nhất trước David mới 42 tuổi nên chưa từng có ai 52 tuổi (độ tuổi của ông) bơi qua trước đó → David chính là người đầu tiên ở tuổi 52 làm được → Chọn A (Right)."
+      ],
+      "wrong_options_vi": "Loại B (Wrong) vì số liệu 52 tuổi so với kỷ lục cũ 42 tuổi hoàn toàn chứng minh câu đề là đúng, không mâu thuẫn. Loại C (Doesn't say) vì bài đã cung cấp đủ dữ kiện về tuổi của David (52) và người lớn tuổi nhất trước đó (42) để suy luận chắc chắn.",
+      "exam_tip_vi": "Mẹo: Chú ý cụm 'of his age' (ở độ tuổi của ông ấy): khi bài đọc cho tuổi của nhân vật (52) và nói kỷ lục lớn tuổi nhất trước đó chỉ là 42, đó là cách diễn đạt gián tiếp cho 'the first person of his age'.",
+      "grammar_point": "Đọc hiểu: Suy luận so sánh số liệu",
+      "hint_vi": "Xem đoạn 2: David bao nhiêu tuổi khi bơi qua Cook Strait, và người lớn tuổi nhất bơi trước ông là bao nhiêu tuổi?",
+      "key_vocab": [
+        { "word": "at the age of (phr)", "meaning_vi": "ở độ tuổi..." },
+        { "word": "cross (v)", "meaning_vi": "băng qua, vượt qua" },
+        { "word": "strait (n)", "meaning_vi": "eo biển" },
+        { "word": "of his age (phr)", "meaning_vi": "ở độ tuổi của ông ấy" }
+      ]
+    },
+    "t1-rw-p4-q24": {
+      "id": "t1-rw-p4-q24",
+      "translation_vi": "David đã luyện tập trong hơn một năm để bơi qua eo biển Cook.",
+      "step_by_step_vi": [
+        "Bước 1: Xác định từ khóa thời gian 'for more than a year' (hơn một năm) và hành động 'practised' (luyện tập).",
+        "Bước 2: Đối chiếu câu thứ 3 của đoạn 2: 'David spent over a year getting ready to swim the Strait.' (David đã dành hơn một năm chuẩn bị để bơi qua eo biển).",
+        "Bước 3: 'over a year' = 'more than a year' và 'getting ready to swim' đồng nghĩa với 'practised to swim' → Chọn A (Right)."
+      ],
+      "wrong_options_vi": "Loại B (Wrong) vì 'over a year' (hơn 1 năm) hoàn toàn khớp với 'more than a year' (đừng nhầm sang câu sau nói về 'a few weeks' dự định tập ở New Zealand). Loại C (Doesn't say) vì thời gian chuẩn bị được nêu rõ trong bài.",
+      "exam_tip_vi": "Mẹo: Ghi nhớ ngay cặp đồng nghĩa siêu hay ra trong đề Cambridge KET: 'over + số lượng/thời gian' = 'more than + số lượng/thời gian' (hơn...).",
+      "grammar_point": "Paraphrase số lượng (over = more than)",
+      "hint_vi": "Tìm trong đoạn 2 cụm từ diễn đạt đồng nghĩa với 'more than a year' và 'practised'.",
+      "key_vocab": [
+        { "word": "over a year (phr)", "meaning_vi": "hơn một năm (= more than a year)" },
+        { "word": "get ready (phr)", "meaning_vi": "chuẩn bị sẵn sàng" },
+        { "word": "practise (v)", "meaning_vi": "luyện tập, thực hành" }
+      ]
+    },
+    "t1-rw-p4-q25": {
+      "id": "t1-rw-p4-q25",
+      "translation_vi": "David đã ở New Zealand trong một thời gian dài trước khi ông bơi qua eo biển Cook.",
+      "step_by_step_vi": [
+        "Bước 1: Chú ý cụm từ khóa dễ bị bẫy: 'in New Zealand for a long time before he swam' (ở New Zealand một thời gian dài trước khi bơi).",
+        "Bước 2: Đọc đoạn 2 phần tới New Zealand: 'Then, he and his wife flew to New Zealand so that David could practise for a few weeks there. But, only days after they arrived, the weather improved so David decided to start his swim.'",
+        "Bước 3: Thực tế chỉ sau vài ngày ('only days after they arrived'), David đã bắt đầu bơi — hoàn toàn trái ngược với 'for a long time' → Chọn B (Wrong)."
+      ],
+      "wrong_options_vi": "Loại A (Right) vì dù ban đầu ông định tập vài tuần, từ chuyển ý 'But' đã đảo ngược kế hoạch thành 'only days' (chỉ vài ngày). Loại C (Doesn't say) vì bài nêu rõ khoảng thời gian là 'only days after they arrived', mâu thuẫn trực tiếp với 'a long time'.",
+      "exam_tip_vi": "Mẹo: Gặp từ 'But' (Nhưng) trong bài đọc KET thì PHẢI đọc cực kỹ câu ngay sau đó, vì đáp án thực tế thường nằm sau chữ 'But' chứ không phải dự định ban đầu.",
+      "grammar_point": "Đọc hiểu: Bẫy dự định vs Thực tế ('But')",
+      "hint_vi": "Đọc kỹ câu bắt đầu bằng 'But' ở đoạn 2: David thực tế đã ở New Zealand bao lâu trước khi bắt đầu bơi?",
+      "key_vocab": [
+        { "word": "only days after (phr)", "meaning_vi": "chỉ vài ngày sau khi" },
+        { "word": "improve (v)", "meaning_vi": "cải thiện, trở nên tốt hơn" },
+        { "word": "decide to + V (phr)", "meaning_vi": "quyết định làm gì" }
+      ]
+    },
+    "t1-rw-p4-q26": {
+      "id": "t1-rw-p4-q26",
+      "translation_vi": "Vợ của David đã ngồi trên chiếc thuyền bên cạnh ông khi ông bơi qua eo biển Cook.",
+      "step_by_step_vi": [
+        "Bước 1: Tìm tất cả chi tiết nhắc đến 'wife' (vợ) và 'boat' (thuyền) trong đoạn 2.",
+        "Bước 2: Bài đọc chỉ viết: 'he and his wife flew to New Zealand' (ông và vợ bay tới New Zealand) và 'He did it with the help of a team... They were in a boat next to me all the time!' (đội hỗ trợ ngồi trên thuyền bên cạnh ông).",
+        "Bước 3: Bài không hề nói vợ ông có thuộc đội hỗ trợ hay có ngồi trên chiếc thuyền đó hay không → Chọn C (Doesn't say)."
+      ],
+      "wrong_options_vi": "Loại A (Right) vì ta không được tự suy đoán vợ bay cùng tới New Zealand nghĩa là bà cũng lên thuyền đi theo. Loại B (Wrong) vì bài cũng không hề nói bà ở trên bờ hay không có mặt trên thuyền.",
+      "exam_tip_vi": "Mẹo: Khi câu hỏi ghép 2 chi tiết có thật ở 2 câu khác nhau trong bài ('wife' ở câu 4 + 'boat' ở câu 7) nhưng bài không nói chúng liên quan đến nhau, hãy nghĩ ngay tới đáp án Doesn't say.",
+      "grammar_point": "Đọc hiểu: Thông tin không đề cập (Doesn't say)",
+      "hint_vi": "Kiểm tra đoạn 2 xem bài đọc nói AI ngồi trên chiếc thuyền bên cạnh David, và có nhắc vợ ông ở trên thuyền đó không.",
+      "key_vocab": [
+        { "word": "beside (prep)", "meaning_vi": "bên cạnh (= next to)" },
+        { "word": "with the help of (phr)", "meaning_vi": "với sự giúp đỡ của" },
+        { "word": "all the time (phr)", "meaning_vi": "suốt cả thời gian đó, luôn luôn" }
+      ]
+    },
+    "t1-rw-p4-q27": {
+      "id": "t1-rw-p4-q27",
+      "translation_vi": "David đã phải dừng lại một lát trong lúc bơi qua eo biển Cook.",
+      "step_by_step_vi": [
+        "Bước 1: Tìm từ khóa 'stop' (dừng lại) trong lời kể của David ở cuối đoạn 2.",
+        "Bước 2: Đọc nguyên văn câu gốc: 'After a few hours, I thought about stopping but I didn't and went on swimming.' (Sau vài tiếng, tôi có nghĩ tới việc dừng lại nhưng tôi đã KHÔNG dừng mà vẫn tiếp tục bơi).",
+        "Bước 3: Thực tế ông KHÔNG dừng lại ('I didn't'), trái ngược hoàn toàn với câu đề nói ông phải dừng một lát ('had to stop') → Chọn B (Wrong)."
+      ],
+      "wrong_options_vi": "Loại A (Right) vì đây là bẫy phân biệt 'nghĩ đến việc dừng' ('thought about stopping') với 'thực sự đã dừng' ('had to stop'). Loại C (Doesn't say) vì bài khẳng định rất rõ 'I didn't and went on swimming', mâu thuẫn trực tiếp với câu đề.",
+      "exam_tip_vi": "Mẹo: Cẩn thận với cặp động từ 'think about + V-ing' (chỉ nghĩ đến thôi) và 'go on + V-ing' (tiếp tục làm gì) — đọc lướt chữ 'stopping' mà bỏ qua 'but I didn't' rất dễ dính bẫy!",
+      "grammar_point": "Đọc hiểu: Bẫy phủ định ('thought about... but didn't')",
+      "hint_vi": "Tìm câu cuối đoạn 2 có chữ 'stopping' và đọc kỹ vế ngay sau từ 'but' xem David có thực sự dừng lại không.",
+      "key_vocab": [
+        { "word": "think about + V-ing (phr)", "meaning_vi": "nghĩ tới việc làm gì" },
+        { "word": "go on + V-ing (phr v)", "meaning_vi": "tiếp tục làm gì" },
+        { "word": "for a short time (phr)", "meaning_vi": "trong một khoảng thời gian ngắn" }
+      ]
+    },
+    "t1-rw-p5-q28": {
+      "id": "t1-rw-p5-q28",
+      "translation_vi": "Nếu bạn có thể làm xong bài tập trước bữa tối, bạn sẽ có nhiều thời gian hơn về sau.",
+      "step_by_step_vi": [
+        "Bước 1: Xem ngữ cảnh câu trong bài 'Doing homework': 'If you can do it (28) ____ your evening meal, you will have more time later...'.",
+        "Bước 2: Để buổi tối có thêm thời gian rảnh về sau ('later'), bạn cần làm bài tập TRƯỚC bữa tối ('your evening meal').",
+        "Bước 3: Giới từ chỉ thời gian mang nghĩa 'trước khi' là B 'before' → Chọn B."
+      ],
+      "wrong_options_vi": "A 'since' (kể từ khi) thường đi với thì Hiện tại hoàn thành để chỉ mốc bắt đầu trong quá khứ. C 'until' (cho đến khi) nghĩa là kéo dài liên tục tới bữa tối, không hợp với ý hoàn thành sớm để có thêm thời gian rảnh sau đó.",
+      "exam_tip_vi": "Mẹo: Phân biệt 3 giới từ thời gian hay thi: 'before' = trước mốc thời gian; 'until' = kéo dài cho đến tận lúc đó; 'since' = kể từ một mốc quá khứ đến hiện tại.",
+      "grammar_point": "Giới từ chỉ thời gian (before / since / until)",
+      "hint_vi": "Bài đọc khuyên bạn làm xong bài tập vào thời điểm nào so với bữa tối để sau đó có thời gian rảnh?",
+      "key_vocab": [
+        { "word": "evening meal (n)", "meaning_vi": "bữa ăn tối" },
+        { "word": "before (prep/conj)", "meaning_vi": "trước, trước khi" },
+        { "word": "until (prep/conj)", "meaning_vi": "cho đến khi" }
+      ]
+    },
+    "t1-rw-p5-q29": {
+      "id": "t1-rw-p5-q29",
+      "translation_vi": "...bạn sẽ có nhiều thời gian hơn về sau để làm những việc bạn thích.",
+      "step_by_step_vi": [
+        "Bước 1: Xem ngữ cảnh hoàn chỉnh: '...you will have (29) ____ time later to do things that you enjoy...'.",
+        "Bước 2: So sánh kết quả của việc làm bài sớm (có nhiều thời gian rảnh HƠN so với việc làm muộn) với danh từ không đếm được 'time' trong câu khẳng định.",
+        "Bước 3: Từ chỉ lượng so sánh hơn 'more' ('more time' = nhiều thời gian hơn) là lựa chọn duy nhất chuẩn ngữ pháp và tự nhiên → Chọn A."
+      ],
+      "wrong_options_vi": "B 'much' (nhiều — từng có vết bút chì nhỏ đánh dấu nhầm trong ảnh gốc) rất ít khi đứng trước danh từ trong câu khẳng định thông thường (thường dùng trong câu phủ định/nghi vấn như 'don't have much time', còn câu khẳng định dùng 'a lot of time'). C 'most' là so sánh nhất ('nhiều nhất / hầu hết'), không hợp nghĩa ở đây.",
+      "exam_tip_vi": "Mẹo: Trong câu khẳng định ở đề KET, tránh chọn 'much + danh từ' đứng một mình — hãy ưu tiên 'more + danh từ' (nhiều hơn) hoặc 'a lot of + danh từ'.",
+      "grammar_point": "Lượng từ so sánh hơn (more vs much vs most)",
+      "hint_vi": "Câu khẳng định nói làm bài sớm sẽ giúp bạn có thêm nhiều thời gian HƠN về sau — tránh chọn lượng từ thường chỉ dùng cho câu phủ định/hỏi.",
+      "key_vocab": [
+        { "word": "more time (phr)", "meaning_vi": "nhiều thời gian hơn" },
+        { "word": "later (adv)", "meaning_vi": "sau đó, về sau" },
+        { "word": "enjoy (v)", "meaning_vi": "thích thú, tận hưởng" }
+      ]
+    },
+    "t1-rw-p5-q30": {
+      "id": "t1-rw-p5-q30",
+      "translation_vi": "...như là nói chuyện trên điện thoại.",
+      "step_by_step_vi": [
+        "Bước 1: Xét ngữ cảnh cụm từ trong bài: '...to do things that you enjoy, like talking (30) ____ the phone.'",
+        "Bước 2: Nhận diện cụm giới từ cố định đi với phương tiện truyền thông/điện thoại khi có mạo từ 'the': 'talk on the phone'.",
+        "Bước 3: Ghép C 'on' tạo thành cụm hoàn chỉnh 'talking on the phone' → Chọn C."
+      ],
+      "wrong_options_vi": "A 'by' dùng trong 'by phone' (không có 'the', chỉ phương thức liên lạc như 'contact by phone'). B 'at' (từng có vết bút chì nhỏ đánh dấu nhầm trong ảnh gốc) không bao giờ đi trong cụm 'talk at the phone'.",
+      "exam_tip_vi": "Mẹo: Nhớ quy tắc vàng với 'phone': có 'the' thì dùng 'on' ('on the phone'), không có 'the' mới dùng 'by' ('by phone').",
+      "grammar_point": "Giới từ cố định: on the phone",
+      "hint_vi": "Chú ý cụm có mạo từ 'the' phía trước 'phone' — giới từ nào luôn đi với 'talk ___ the phone'?",
+      "key_vocab": [
+        { "word": "talk on the phone (phr)", "meaning_vi": "nói chuyện điện thoại" },
+        { "word": "by phone (phr)", "meaning_vi": "qua điện thoại (không có 'the')" },
+        { "word": "like (prep)", "meaning_vi": "như là, chẳng hạn như" }
+      ]
+    },
+    "t1-rw-p5-q31": {
+      "id": "t1-rw-p5-q31",
+      "translation_vi": "Rồi nếu bài tập về nhà khó và bạn cần thời gian để suy nghĩ về nó...",
+      "step_by_step_vi": [
+        "Bước 1: Xem cấu trúc ngay sau chỗ trống (31): '...if the homework is difficult and you (31) ____ time to think about it...'.",
+        "Bước 2: Từ đứng ngay sau chỗ trống là DANH TỪ 'time' (không phải động từ nguyên mẫu).",
+        "Bước 3: Trong 3 đáp án, chỉ có động từ thường B 'need' (cần) có thể đi trực tiếp với tân ngữ là danh từ ('need time') → Chọn B."
+      ],
+      "wrong_options_vi": "A 'should' (nên — từng có vết bút chì nhỏ đánh dấu nhầm trong ảnh gốc) và C 'must' (phải) đều là động từ khuyết thiếu (modal verbs), bắt buộc phải có động từ nguyên mẫu ngay sau (ví dụ 'should have time'), KHÔNG bao giờ đứng trực tiếp trước danh từ 'time'.",
+      "exam_tip_vi": "Mẹo: Kiểm tra ngay từ đứng SAU chỗ trống: nếu là DANH TỪ ('time', 'help', 'money') thì loại lập tức các động từ khuyết thiếu 'should / must / can' và chọn động từ thường như 'need'.",
+      "grammar_point": "Động từ thường 'need' + Danh từ",
+      "hint_vi": "Ngay sau chỗ trống là danh từ 'time' chứ không phải động từ — hãy loại các động từ khuyết thiếu không thể đứng trực tiếp trước danh từ.",
+      "key_vocab": [
+        { "word": "need time (phr)", "meaning_vi": "cần thời gian" },
+        { "word": "think about (phr v)", "meaning_vi": "suy nghĩ về" },
+        { "word": "difficult (adj)", "meaning_vi": "khó khăn" }
+      ]
+    },
+    "t1-rw-p5-q32": {
+      "id": "t1-rw-p5-q32",
+      "translation_vi": "...bạn sẽ vẫn còn thời gian để làm nó.",
+      "step_by_step_vi": [
+        "Bước 1: Xem câu hoàn chỉnh nối tiếp ý câu 31: 'Then, if the homework is difficult and you need time to think about it, you will (32) ____ have time to do it.'",
+        "Bước 2: Xét cả vị trí ngữ pháp (đứng giữa 'will' và 'have' trong câu khẳng định) lẫn nghĩa (vẫn còn thời gian dù bài khó).",
+        "Bước 3: A 'still' (vẫn, vẫn còn) đứng chuẩn giữa trợ động từ 'will' và động từ chính 'have', mang nghĩa cực kỳ hợp lý → Chọn A."
+      ],
+      "wrong_options_vi": "B 'yet' (chưa) chỉ dùng trong câu phủ định hoặc nghi vấn và thường đứng ở cuối câu. C 'already' (đã rồi — từng có vết bút chì nhỏ đánh dấu nhầm trong ảnh gốc) mang nghĩa việc gì đã hoàn tất sớm hơn dự kiến, không hợp nghĩa với 'will ___ have time' (sẽ vẫn còn kịp thời gian).",
+      "exam_tip_vi": "Mẹo: Phân biệt nhanh 3 trạng từ: 'still' = vẫn còn (câu khẳng định, đứng trước động từ thường/sau trợ động từ); 'yet' = chưa (cuối câu phủ định/hỏi); 'already' = đã xong rồi.",
+      "grammar_point": "Trạng từ thời gian (still / yet / already)",
+      "hint_vi": "Câu khẳng định mang nghĩa 'vẫn còn thời gian dù bài tập khó' — hãy chọn trạng từ chỉ sự tiếp diễn thay vì 'chưa' hay 'đã rồi'.",
+      "key_vocab": [
+        { "word": "still (adv)", "meaning_vi": "vẫn, vẫn còn" },
+        { "word": "already (adv)", "meaning_vi": "đã rồi" },
+        { "word": "yet (adv)", "meaning_vi": "chưa (dùng trong câu phủ định/hỏi)" }
+      ]
+    },
+    "t1-rw-p5-q33": {
+      "id": "t1-rw-p5-q33",
+      "translation_vi": "Luôn tắt điện thoại di động và ti-vi khi bạn đang làm bài tập về nhà.",
+      "step_by_step_vi": [
+        "Bước 1: Xem cấu trúc câu gốc: 'Always turn off your mobile phone and the television when you (33) ____ doing homework.'",
+        "Bước 2: Quan sát chủ ngữ 'you' và dạng động từ V-ing ('doing') ngay sau chỗ trống → cần động từ 'to be' để tạo thì Tiếp diễn.",
+        "Bước 3: Vì đây là lời khuyên/mệnh lệnh chung ở hiện tại ('Always turn off...'), ta dùng thì Hiện tại tiếp diễn với 'you' → B 'are' → Chọn B."
+      ],
+      "wrong_options_vi": "A 'have' đi với phân từ 2 (V3/ed) như 'have done', không đứng trực tiếp trước V-ing 'doing'. C 'were' là thì Quá khứ tiếp diễn, sai thì so với câu mệnh lệnh hiện tại 'Always turn off...'.",
+      "exam_tip_vi": "Mẹo: Thấy V-ing ngay sau chỗ trống, lập tức chọn 'to be' (am/is/are/was/were), sau đó nhìn thì của vế câu còn lại để chốt hiện tại hay quá khứ.",
+      "grammar_point": "Thì Hiện tại tiếp diễn (be + V-ing)",
+      "hint_vi": "Câu lời khuyên chung ở hiện tại có cụm 'you ___ doing homework' — bạn cần trợ động từ 'to be' ở thì nào đi với 'you' và V-ing?",
+      "key_vocab": [
+        { "word": "turn off (phr v)", "meaning_vi": "tắt (thiết bị điện)" },
+        { "word": "do homework (phr)", "meaning_vi": "làm bài tập về nhà" },
+        { "word": "mobile phone (n)", "meaning_vi": "điện thoại di động" }
+      ]
+    },
+    "t1-rw-p5-q34": {
+      "id": "t1-rw-p5-q34",
+      "translation_vi": "Bạn sẽ làm việc nhanh hơn nhiều khi không có chúng (điện thoại và ti-vi).",
+      "step_by_step_vi": [
+        "Bước 1: Đọc câu gốc trong bài: 'You will work a lot (34) ____ without them.'",
+        "Bước 2: Nhận diện cụm từ nhấn mạnh 'a lot' đứng ngay trước chỗ trống — trong tiếng Anh, 'a lot / much + so sánh hơn' dùng để nhấn mạnh mức độ (hơn nhiều).",
+        "Bước 3: Trạng từ so sánh hơn của 'fast' là C 'faster' ('work a lot faster' = làm việc nhanh hơn nhiều) → Chọn C."
+      ],
+      "wrong_options_vi": "A 'fastest' là so sánh nhất (thường có 'the' phía trước, không đi sau 'a lot'). B 'fast' là dạng nguyên mẫu, không đi sau từ nhấn mạnh so sánh 'a lot' (không nói 'a lot fast').",
+      "exam_tip_vi": "Mẹo: Gặp các từ nhấn mạnh 'a lot / much / a bit' đứng trước tính từ hoặc trạng từ, 99% đáp án là dạng SO SÁNH HƠN (-er / more...).",
+      "grammar_point": "So sánh hơn với 'a lot' (Comparative)",
+      "hint_vi": "Chú ý cụm từ nhấn mạnh 'a lot' đứng ngay trước chỗ trống — 'a lot' chỉ đi với dạng so sánh nào của trạng từ?",
+      "key_vocab": [
+        { "word": "a lot + comparative (phr)", "meaning_vi": "... hơn nhiều" },
+        { "word": "faster (adv/adj)", "meaning_vi": "nhanh hơn" },
+        { "word": "without (prep)", "meaning_vi": "không có" }
+      ]
+    },
+    "t1-rw-p5-q35": {
+      "id": "t1-rw-p5-q35",
+      "translation_vi": "Hãy đảm bảo bạn có một nơi yên tĩnh để học, có đủ ánh sáng và một chiếc ghế thoải mái.",
+      "step_by_step_vi": [
+        "Bước 1: Xem ngữ cảnh câu gốc: 'Make sure you have a quiet place to work, with (35) ____ light and a comfortable chair.'",
+        "Bước 2: Xác định danh từ đứng sau chỗ trống là 'light' (ánh sáng) — đây là danh từ KHÔNG đếm được, và ngữ cảnh nói góc học tập cần có ĐỦ ánh sáng.",
+        "Bước 3: A 'enough' (đủ) đứng trước cả danh từ không đếm được lẫn đếm được số nhiều ('enough light' = đủ ánh sáng) → Chọn A."
+      ],
+      "wrong_options_vi": "C 'many' (nhiều) chỉ đi với danh từ đếm được số nhiều (như 'many lamps'), tuyệt đối không đi với danh từ không đếm được 'light'. B 'all' ('all light' = tất cả ánh sáng) sai nghĩa và không tự nhiên trong lời khuyên học tập.",
+      "exam_tip_vi": "Mẹo: Nhớ vị trí và cách dùng 'enough': 'enough + Danh từ' (dùng được cho cả danh từ đếm được số nhiều và không đếm được như 'enough light / enough time / enough chairs').",
+      "grammar_point": "Lượng từ 'enough' + Danh từ không đếm được",
+      "hint_vi": "Danh từ 'light' (ánh sáng) là danh từ không đếm được, nên loại từ chỉ đi với danh từ số nhiều và chọn từ mang nghĩa 'đủ'.",
+      "key_vocab": [
+        { "word": "enough (det/adv)", "meaning_vi": "đủ" },
+        { "word": "light (n)", "meaning_vi": "ánh sáng (không đếm được)" },
+        { "word": "comfortable (adj)", "meaning_vi": "thoải mái, dễ chịu" },
+        { "word": "quiet (adj)", "meaning_vi": "yên tĩnh" }
+      ]
+    },
+    "t1-rw-p6-q36": {
+      "id": "t1-rw-p6-q36",
+      "translation_vi": "Thứ này giữ cho đồ ăn và thức uống luôn lạnh. → tủ lạnh (fridge)",
+      "step_by_step_vi": [
+        "Bước 1: Đọc định nghĩa theo chủ đề đồ dùng nhà bếp: 'keeps food and drink cold' (giữ đồ ăn và thức uống lạnh).",
+        "Bước 2: Kiểm tra khuôn chữ cái: bắt đầu bằng 'f' + 5 dấu gạch dưới = tổng cộng 6 chữ cái (`f _ _ _ _ _`).",
+        "Bước 3: Từ chỉ 'tủ lạnh' gồm 6 chữ cái bắt đầu bằng 'f' là `f-r-i-d-g-e` → Điền `fridge`."
+      ],
+      "wrong_options_vi": "Lỗi sai phổ biến nhất của học sinh là viết thiếu chữ 'd' thành `frige` (chỉ có 5 chữ cái, sai chính tả). Ngoài ra đừng nhầm sang `freezer` (7 chữ cái, nghĩa là tủ đông) hay `refrigerator` (12 chữ cái, quá dài so với số ô).",
+      "exam_tip_vi": "Mẹo: Luôn đếm tổng số chữ cái (chữ cái đầu + số dấu gạch dưới) trước khi viết, và nhớ `fridge` có cụm `-dge` giống như `bridge` (cây cầu).",
+      "grammar_point": "Từ vựng nhà bếp (Kitchen Appliances)",
+      "hint_vi": "Thiết bị nhà bếp 6 chữ cái bắt đầu bằng 'f' dùng để bảo quản đồ ăn thức uống mát lạnh (nhớ có chữ 'd' trước 'ge').",
+      "key_vocab": [
+        { "word": "fridge (n)", "meaning_vi": "tủ lạnh" },
+        { "word": "keep + O + adj (phr)", "meaning_vi": "giữ cho cái gì luôn như thế nào" },
+        { "word": "food and drink (phr)", "meaning_vi": "đồ ăn và thức uống" }
+      ]
+    },
+    "t1-rw-p6-q37": {
+      "id": "t1-rw-p6-q37",
+      "translation_vi": "Bạn dùng thứ này để cắt đồ vật. → con dao (knife)",
+      "step_by_step_vi": [
+        "Bước 1: Xác định công dụng trong định nghĩa: 'use this to cut things' (dùng thứ này để cắt mọi thứ trong bếp).",
+        "Bước 2: Đếm số chữ cái theo khuôn `k _ _ _ _`: chữ 'k' + 4 dấu gạch dưới = 5 chữ cái, danh từ số ít (vì đề dùng 'this').",
+        "Bước 3: Danh từ chỉ 'con dao' dài 5 chữ cái bắt đầu bằng âm 'k' câm là `k-n-i-f-e` → Điền `knife`."
+      ],
+      "wrong_options_vi": "Tránh nhầm sang dạng số nhiều `knives` (6 chữ cái — không khớp với 'this' số ít và thừa 1 chữ). Cẩn thận không viết sai chính tả thành `knive` hoặc `knief`.",
+      "exam_tip_vi": "Mẹo: Trong KET Part 6, chú ý đại từ 'this' → đáp án phải là danh từ số ít; nhớ bộ ba dụng cụ bàn ăn hay thi: `knife` (dao), `fork` (nĩa), `spoon` (thìa).",
+      "grammar_point": "Từ vựng nhà bếp (Âm 'k' câm)",
+      "hint_vi": "Dụng cụ 5 chữ cái dùng để cắt gọt đồ ăn, bắt đầu bằng chữ cái 'k' câm (số ít vì câu dùng 'this').",
+      "key_vocab": [
+        { "word": "knife (n)", "meaning_vi": "con dao (số nhiều: knives)" },
+        { "word": "cut (v)", "meaning_vi": "cắt, thái" },
+        { "word": "kitchen (n)", "meaning_vi": "nhà bếp" }
+      ]
+    },
+    "t1-rw-p6-q38": {
+      "id": "t1-rw-p6-q38",
+      "translation_vi": "Bạn làm việc này với nước để nước đủ nóng pha một tách cà phê. → đun sôi (boil)",
+      "step_by_step_vi": [
+        "Bước 1: Chú ý cụm 'You do this to water' (Bạn làm HÀNH ĐỘNG này với nước) → đáp án phải là một ĐỘNG TỪ nguyên mẫu, không phải danh từ đồ vật!",
+        "Bước 2: Hành động làm nước nóng sôi lên để pha cà phê ('make it hot enough for a cup of coffee') là 'đun sôi'.",
+        "Bước 3: Kiểm tra khuôn `b _ _ _` (4 chữ cái bắt đầu bằng 'b'): `b-o-i-l` khớp chính xác → Điền `boil`."
+      ],
+      "wrong_options_vi": "Nhiều học sinh quên kiểm tra từ loại nên nghĩ sang danh từ, hoặc nhầm với `bake` (nướng bánh — không dùng với nước) hay `burn` (đốt cháy). Cũng không thêm `-s` hay `-ing` (`boils`, `boiling`) vì thừa chữ cái.",
+      "exam_tip_vi": "Mẹo: Trong Part 6, khi thấy mẫu câu 'You do this to...' thì đáp án chắc chắn là ĐỘNG TỪ nguyên mẫu (như `boil`, `cook`, `wash`, `cut`).",
+      "grammar_point": "Động từ nấu ăn (Cooking Verbs)",
+      "hint_vi": "Đây là một ĐỘNG TỪ gồm 4 chữ cái bắt đầu bằng 'b' chỉ hành động làm nước nóng lên 100°C để pha trà, cà phê.",
+      "key_vocab": [
+        { "word": "boil (v)", "meaning_vi": "đun sôi, luộc" },
+        { "word": "hot enough (phr)", "meaning_vi": "đủ nóng" },
+        { "word": "a cup of coffee (phr)", "meaning_vi": "một tách cà phê" }
+      ]
+    },
+    "t1-rw-p6-q39": {
+      "id": "t1-rw-p6-q39",
+      "translation_vi": "Một số người cho thứ này vào đồ uống của họ để làm chúng có vị ngọt. → đường (sugar)",
+      "step_by_step_vi": [
+        "Bước 1: Đọc từ khóa mô tả: 'put this in their drinks to make them sweet' (cho vào đồ uống để làm ngọt).",
+        "Bước 2: Kiểm tra khuôn `s _ _ _ _` (chữ 's' + 4 dấu gạch dưới = 5 chữ cái).",
+        "Bước 3: Gia vị tạo vị ngọt gồm 5 chữ cái bắt đầu bằng 's' là `s-u-g-a-r` → Điền `sugar`."
+      ],
+      "wrong_options_vi": "Lỗi chính tả rất hay gặp là viết `suger` (nhầm đuôi `-er` thay vì `-ar`) hoặc `shugar` (viết thừa chữ 'h' vì nghe âm đọc /ʃʊɡə/). Đừng nhầm với `sweet` (tính từ 'ngọt' hoặc 'viên kẹo', đã xuất hiện ngay trong câu đề).",
+      "exam_tip_vi": "Mẹo: Ghi nhớ chính tả `s-u-g-a-r` kết thúc bằng `-ar` (không phải `-er`) và chỉ có chữ `s` đơn dù đọc là âm /ʃ/.",
+      "grammar_point": "Từ vựng thực phẩm & Chính tả (Spelling)",
+      "hint_vi": "Gia vị 5 chữ cái bắt đầu bằng 's' thường bỏ vào trà hoặc cà phê để tạo vị ngọt (cẩn thận đuôi '-ar').",
+      "key_vocab": [
+        { "word": "sugar (n)", "meaning_vi": "đường (không đếm được)" },
+        { "word": "sweet (adj)", "meaning_vi": "ngọt" },
+        { "word": "put ... in (phr)", "meaning_vi": "cho ... vào trong" }
+      ]
+    },
+    "t1-rw-p6-q40": {
+      "id": "t1-rw-p6-q40",
+      "translation_vi": "Bạn có thể làm món khoai tây chiên bằng loại rau củ này. → khoai tây (potato)",
+      "step_by_step_vi": [
+        "Bước 1: Gạch chân manh mối 'make chips' (làm khoai tây chiên — tiếng Anh-Anh 'chips' = khoai tây chiên) và 'this vegetable' (loại rau củ số ít).",
+        "Bước 2: Đếm số chữ cái theo khuôn `p _ _ _ _ _` (chữ 'p' + 5 dấu gạch dưới = 6 chữ cái).",
+        "Bước 3: Danh từ số ít chỉ 'khoai tây' gồm 6 chữ cái bắt đầu bằng 'p' là `p-o-t-a-t-o` → Điền `potato`."
+      ],
+      "wrong_options_vi": "Tránh viết dạng số nhiều `potatoes` (8 chữ cái, sai cả số lượng ô lẫn cụm số ít 'this vegetable'). Cũng lưu ý chính tả âm tiết đầu là `po-` chứ không phải `pa-` (`patato`).",
+      "exam_tip_vi": "Mẹo: Trong tiếng Anh-Anh (Cambridge KET), 'chips' là khoai tây chiên (French fries), và nhớ kiểm tra 'this + danh từ' luôn yêu cầu viết dạng số ít (`potato`, `tomato`).",
+      "grammar_point": "Từ vựng rau củ (Singular vs Plural)",
+      "hint_vi": "Loại củ 6 chữ cái bắt đầu bằng 'p' dùng để làm món 'chips' (nhớ viết dạng số ít vì đề dùng 'this vegetable').",
+      "key_vocab": [
+        { "word": "potato (n)", "meaning_vi": "khoai tây (số nhiều: potatoes)" },
+        { "word": "chips (n)", "meaning_vi": "khoai tây chiên (Anh-Anh)" },
+        { "word": "vegetable (n)", "meaning_vi": "rau củ" }
+      ]
+    }
+  }
+}

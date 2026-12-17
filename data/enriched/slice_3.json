@@ -1,0 +1,738 @@
+{
+  "slice": 3,
+  "range": [80, 119],
+  "items": {
+    "t2-rw-p1-q1": {
+      "id": "t2-rw-p1-q1",
+      "translation_vi": "Không được để lại bất kỳ thức ăn nào ở đây.",
+      "step_by_step_vi": [
+        "Bước 1: Xác định từ khóa chính trong câu hỏi là 'Do not leave any food here' (không để lại thức ăn/đồ ăn thừa ở đây).",
+        "Bước 2: Quét các biển báo liên quan đến ăn uống (A, C, G). Biển C (Ingham Country Park) ghi 'After eating, take your picnic things home' (Sau khi ăn xong, hãy mang đồ dã ngoại về nhà).",
+        "Bước 3: 'Take your picnic things home' (mang đồ dã ngoại về nhà) đồng nghĩa với 'Do not leave any food here' (không bỏ lại đồ ăn ở đây) → Chọn C."
+      ],
+      "wrong_options_vi": "Cẩn thận bẫy biển G ('Please only eat food you have bought here' — chỉ ăn đồ mua tại quán, tức cấm mang đồ ăn ngoài vào, khớp câu 4 chứ không phải cấm bỏ lại đồ ăn) và biển A ('Don't forget your picnic!' — nhắc nhớ mang theo đồ dã ngoại, không liên quan đến việc bỏ lại thức ăn).",
+      "exam_tip_vi": "Mẹo: Đề KET Part 1 rất hay đổi câu phủ định thành câu khẳng định ngược nghĩa: 'Do not leave ... here' (đừng để lại đây) = 'take ... home' (hãy mang về nhà).",
+      "grammar_point": "Paraphrase biển báo (Phủ định ↔ Khẳng định)",
+      "hint_vi": "Tìm biển báo ở công viên nhắc bạn ăn xong phải mang đồ ăn/đồ dã ngoại về nhà, không bỏ lại.",
+      "key_vocab": [
+        { "word": "leave (v)", "meaning_vi": "để lại, bỏ lại" },
+        { "word": "picnic (n)", "meaning_vi": "bữa ăn dã ngoại" },
+        { "word": "country park (n)", "meaning_vi": "công viên ngoại ô" }
+      ]
+    },
+    "t2-rw-p1-q2": {
+      "id": "t2-rw-p1-q2",
+      "translation_vi": "Không được để vali của bạn trước các cửa ra vào.",
+      "step_by_step_vi": [
+        "Bước 1: Gạch chân hai cụm từ khóa: 'suitcases' (vali) và 'in front of the doors' (trước các cửa ra vào/lối ra).",
+        "Bước 2: Đối chiếu nhóm biển báo có từ hành lý/vali (B, D, F). Biển B (City Airport) ghi 'Please keep exits free from luggage' (Vui lòng giữ các lối ra không có hành lý chắn).",
+        "Bước 3: Khớp cặp đồng nghĩa: 'doors' = 'exits' (cửa/lối ra), 'suitcases' = 'luggage' (hành lý), 'Do not leave ... in front of' = 'keep ... free from' → Chọn B."
+      ],
+      "wrong_options_vi": "Tránh bẫy biển D ('write your name and address on all your suitcases' — có từ 'suitcases' y hệt câu hỏi nhưng nội dung là ghi tên/địa chỉ lên vali) và biển F ('Keep your luggage with you at all times' — nhắc luôn giữ hành lý bên mình, khớp câu 5 chứ không nhắc tới cửa/lối ra).",
+      "exam_tip_vi": "Mẹo: Nhớ ngay bộ từ đồng nghĩa quen thuộc ở sân bay/nhà ga trong KET: 'luggage' = 'bags and suitcases', 'exits' = 'doors', 'keep X free from Y' = không để Y chắn X.",
+      "grammar_point": "Paraphrase biển báo (Synonyms)",
+      "hint_vi": "Tìm biển báo ở sân bay nói về việc giữ lối thoát/lối ra ('exits') thông thoáng, không có hành lý ('luggage').",
+      "key_vocab": [
+        { "word": "suitcase (n)", "meaning_vi": "chiếc vali" },
+        { "word": "luggage (n)", "meaning_vi": "hành lý (không đếm được)" },
+        { "word": "exit (n)", "meaning_vi": "lối ra, cửa thoát hiểm" },
+        { "word": "free from (adj)", "meaning_vi": "không có, thoát khỏi" }
+      ]
+    },
+    "t2-rw-p1-q3": {
+      "id": "t2-rw-p1-q3",
+      "translation_vi": "Bạn có thể viết thư/gửi tin nhắn cho mọi người từ nơi này.",
+      "step_by_step_vi": [
+        "Bước 1: Hiểu đúng cụm 'write to people' trong tiếng Anh có nghĩa là viết thư hoặc gửi email liên lạc cho người khác (không phải viết chữ lên đồ vật).",
+        "Bước 2: Đọc biển E (Internet Café) thấy ghi 'Send emails, surf the net — £2 per hour' (Gửi email, lướt mạng — 2 bảng mỗi giờ).",
+        "Bước 3: 'Send emails' (gửi thư điện tử) diễn đạt lại chính xác cho 'write to people' (viết thư cho mọi người) → Chọn E."
+      ],
+      "wrong_options_vi": "Bẫy kinh điển là biển D ('Please write your name and address on all your suitcases'): dù xuất hiện từ 'write' giống hệt câu hỏi, nhưng đó là ghi tên và địa chỉ lên vali, hoàn toàn không phải 'write to people' (gửi thư/email cho người khác).",
+      "exam_tip_vi": "Mẹo: Đừng bao giờ chọn chỉ vì thấy trùng 1 từ đơn lẻ (bẫy 'write' ở biển D). Luôn dịch cả cụm: 'write to someone' = gửi thư/email cho ai đó.",
+      "grammar_point": "Paraphrase biển báo (Tránh bẫy trùng từ)",
+      "hint_vi": "Chú ý cụm 'write to people' là gửi thư/tin nhắn cho người khác — đừng rơi vào bẫy biển có chữ 'write' lên vali nhé!",
+      "key_vocab": [
+        { "word": "write to someone (v)", "meaning_vi": "viết thư / gửi email cho ai" },
+        { "word": "send emails (v)", "meaning_vi": "gửi thư điện tử" },
+        { "word": "surf the net (v)", "meaning_vi": "lướt mạng Internet" }
+      ]
+    },
+    "t2-rw-p1-q4": {
+      "id": "t2-rw-p1-q4",
+      "translation_vi": "Không được mang bánh mì kẹp của riêng bạn vào đây.",
+      "step_by_step_vi": [
+        "Bước 1: Xác định ý chính: 'Do not bring your own sandwiches' (không mang đồ ăn tự chuẩn bị/bánh mì của riêng bạn vào đây).",
+        "Bước 2: So sánh các biển báo về đồ ăn (A, C, G). Biển G (Pietro's Café) ghi 'Please only eat food you have bought here' (Vui lòng chỉ ăn đồ ăn bạn đã mua tại quán).",
+        "Bước 3: Chỉ được ăn đồ mua ở quán ('only eat food you have bought here') đồng nghĩa với cấm mang đồ ăn/bánh mì bên ngoài vào ('Do not bring your own sandwiches') → Chọn G."
+      ],
+      "wrong_options_vi": "Loại biển C ('After eating, take your picnic things home' — công viên vẫn cho ăn đồ mang theo, chỉ yêu cầu ăn xong mang về, là đáp án câu 1) và biển A ('Don't forget your picnic!' — ngược nghĩa hoàn toàn vì khuyến khích mang theo đồ ăn).",
+      "exam_tip_vi": "Mẹo: Trong KET Part 1, câu hỏi hay dùng đồ vật cụ thể ('sandwiches') còn biển báo dùng từ bao quát ('food'). 'Only eat food bought here' luôn đồng nghĩa 'Do not bring your own food'.",
+      "grammar_point": "Paraphrase biển báo (Cụ thể → Khái quát)",
+      "hint_vi": "Bánh mì kẹp ('sandwiches') là một loại đồ ăn ('food') — tìm biển quán cà phê yêu cầu chỉ ăn đồ mua tại quán.",
+      "key_vocab": [
+        { "word": "own (det/pron)", "meaning_vi": "của riêng mình" },
+        { "word": "sandwich (n)", "meaning_vi": "bánh mì kẹp" },
+        { "word": "buy - bought (v)", "meaning_vi": "mua" }
+      ]
+    },
+    "t2-rw-p1-q5": {
+      "id": "t2-rw-p1-q5",
+      "translation_vi": "Hãy hết sức cẩn thận trông chừng túi xách và vali của bạn.",
+      "step_by_step_vi": [
+        "Bước 1: Tìm từ khóa cốt lõi: 'watch your bags and suitcases' (trông chừng/để mắt tới túi xách và vali) và 'very careful' (hết sức cẩn thận).",
+        "Bước 2: Xem biển F (Central Station): 'Keep your luggage with you at all times' (Luôn giữ hành lý bên mình mọi lúc).",
+        "Bước 3: Khớp nghĩa đồng nhất: 'bags and suitcases' = 'luggage', 'Be very careful to watch' = 'Keep ... with you at all times' → Chọn F."
+      ],
+      "wrong_options_vi": "Loại biển B ('keep exits free from luggage' — nhắc không để hành lý chắn lối ra, là đáp án câu 2) và biển D ('write your name and address on all your suitcases' — chỉ nhắc ghi thông tin liên lạc lên vali chứ không nhắc trông coi hành lý).",
+      "exam_tip_vi": "Mẹo: Nhớ cụm 'at all times' = 'always' (mọi lúc, luôn luôn) và 'keep your luggage with you' = luôn giữ sát hành lý bên người.",
+      "grammar_point": "Paraphrase biển báo (Cụm từ cố định)",
+      "hint_vi": "Tìm biển báo tại nhà ga nhắc nhở luôn giữ hành lý ('luggage') bên mình mọi lúc.",
+      "key_vocab": [
+        { "word": "careful (adj)", "meaning_vi": "cẩn thận" },
+        { "word": "watch (v)", "meaning_vi": "trông chừng, để mắt tới" },
+        { "word": "at all times (phr)", "meaning_vi": "mọi lúc, luôn luôn" },
+        { "word": "station (n)", "meaning_vi": "nhà ga" }
+      ]
+    },
+    "t2-rw-p2-q6": {
+      "id": "t2-rw-p2-q6",
+      "translation_vi": "Ingrid thích sống trên cao phía trên những con phố của thành phố.",
+      "step_by_step_vi": [
+        "Bước 1: Nối mạch từ câu ví dụ 0 ('flat on the seventh floor' — căn hộ ở tầng 7) và xem từ đứng ngay sau chỗ trống là giới từ 'above' (ở phía trên).",
+        "Bước 2: Cần một trạng từ chỉ vị trí cao so với mặt đất để ghép thành cụm '___ above the city streets'.",
+        "Bước 3: Tiếng Anh dùng cụm cố định 'high above' (ở trên cao phía trên cái gì) → Chọn B (high)."
+      ],
+      "wrong_options_vi": "Loại A ('tall') vì 'tall' là tính từ chỉ chiều cao thẳng đứng của người, cây cối hay tòa nhà (a tall building), KHÔNG làm trạng từ đi trước 'above'. Loại C ('long') vì 'long' chỉ chiều dài hoặc khoảng thời gian.",
+      "exam_tip_vi": "Mẹo: Phân biệt 'tall' vs 'high': 'tall' dùng cho chiều cao của người/cây/tòa nhà; 'high' dùng cho vị trí trên cao (high above, high in the sky, high mountain).",
+      "grammar_point": "Từ vựng dễ nhầm (high vs tall)",
+      "hint_vi": "Nhìn từ 'above' ngay sau chỗ trống — từ nào đi với 'above' để chỉ vị trí 'trên cao' so với mặt đất?",
+      "key_vocab": [
+        { "word": "high above (phr)", "meaning_vi": "ở trên cao phía trên" },
+        { "word": "flat (n)", "meaning_vi": "căn hộ (Anh-Anh)" },
+        { "word": "street (n)", "meaning_vi": "con phố, đường phố" }
+      ]
+    },
+    "t2-rw-p2-q7": {
+      "id": "t2-rw-p2-q7",
+      "translation_vi": "Ingrid sinh ra ở vùng nông thôn, nhưng cô ấy thích sống ở thành phố hơn.",
+      "step_by_step_vi": [
+        "Bước 1: Quan sát dạng động từ đứng ngay sau chỗ trống: 'living' là dạng V-ing.",
+        "Bước 2: Kiểm tra cấu trúc ngữ pháp của 3 động từ: 'hope + to V', 'want + to V', chỉ có 'prefer + V-ing' (thích làm gì hơn).",
+        "Bước 3: Kiểm tra nghĩa câu có liên từ tương phản 'but' (sinh ra ở quê, NHƯNG thích sống ở thành phố hơn) → Khớp cả ngữ pháp lẫn ngữ nghĩa → Chọn C (prefers)."
+      ],
+      "wrong_options_vi": "Loại A ('hopes') và B ('wants') vì cả hai động từ này đều bắt buộc đi với 'to V' ('hopes to live', 'wants to live'), không thể đi trực tiếp với V-ing ('living'), đồng thời cũng không thể hiện ý so sánh thích hơn giữa nông thôn và thành phố.",
+      "exam_tip_vi": "Mẹo: Gặp chỗ trống ngay trước V-ing trong KET Part 2, nhớ ngay nhóm động từ thích/ghét: like / love / enjoy / hate / prefer + V-ing; còn want / hope / decide + to V.",
+      "grammar_point": "Động từ + V-ing (prefer + V-ing)",
+      "hint_vi": "Nhìn động từ 'living' (dạng V-ing) ngay sau chỗ trống và liên từ 'but' so sánh giữa quê và thành phố.",
+      "key_vocab": [
+        { "word": "countryside (n)", "meaning_vi": "vùng nông thôn" },
+        { "word": "prefer (v)", "meaning_vi": "thích hơn" },
+        { "word": "be born (v)", "meaning_vi": "được sinh ra" }
+      ]
+    },
+    "t2-rw-p2-q8": {
+      "id": "t2-rw-p2-q8",
+      "translation_vi": "Ingrid chỉ mất 10 phút để đi bộ từ căn hộ tới trường của cô ấy.",
+      "step_by_step_vi": [
+        "Bước 1: Nhận diện khung câu kinh điển: 'It + (only) + [động từ] + [người: Ingrid] + [thời gian: ten minutes] + to V (to walk)'.",
+        "Bước 2: Áp dụng công thức chuẩn chỉ lượng thời gian tiêu tốn để làm việc gì: 'It takes + (someone) + thời gian + to V'.",
+        "Bước 3: Chủ ngữ là 'It' ở thì Hiện tại đơn nên chia động từ số ít 'takes' → Chọn B (takes)."
+      ],
+      "wrong_options_vi": "Loại A ('uses' = sử dụng) và C ('needs' = cần) vì hai động từ này không dùng trong cấu trúc chủ ngữ giả 'It + V + someone + time + to V' (muốn dùng 'need' phải đổi chủ ngữ thành người: 'Ingrid only needs ten minutes to walk').",
+      "exam_tip_vi": "Mẹo: Học thuộc lòng công thức vàng ra thi liên tục: 'It takes (sb) + thời gian + to V' = Ai đó mất bao lâu để làm gì (khác với 'Sb spends + thời gian + V-ing').",
+      "grammar_point": "Cấu trúc thời gian (It takes + time + to V)",
+      "hint_vi": "Chú ý khung câu 'It ... [tên người] + [10 phút] + to walk' — động từ nào luôn đi với chủ ngữ giả 'It' để nói mất bao lâu?",
+      "key_vocab": [
+        { "word": "take time (v)", "meaning_vi": "mất/tốn thời gian" },
+        { "word": "walk to (v)", "meaning_vi": "đi bộ tới" },
+        { "word": "minute (n)", "meaning_vi": "phút" }
+      ]
+    },
+    "t2-rw-p2-q9": {
+      "id": "t2-rw-p2-q9",
+      "translation_vi": "Khi thang máy không hoạt động, Ingrid phải đi bộ lên cầu thang bộ để về căn hộ của mình!",
+      "step_by_step_vi": [
+        "Bước 1: Đọc vế kết quả phía sau: 'Ingrid has to walk up the stairs to her flat!' (Ingrid phải leo thang bộ lên căn hộ tầng 7).",
+        "Bước 2: Suy luận nguyên nhân ở vế đầu: 'When the lift isn't ___' (Khi thang máy bị hỏng / không hoạt động).",
+        "Bước 3: Với máy móc, thiết bị, tiếng Anh dùng động từ 'work' mang nghĩa 'hoạt động/chạy được' → 'the lift isn't working' → Chọn C (working)."
+      ],
+      "wrong_options_vi": "Loại A ('arriving' = đang đến nơi — nói về người/tàu xe, không dùng 'isn't arriving' để diễn tả thang máy bị hỏng) và B ('climbing' = đang leo trèo — dùng cho người/động vật, không dùng cho thang máy).",
+      "exam_tip_vi": "Mẹo: Đừng dịch cứng 'work' chỉ là 'làm việc' của con người! Với máy móc (lift, phone, TV, computer), 'not working' = bị hỏng, không hoạt động.",
+      "grammar_point": "Nghĩa mở rộng của động từ (work = hoạt động)",
+      "hint_vi": "Khi phải đi thang bộ vì thang máy gặp sự cố, ta dùng động từ nào với máy móc để nói 'không hoạt động'?",
+      "key_vocab": [
+        { "word": "lift (n)", "meaning_vi": "thang máy (Anh-Anh)" },
+        { "word": "stairs (n)", "meaning_vi": "cầu thang bộ" },
+        { "word": "work (v)", "meaning_vi": "hoạt động (máy móc)" },
+        { "word": "have to (v)", "meaning_vi": "phải" }
+      ]
+    },
+    "t2-rw-p2-q10": {
+      "id": "t2-rw-p2-q10",
+      "translation_vi": "Khi cô ấy về đến nhà, mẹ cô ấy nấu một bữa ăn thật thịnh soạn.",
+      "step_by_step_vi": [
+        "Bước 1: Quan sát mạo từ 'a' và tính từ 'big' ngay trước chỗ trống ('cooks a big ___') → Chỗ trống bắt buộc là một danh từ đếm được số ít.",
+        "Bước 2: Loại ngay 'food' (danh từ không đếm được, không đi với 'a'). So sánh 'meal' (bữa ăn) và 'dish' (một món ăn cụ thể hoặc cái đĩa).",
+        "Bước 3: Khi nói mẹ nấu cả bữa cơm lớn lúc con đi học về, cụm tự nhiên chuẩn xác là 'cook a big meal' → Chọn A (meal)."
+      ],
+      "wrong_options_vi": "Loại C ('food') vì 'food' là danh từ không đếm được nên sai ngữ pháp khi ghép 'a big food'. Loại B ('dish') vì 'dish' chỉ một món ăn đơn lẻ (ví dụ 'a pasta dish') hoặc cái đĩa đựng thức ăn, không dùng 'cook a big dish' để chỉ cả bữa ăn.",
+      "exam_tip_vi": "Mẹo: Phân biệt bộ ba hay gặp trong KET: 'food' (thức ăn nói chung — không đếm được, không dùng 'a'), 'meal' (bữa ăn — đếm được, hay đi với 'cook/have a meal'), 'dish' (một món ăn cụ thể/cái đĩa).",
+      "grammar_point": "Collocation & Danh từ đếm được (cook a meal)",
+      "hint_vi": "Nhìn mạo từ 'a' để loại danh từ không đếm được trước, rồi chọn từ chỉ 'bữa ăn' đi với 'cook a big ...'.",
+      "key_vocab": [
+        { "word": "meal (n)", "meaning_vi": "bữa ăn" },
+        { "word": "dish (n)", "meaning_vi": "món ăn / cái đĩa" },
+        { "word": "get home (v)", "meaning_vi": "về đến nhà" }
+      ]
+    },
+    "t2-rw-p3a-q11": {
+      "id": "t2-rw-p3a-q11",
+      "translation_vi": "Mình thích chiếc váy mới của bạn đấy. — Thật vậy sao?",
+      "step_by_step_vi": [
+        "Bước 1: Xác định chức năng giao tiếp của câu đề: 'I like your new dress' là một lời khen ngợi trực tiếp.",
+        "Bước 2: Kiểm tra trợ động từ tương ứng: câu đề dùng động từ thường 'like' ở Hiện tại đơn, nên câu đáp bày tỏ sự vui mừng/bất ngờ tự nhiên là 'Do you really?' (Bạn thích thật sao?).",
+        "Bước 3: Đối chiếu 3 phương án → Chỉ có A phù hợp tự nhiên để đáp lại lời khen → Chọn A."
+      ],
+      "wrong_options_vi": "Loại B ('What's it like?' = Nó trông thế nào?) vì vô lý khi người đang mặc váy lại hỏi người kia chiếc váy của chính mình ra sao. Loại C ('Do you think so?' = Bạn nghĩ vậy sao?) thường đáp lại một nhận xét/ý kiến (như 'It looks expensive'), không tự nhiên khi đáp lời khen cảm xúc trực tiếp 'I like...'.",
+      "exam_tip_vi": "Mẹo: Đáp lại lời khen ('I like your... / Your... is lovely'), ngoài 'Thank you!', người bản xứ rất hay nói 'Do you really?' (Thật sao?) để bày tỏ niềm vui.",
+      "grammar_point": "Giao tiếp: Đáp lại lời khen (Compliments)",
+      "hint_vi": "Người nói đang khen chiếc váy mới bạn đang mặc — chọn câu đáp bày tỏ sự vui mừng, bất ngờ một cách tự nhiên.",
+      "key_vocab": [
+        { "word": "dress (n)", "meaning_vi": "chiếc váy liền" },
+        { "word": "really (adv)", "meaning_vi": "thật sự" },
+        { "word": "What's it like? (phr)", "meaning_vi": "Nó trông như thế nào?" }
+      ]
+    },
+    "t2-rw-p3a-q12": {
+      "id": "t2-rw-p3a-q12",
+      "translation_vi": "Bạn đã đến Bồ Đào Nha bằng cách nào? — Bằng máy bay.",
+      "step_by_step_vi": [
+        "Bước 1: Nhìn từ để hỏi đầu câu: 'How' (như thế nào / bằng cách nào) kết hợp cụm 'get to + địa điểm' (đi tới đâu).",
+        "Bước 2: Câu hỏi đang hỏi về phương tiện di chuyển để tới Bồ Đào Nha.",
+        "Bước 3: Chọn câu trả lời nêu phương tiện đi lại theo cấu trúc 'By + phương tiện' → Chọn C ('By plane.')."
+      ],
+      "wrong_options_vi": "Loại A ('It was £50.' — giá tiền, dùng để trả lời câu hỏi 'How much...?') và loại B ('Last week.' — thời gian, dùng để trả lời câu hỏi 'When...?').",
+      "exam_tip_vi": "Mẹo: Trong KET Part 3a, luôn kiểm tra từ để hỏi đầu tiên: 'How did you get to...?' → tìm ngay 'By + phương tiện' (by plane, by train, by bus) hoặc 'On foot'.",
+      "grammar_point": "Câu hỏi Wh- về phương tiện (How + get to)",
+      "hint_vi": "Nhìn từ để hỏi 'How' kết hợp 'get to Portugal' — câu hỏi đang hỏi về phương tiện, không phải giá tiền hay thời gian.",
+      "key_vocab": [
+        { "word": "get to (v)", "meaning_vi": "đi đến, tới nơi" },
+        { "word": "by plane (phr)", "meaning_vi": "bằng máy bay" },
+        { "word": "Portugal (n)", "meaning_vi": "nước Bồ Đào Nha" }
+      ]
+    },
+    "t2-rw-p3a-q13": {
+      "id": "t2-rw-p3a-q13",
+      "translation_vi": "Tôi xin lỗi tôi đến muộn. — Không sao đâu.",
+      "step_by_step_vi": [
+        "Bước 1: Nhận diện tình huống giao tiếp: 'I'm sorry I'm late.' là một lời xin lỗi vì đến trễ.",
+        "Bước 2: Tìm mẫu câu đáp lại để chấp nhận lời xin lỗi một cách lịch sự, thân thiện.",
+        "Bước 3: 'That's all right.' (Không sao đâu / Đừng bận tâm) là câu đáp chuẩn nhất cho 'I'm sorry' → Chọn B."
+      ],
+      "wrong_options_vi": "Loại A ('You can't go.' = Bạn không thể đi — sai tình huống vì người kia vừa đến nơi) và loại C ('There isn't time.' = Không còn thời gian — không phải câu đáp tự nhiên cho lời xin lỗi trong hội thoại KET).",
+      "exam_tip_vi": "Mẹo: Gặp lời xin lỗi 'I'm sorry...', đáp án đúng trong KET gần như chắc chắn là 'That's all right', 'That's OK', 'Never mind', hoặc 'Don't worry'.",
+      "grammar_point": "Giao tiếp: Đáp lại lời xin lỗi (Apologies)",
+      "hint_vi": "Người nói đang xin lỗi vì đến muộn — chọn mẫu câu lịch sự mang nghĩa 'Không sao đâu'.",
+      "key_vocab": [
+        { "word": "late (adj)", "meaning_vi": "muộn, trễ" },
+        { "word": "all right (adj)", "meaning_vi": "ổn, không sao" },
+        { "word": "sorry (adj)", "meaning_vi": "xin lỗi, lấy làm tiếc" }
+      ]
+    },
+    "t2-rw-p3a-q14": {
+      "id": "t2-rw-p3a-q14",
+      "translation_vi": "Alô. Cho tôi nói chuyện với Jane được không ạ? — Cho tôi hỏi ai đang gọi vậy ạ?",
+      "step_by_step_vi": [
+        "Bước 1: Xác định vai của 2 người trên điện thoại: Người nói câu đề ('Hello. Can I speak to Jane, please?') là NGƯỜI GỌI ĐẾN.",
+        "Bước 2: Do đó, câu đáp phải là lời của NGƯỜI NGHE MÁY ở đầu dây bên kia.",
+        "Bước 3: Câu C ('Can I ask who's calling?' = Cho tôi hỏi ai đang gọi ạ?) khớp hoàn toàn vai người nghe máy → Chọn C."
+      ],
+      "wrong_options_vi": "Loại A ('Can I leave a message?' = Tôi để lại lời nhắn được không?) và B ('I'll try again later.' = Tôi sẽ gọi lại sau) vì cả hai câu này đều là lời của NGƯỜI GỌI ĐẾN (khi biết Jane không nghe máy), không thể là lời người nghe máy.",
+      "exam_tip_vi": "Mẹo: Gặp hội thoại điện thoại trong KET, bước đầu tiên luôn là phân vai 'Người gọi' hay 'Người nghe' để loại ngay các đáp án nói nhầm vai!",
+      "grammar_point": "Giao tiếp qua điện thoại (Telephone English)",
+      "hint_vi": "Chú ý vai trò: câu đề là lời của NGƯỜI GỌI muốn gặp Jane, vậy câu đáp phải là lời của NGƯỜI NGHE MÁY.",
+      "key_vocab": [
+        { "word": "speak to (v)", "meaning_vi": "nói chuyện với" },
+        { "word": "leave a message (v)", "meaning_vi": "để lại lời nhắn" },
+        { "word": "call (v)", "meaning_vi": "gọi điện thoại" }
+      ]
+    },
+    "t2-rw-p3a-q15": {
+      "id": "t2-rw-p3a-q15",
+      "translation_vi": "Nhớ mua một ít cà phê nhé! — Mình sẽ không quên đâu.",
+      "step_by_step_vi": [
+        "Bước 1: Xác định chức năng câu đề: 'Remember to buy some coffee!' là một lời nhắc nhở về việc cần làm.",
+        "Bước 2: Tìm câu đáp trấn an người nhắc rằng mình sẽ nhớ mua.",
+        "Bước 3: 'Remember' (nhớ) bắt cặp tự nhiên với 'I won't forget.' (Mình sẽ không quên đâu; won't = will not) → Chọn A."
+      ],
+      "wrong_options_vi": "Loại B ('I don't mind.' = Tôi không phiền / Sao cũng được — chỉ dùng để đáp câu xin phép hoặc hỏi lựa chọn) và loại C ('I'm certain, thank you.' = Tôi chắc chắn, cảm ơn — không tự nhiên khi đáp lời nhắc mua đồ).",
+      "exam_tip_vi": "Mẹo: Cặp phản xạ kinh điển trong giao tiếp và đề KET: 'Remember to...' (Nhớ làm gì nhé) ↔ 'I won't forget.' / 'OK, I won't.' (Mình sẽ không quên đâu).",
+      "grammar_point": "Giao tiếp: Đáp lại lời nhắc nhở (Reminders)",
+      "hint_vi": "Câu đề có từ khóa 'Remember' (hãy nhớ) — tìm câu đáp dùng từ trái nghĩa ở dạng phủ định mang nghĩa trấn an.",
+      "key_vocab": [
+        { "word": "remember (v)", "meaning_vi": "nhớ" },
+        { "word": "forget (v)", "meaning_vi": "quên" },
+        { "word": "not mind (v)", "meaning_vi": "không phiền, sao cũng được" },
+        { "word": "certain (adj)", "meaning_vi": "chắc chắn" }
+      ]
+    },
+    "t2-rw-p3b-q16": {
+      "id": "t2-rw-p3b-q16",
+      "translation_vi": "Bố: Tốt lắm, cảm ơn con. Bố đã chơi một trận golf. — Sara: Bố may thật đấy! Bọn con thì phải học thêm một tiết Toán. — Bố: Ồ! Sao lại thế?",
+      "step_by_step_vi": [
+        "Bước 1: Đọc câu TRƯỚC chỗ trống: Bố kể hôm nay bố chơi một trận golf ('I played a game of golf').",
+        "Bước 2: Đọc câu SAU chỗ trống (manh mối quyết định): Bố ngạc nhiên hỏi 'Oh! Why was that?' (Ồ! Sao lại có chuyện đó?) — chứng tỏ Sara vừa kể một chuyện xảy ra với mình chứ không phải hỏi lại bố.",
+        "Bước 3: Câu E ('You're lucky! We had an extra maths lesson.') vừa khen bố may mắn vừa kể chuyện phải học thêm tiết Toán, nối mượt với 'Why was that?' → Chọn E."
+      ],
+      "wrong_options_vi": "Cẩn thận bẫy câu C ('Where did you play?'): nếu chỉ đọc câu trước ('played a game of golf') mà bỏ qua câu sau sẽ dễ chọn nhầm C! Nếu Sara hỏi 'Where did you play?' thì bố phải trả lời địa điểm chứ không thể hỏi 'Oh! Why was that?'.",
+      "exam_tip_vi": "Mẹo: Ở Part 3b, câu ĐẰNG SAU chỗ trống thường quan trọng hơn câu đằng trước! Luôn kiểm tra cả 2 đầu 'Trên khớp — Dưới thông' trước khi chốt.",
+      "grammar_point": "Mạch hội thoại (Đọc câu sau chỗ trống)",
+      "hint_vi": "Đọc kỹ câu bố hỏi ngay sau chỗ trống ('Oh! Why was that?') — Sara hẳn vừa kể một chuyện bất ngờ xảy ra ở trường.",
+      "key_vocab": [
+        { "word": "lucky (adj)", "meaning_vi": "may mắn" },
+        { "word": "extra (adj)", "meaning_vi": "thêm, bổ sung" },
+        { "word": "lesson (n)", "meaning_vi": "tiết học, bài học" }
+      ]
+    },
+    "t2-rw-p3b-q17": {
+      "id": "t2-rw-p3b-q17",
+      "translation_vi": "Bố: Ồ! Sao lại thế? — Sara: Cô giáo bảo bọn con cần tiết học đó – nhưng mà chán lắm. — Bố: Thôi không sao. Chiều nay con có chơi quần vợt không?",
+      "step_by_step_vi": [
+        "Bước 1: Xem câu hỏi trước chỗ trống: 'Why was that?' (Tại sao lại phải học thêm tiết Toán?) → Sara phải nêu lý do.",
+        "Bước 2: Xem câu sau chỗ trống: Bố an ủi 'Oh well.' (Thôi đành vậy) rồi chuyển chủ đề → chứng tỏ câu 17 mang sắc thái hơi chán/than phiền.",
+        "Bước 3: Câu A ('Our teacher said we needed it – but it was so boring.') có đại từ 'it' thay cho 'an extra maths lesson' ở câu 16 và giải thích đúng lý do → Chọn A."
+      ],
+      "wrong_options_vi": "Loại tất cả các phương án về thể thao/ăn uống (B, C, D, F, H) vì lúc này hai bố con vẫn đang nói về tiết học thêm môn Toán (chưa nhắc tới tennis); chỉ có câu A nhắc 'Our teacher' và dùng 'it' nối trực tiếp với câu 16.",
+      "exam_tip_vi": "Mẹo: Hãy 'săn' đại từ thay thế ('it', 'they', 'that') trong bảng đáp án! Đại từ 'it' ở câu A chỉ thẳng về 'an extra maths lesson' ở câu 16.",
+      "grammar_point": "Liên kết đại từ (Pronoun Reference)",
+      "hint_vi": "Tìm câu trả lời giải thích lý do cho câu hỏi 'Why...?' và có nhắc tới giáo viên ('teacher') ở trường.",
+      "key_vocab": [
+        { "word": "boring (adj)", "meaning_vi": "nhàm chán" },
+        { "word": "need (v)", "meaning_vi": "cần" },
+        { "word": "Oh well (excl)", "meaning_vi": "thôi kệ vậy, đành vậy" }
+      ]
+    },
+    "t2-rw-p3b-q18": {
+      "id": "t2-rw-p3b-q18",
+      "translation_vi": "Bố: Thôi không sao. Chiều nay con có chơi quần vợt không? — Sara: Con có ạ. Vui lắm. Con thắng hết tất cả các trận! — Bố: Giỏi lắm! Cuối tuần hai bố con mình phải đấu một trận mới được.",
+      "step_by_step_vi": [
+        "Bước 1: Câu bố hỏi là câu hỏi Yes/No thì Quá khứ đơn: 'Did you play tennis this afternoon?' → Câu đáp cần khớp trợ động từ 'I did' / 'I didn't'.",
+        "Bước 2: Câu sau bố khen ngay 'Good for you!' (Con giỏi lắm!) → chứng tỏ Sara vừa khoe thành tích tốt.",
+        "Bước 3: Câu F ('I did. It was really good. I won all my games!') vừa trả lời đúng 'I did' vừa giải thích vì sao bố khen 'Good for you!' → Chọn F."
+      ],
+      "wrong_options_vi": "Loại C ('Where did you play?') vì bố đang hỏi Sara chứ không phải Sara hỏi bố; loại B và D vì cả hai nói về việc hẹn đi chơi sau này chứ không trả lời câu hỏi 'Did you play tennis...?'.",
+      "exam_tip_vi": "Mẹo: Câu hỏi 'Did you...?' thường nối với câu đáp chứa 'I did' hoặc 'I didn't', còn lời khen 'Good for you!' luôn đứng ngay sau một tin vui hoặc chiến thắng.",
+      "grammar_point": "Câu hỏi Yes/No Quá khứ đơn (Did you → I did)",
+      "hint_vi": "Tìm câu trả lời khớp với trợ động từ 'Did you...?' và mang tin vui khiến bố phải khen 'Good for you!'.",
+      "key_vocab": [
+        { "word": "win - won (v)", "meaning_vi": "thắng, chiến thắng" },
+        { "word": "Good for you! (phr)", "meaning_vi": "Giỏi lắm! / Chúc mừng con!" },
+        { "word": "game (n)", "meaning_vi": "trận đấu" }
+      ]
+    },
+    "t2-rw-p3b-q19": {
+      "id": "t2-rw-p3b-q19",
+      "translation_vi": "Bố: Giỏi lắm! Cuối tuần hai bố con mình phải chơi một trận mới được. — Sara: Dạ được. Nhưng sao chúng ta không chơi ngay hôm nay luôn đi bố? — Bố: Ý hay đấy. Con có muốn đi ngay bây giờ không?",
+      "step_by_step_vi": [
+        "Bước 1: Đọc câu trước: Bố hẹn đấu một trận vào cuối tuần ('at the weekend').",
+        "Bước 2: Đọc câu sau: Bố khen 'Good idea. Would you like to go now?' (Ý hay đấy. Đi ngay bây giờ không?) → Chứng tỏ Sara vừa đề xuất chơi sớm hơn, ngay trong hôm nay.",
+        "Bước 3: Câu B ('OK. But why don't we play today?') dùng mẫu câu đề nghị 'Why don't we + V?' và đổi lịch từ 'at the weekend' sang 'today' → Chọn B."
+      ],
+      "wrong_options_vi": "Loại D ('Let's go later') vì nếu Sara đã xin đi muộn hơn thì bố sẽ không hỏi 'Would you like to go now?' ngay câu kế tiếp. Loại H ('Then we can have dinner after our game') vì lúc này hai bố con chưa hề chốt sẽ chơi trong hôm nay.",
+      "exam_tip_vi": "Mẹo: Thấy câu sau khen 'Good idea!' (Ý hay đấy!), hãy tìm ngay câu phía trước có mẫu câu gợi ý như 'Why don't we...?', 'Let's...', hoặc 'Shall we...?'.",
+      "grammar_point": "Câu đề nghị (Why don't we + V?)",
+      "hint_vi": "Câu sau bố khen 'Good idea' và hỏi 'go now?' — tìm câu Sara đề nghị chơi ngay hôm nay thay vì chờ cuối tuần.",
+      "key_vocab": [
+        { "word": "at the weekend (phr)", "meaning_vi": "vào cuối tuần" },
+        { "word": "Why don't we...? (phr)", "meaning_vi": "Tại sao chúng ta không...?" },
+        { "word": "Good idea (phr)", "meaning_vi": "Ý kiến hay đấy" }
+      ]
+    },
+    "t2-rw-p3b-q20": {
+      "id": "t2-rw-p3b-q20",
+      "translation_vi": "Bố: Ý hay đấy. Con có muốn đi ngay bây giờ không? — Sara: Ừm, con nên làm bài tập về nhà trước đã. Để lát nữa hẵng đi bố nhé. — Bố: Được thôi. Bữa tối sẽ sẵn sàng lúc 7 giờ, nên ta có thể đi vào khoảng 8 giờ.",
+      "step_by_step_vi": [
+        "Bước 1: Câu trước bố hỏi có muốn đi NGAY BÂY GIỜ không ('go now?').",
+        "Bước 2: Câu sau bố đồng ý 'OK' và lùi giờ: ăn tối lúc 7h rồi khoảng 8h mới đi ('Dinner will be ready at 7, so we can go at about 8').",
+        "Bước 3: Chứng tỏ Sara muốn làm việc khác trước rồi đi muộn hơn → Câu D ('Mm, I should do my homework first. Let's go later.') khớp hoàn hảo → Chọn D."
+      ],
+      "wrong_options_vi": "Cẩn thận bẫy câu H ('Then we can have dinner after our game.' = Thế thì ta ăn tối SAU khi chơi): nhiều bạn thấy câu sau của bố có từ 'Dinner' nên chọn nhầm H! Nhưng đọc kỹ trình tự sẽ thấy ngược nhau: H nói chơi TRƯỚC ăn tối SAU, còn bố chốt ăn tối lúc 7h rồi 8h mới đi chơi (ăn TRƯỚC chơi SAU).",
+      "exam_tip_vi": "Mẹo: Đừng mắc bẫy trùng từ khóa ('dinner' trong câu H và câu bố)! Luôn kiểm tra trình tự thời gian 'first / later / before / after' trong hội thoại.",
+      "grammar_point": "Trình tự thời gian (first / later vs after)",
+      "hint_vi": "Bố hẹn ăn tối lúc 7h rồi 8h mới đi — vậy ở câu 20 Sara muốn đi NGAY hay muốn làm việc khác trước rồi đi muộn hơn?",
+      "key_vocab": [
+        { "word": "do homework (v)", "meaning_vi": "làm bài tập về nhà" },
+        { "word": "first (adv)", "meaning_vi": "trước tiên" },
+        { "word": "later (adv)", "meaning_vi": "lát nữa, muộn hơn" },
+        { "word": "be ready (adj)", "meaning_vi": "sẵn sàng" }
+      ]
+    },
+    "t2-rw-p4-q21": {
+      "id": "t2-rw-p4-q21",
+      "translation_vi": "Anna rời nhà và bắt đầu làm việc trong một cửa hàng bách hóa.",
+      "step_by_step_vi": [
+        "Bước 1: Tách 2 ý cần kiểm chứng trong câu hỏi: (1) Anna rời nhà ('left home') và (2) bắt đầu làm việc ở cửa hàng bách hóa ('began working in a department store').",
+        "Bước 2: Đọc đoạn 1 bài 'We meet twice': Anna sinh ở Madison (miền trung nước Mỹ), rồi kể 'When I was twenty, I moved to the east coast, to a town just south of New York, to start a job in a department store.'",
+        "Bước 3: Đối chiếu đồng nghĩa: 'moved to the east coast' = 'left home', và 'start a job in a department store' = 'began working in a department store' → Khớp hoàn toàn → Chọn A (Right)."
+      ],
+      "wrong_options_vi": "Loại B (Wrong) vì không có chi tiết nào mâu thuẫn với bài đọc, và loại C (Doesn't say) vì đoạn 1 đã nêu rất rõ cả hai hành động chuyển đi và bắt đầu công việc.",
+      "exam_tip_vi": "Mẹo: Câu hỏi KET Part 4 luôn đi theo đúng thứ tự từ trên xuống dưới của bài đọc. Câu 21 nằm ngay đoạn 1; chú ý cặp đồng nghĩa 'start a job' = 'begin working'.",
+      "grammar_point": "Đọc hiểu Right/Wrong (Paraphrase)",
+      "hint_vi": "Đọc câu thứ hai của đoạn 1 để xem năm 20 tuổi Anna đã chuyển đi đâu và làm công việc gì.",
+      "key_vocab": [
+        { "word": "leave - left (v)", "meaning_vi": "rời đi" },
+        { "word": "move to (v)", "meaning_vi": "chuyển đến" },
+        { "word": "department store (n)", "meaning_vi": "cửa hàng bách hóa" },
+        { "word": "start a job (v)", "meaning_vi": "bắt đầu công việc" }
+      ]
+    },
+    "t2-rw-p4-q22": {
+      "id": "t2-rw-p4-q22",
+      "translation_vi": "Chàng trai trẻ nói chuyện với Anna muốn mua một chiếc áo khoác mới.",
+      "step_by_step_vi": [
+        "Bước 1: Xác định chi tiết cụ thể cần dò: chàng trai đó muốn mua 'a new jacket' (một chiếc áo khoác mới).",
+        "Bước 2: Đọc câu cuối đoạn 1: 'One day, a young man with short brown hair who was shopping in the store looked at me and asked, \"Are you Michelle Golden?\"'",
+        "Bước 3: Bài chỉ nói anh ta đang mua sắm ('was shopping in the store'), hoàn toàn không nhắc anh ta định mua áo khoác hay món đồ gì → Chọn C (Doesn't say)."
+      ],
+      "wrong_options_vi": "Nhiều bạn hay chọn nhầm B (Wrong) khi thấy bài không nhắc tới 'jacket'! Quy tắc KET: chỉ chọn B (Wrong) khi bài nói TRÁI NGƯỢC (ví dụ: anh ta mua giày chứ không phải áo khoác); còn khi bài KHÔNG ĐỀ CẬP món đồ gì thì bắt buộc chọn C (Doesn't say).",
+      "exam_tip_vi": "Mẹo: Phân biệt Wrong (B) vs Doesn't say (C): Wrong = bài đọc có bằng chứng phủ nhận câu đó; Doesn't say = bài đọc KHÔNG cho thông tin về chi tiết được hỏi.",
+      "grammar_point": "Phân biệt Wrong vs Doesn't say",
+      "hint_vi": "Tìm câu cuối đoạn 1 xem bài có nhắc chàng trai đang tìm mua món đồ cụ thể nào trong cửa hàng không nhé.",
+      "key_vocab": [
+        { "word": "shop (v)", "meaning_vi": "đi mua sắm" },
+        { "word": "jacket (n)", "meaning_vi": "áo khoác ngắn" },
+        { "word": "look at (v)", "meaning_vi": "nhìn vào" }
+      ]
+    },
+    "t2-rw-p4-q23": {
+      "id": "t2-rw-p4-q23",
+      "translation_vi": "Anna trẻ tuổi hơn Michelle.",
+      "step_by_step_vi": [
+        "Bước 1: Tìm câu so sánh tuổi tác giữa Anna ('me') và Michelle ('She') trong đoạn 2.",
+        "Bước 2: Đọc nguyên văn đoạn 2: 'She wasn't much older than me' (Cô ấy không lớn tuổi hơn tôi nhiều lắm).",
+        "Bước 3: Phân tích logic: Michelle 'không hơn nhiều tuổi' nghĩa là Michelle VẪN LỚN TUỔI HƠN Anna một chút → Suy ra Anna trẻ hơn Michelle ('Anna was younger than Michelle') → Chọn A (Right)."
+      ],
+      "wrong_options_vi": "Cẩn thận bẫy phủ định 'wasn't much older'! Nhiều bạn thấy 'wasn't' liền hiểu nhầm là 'không lớn hơn' rồi chọn B (Wrong). Lưu ý 'not much older' nghĩa là vẫn lớn tuổi hơn, chỉ là hơn không nhiều (khoảng 1–2 tuổi).",
+      "exam_tip_vi": "Mẹo: Cẩn thận cấu trúc giảm nhẹ trong KET: 'A wasn't much older than B' = A vẫn lớn hơn B một chút → B trẻ hơn A ('B was younger than A').",
+      "grammar_point": "So sánh hơn & Suy luận (not much older)",
+      "hint_vi": "Đọc kỹ cụm 'She wasn't much older than me' ở đoạn 2 — 'không hơn nhiều' nghĩa là ai vẫn lớn tuổi hơn ai?",
+      "key_vocab": [
+        { "word": "younger (adj)", "meaning_vi": "trẻ hơn" },
+        { "word": "older (adj)", "meaning_vi": "lớn tuổi hơn" },
+        { "word": "look like (v)", "meaning_vi": "trông giống nhau" }
+      ]
+    },
+    "t2-rw-p4-q24": {
+      "id": "t2-rw-p4-q24",
+      "translation_vi": "Michelle và chàng trai trẻ từng là sinh viên học cùng nhau.",
+      "step_by_step_vi": [
+        "Bước 1: Xác định từ khóa: 'Michelle and the young man' (Michelle và chàng trai) và 'students together' (sinh viên học cùng nhau).",
+        "Bước 2: Đọc câu cuối đoạn 2: 'Then the young man told me that Michelle was in the same history class at university as he was.'",
+        "Bước 3: 'in the same history class at university as he was' (học cùng lớp lịch sử ở đại học với anh ta) đồng nghĩa với 'were students together' → Chọn A (Right)."
+      ],
+      "wrong_options_vi": "Loại B (Wrong) vì thông tin khớp hoàn toàn với đoạn 2; loại C (Doesn't say) vì cụm 'in the same history class at university' đã khẳng định chắc chắn cả hai cùng là sinh viên học chung lớp.",
+      "exam_tip_vi": "Mẹo: Gặp cụm 'in the same [môn học] class at university as ...' thì quy đổi ngay thành 'were students together' (từng học đại học cùng nhau).",
+      "grammar_point": "Đọc hiểu chi tiết (the same ... as)",
+      "hint_vi": "Đọc câu cuối đoạn 2 để tìm mối quan hệ ở trường đại học ('university') giữa Michelle và chàng trai.",
+      "key_vocab": [
+        { "word": "university (n)", "meaning_vi": "trường đại học" },
+        { "word": "history (n)", "meaning_vi": "môn lịch sử" },
+        { "word": "the same ... as (phr)", "meaning_vi": "cùng / giống ... với" },
+        { "word": "together (adv)", "meaning_vi": "cùng nhau" }
+      ]
+    },
+    "t2-rw-p4-q25": {
+      "id": "t2-rw-p4-q25",
+      "translation_vi": "Anna có được một công việc với cùng công ty đó ở San Francisco.",
+      "step_by_step_vi": [
+        "Bước 1: Gạch chân cụm từ khóa quyết định trong câu hỏi: 'with the same company' (với CÙNG công ty đó).",
+        "Bước 2: Đọc câu đầu đoạn 3: 'Six months later, I got a better job with another department store and moved to the west coast to work at their San Francisco store.'",
+        "Bước 3: Bài ghi rõ 'another department store' (một cửa hàng bách hóa KHÁC), mâu thuẫn trực tiếp với 'the same company' → Chọn B (Wrong)."
+      ],
+      "wrong_options_vi": "Loại A (Right) vì sai ở chi tiết 'the same' đối lập với 'another'. Loại C (Doesn't say) vì bài đã nêu rõ từ 'another' (một nơi khác), đủ bằng chứng khẳng định câu hỏi là SAI.",
+      "exam_tip_vi": "Mẹo: Trong KET Part 4, luôn khoanh tròn các từ như 'same / another / different / only / all' vì đề rất hay tráo 'another' thành 'the same' để tạo câu Wrong!",
+      "grammar_point": "Đối chiếu từ trái nghĩa (another vs the same)",
+      "hint_vi": "Đọc câu đầu đoạn 3 và kiểm tra xem Anna làm cho cùng công ty cũ hay một cửa hàng bách hóa khác nhé!",
+      "key_vocab": [
+        { "word": "another (det)", "meaning_vi": "một cái/nơi khác" },
+        { "word": "company (n)", "meaning_vi": "công ty" },
+        { "word": "west coast (n)", "meaning_vi": "bờ Tây" },
+        { "word": "better (adj)", "meaning_vi": "tốt hơn" }
+      ]
+    },
+    "t2-rw-p4-q26": {
+      "id": "t2-rw-p4-q26",
+      "translation_vi": "Anna đang ở chỗ làm khi cô gặp chàng trai trẻ lần thứ hai.",
+      "step_by_step_vi": [
+        "Bước 1: Gạch chân địa điểm cần kiểm chứng: 'at work' (đang ở chỗ làm) vào lần gặp thứ hai ('for the second time').",
+        "Bước 2: Đọc câu thứ hai của đoạn 3: 'One day on my way home from work, a young man with short brown hair passed me in the street and asked, \"Are you Michelle Golden?\"'",
+        "Bước 3: Bài nói rõ cô đang 'on my way home from work' (trên đường đi làm về) và 'in the street' (ngoài phố) — trái ngược với 'at work' → Chọn B (Wrong)."
+      ],
+      "wrong_options_vi": "Cẩn thận bẫy trùng từ 'work'! Lần đầu họ gặp nhau đúng là trong cửa hàng nơi Anna làm việc, nhưng câu hỏi hỏi lần THỨ HAI ('for the second time') — lúc đó cô đã tan làm và đang đi ngoài phố ('in the street'), nên loại A (Right) và C (Doesn't say).",
+      "exam_tip_vi": "Mẹo: Phân biệt kỹ giới từ địa điểm: 'at work' (đang ở nơi làm việc) khác hoàn toàn với 'on my way home from work' (đang trên đường đi làm về).",
+      "grammar_point": "Giới từ nơi chốn (at work vs on the way home)",
+      "hint_vi": "Đọc câu thứ hai đoạn 3 để xem lần gặp thứ hai diễn ra ở chỗ làm hay trên đường đi làm về.",
+      "key_vocab": [
+        { "word": "on my way home (phr)", "meaning_vi": "trên đường về nhà" },
+        { "word": "pass (v)", "meaning_vi": "đi ngang qua" },
+        { "word": "in the street (phr)", "meaning_vi": "ở ngoài đường phố" },
+        { "word": "for the second time (phr)", "meaning_vi": "lần thứ hai" }
+      ]
+    },
+    "t2-rw-p4-q27": {
+      "id": "t2-rw-p4-q27",
+      "translation_vi": "Anna đã tức giận khi chàng trai trẻ nói chuyện với cô lần thứ hai.",
+      "step_by_step_vi": [
+        "Bước 1: Xác định chi tiết cần kiểm chứng: cảm xúc của Anna lúc đó có 'angry' (tức giận) hay không.",
+        "Bước 2: Đọc toàn bộ đoạn cuối: '\"No,\" I answered. \"You asked me that when we met in a shop several thousand miles away, near New York.\"'",
+        "Bước 3: Bài chỉ thuật lại lời nói của Anna mà không hề đề cập cảm xúc (tức giận, vui hay ngạc nhiên) → Không đủ thông tin → Chọn C (Doesn't say)."
+      ],
+      "wrong_options_vi": "Tránh suy diễn cảm tính! Dù câu đáp của Anna nghe khá thẳng thắn, bài đọc không có từ nào nói cô ấy tức giận (angry/annoyed) hay vui vẻ, nên KHÔNG thể chọn A (Right) hay B (Wrong).",
+      "exam_tip_vi": "Mẹo: Câu cuối Part 4 rất hay hỏi cảm xúc nhân vật (angry, happy, surprised). Nếu bài chỉ kể hành động/lời thoại mà không nói rõ cảm xúc, đừng tự suy đoán — chọn C (Doesn't say)!",
+      "grammar_point": "Đọc hiểu khách quan (Tránh suy diễn cảm xúc)",
+      "hint_vi": "Đọc đoạn cuối và tìm xem có bất kỳ từ nào miêu tả cảm xúc hay thái độ của Anna không nhé.",
+      "key_vocab": [
+        { "word": "angry (adj)", "meaning_vi": "tức giận" },
+        { "word": "several (det)", "meaning_vi": "vài, một vài" },
+        { "word": "mile (n)", "meaning_vi": "dặm (đơn vị khoảng cách)" },
+        { "word": "answer (v)", "meaning_vi": "trả lời" }
+      ]
+    },
+    "t2-rw-p5-q28": {
+      "id": "t2-rw-p5-q28",
+      "translation_vi": "...nhưng ngày nay chỉ còn lại khoảng 6.000 con (hổ)... (Câu gốc: '...but today there are only about 6,000...')",
+      "step_by_step_vi": [
+        "Bước 1: Đọc câu ngữ cảnh trong bài 'Tigers': '...but today (28) ___ are only about 6,000...' — ngay sau chỗ trống là động từ số nhiều 'are' và con số lượng 'only about 6,000'.",
+        "Bước 2: Để diễn đạt ý 'có bao nhiêu / tồn tại bao nhiêu', tiếng Anh dùng cấu trúc 'there is / there are'.",
+        "Bước 3: Phía sau là động từ số nhiều 'are' → Ghép 'there are only about 6,000' → Chọn C (there)."
+      ],
+      "wrong_options_vi": "Loại A ('that') và B ('it') vì cả hai đại từ số ít này chỉ đi với động từ số ít 'is' (không viết 'that are' hay 'it are') và không dùng để giới thiệu sự tồn tại của một số lượng.",
+      "exam_tip_vi": "Mẹo: Thấy chỗ trống đứng ngay trước 'is / are / was / were + số lượng hoặc danh từ' mang nghĩa 'có...', chọn ngay 'there' ('there are', 'there were').",
+      "grammar_point": "Cấu trúc tồn tại (There is / There are)",
+      "hint_vi": "Trong câu '...but today ___ are only about 6,000...', từ nào đứng trước 'are' để diễn đạt 'có (tồn tại)'?",
+      "key_vocab": [
+        { "word": "there are (phr)", "meaning_vi": "có (đi với số nhiều)" },
+        { "word": "only (adv)", "meaning_vi": "chỉ" },
+        { "word": "about (adv)", "meaning_vi": "khoảng chừng" }
+      ]
+    },
+    "t2-rw-p5-q29": {
+      "id": "t2-rw-p5-q29",
+      "translation_vi": "...chỉ còn khoảng 6.000 con, với rất nhiều con đang sống trong các sở thú trên khắp thế giới. (Câu gốc: '...only about 6,000, with many living in zoos around the world.')",
+      "step_by_step_vi": [
+        "Bước 1: Xem ngữ cảnh bài 'Tigers': '...only about 6,000, with (29) ___ living in zoos around the world.' Chỗ trống đại diện cho một số lượng lớn những con hổ ('tigers').",
+        "Bước 2: Xác định loại danh từ được thay thế: 'tigers' (những con hổ) là danh từ đếm được số nhiều.",
+        "Bước 3: Dùng lượng từ 'many' cho danh từ đếm được số nhiều trong câu khẳng định ('with many living in zoos') → Chọn B (many)."
+      ],
+      "wrong_options_vi": "Loại A ('much') vì 'much' chỉ dùng cho danh từ KHÔNG đếm được (water, money, time). Loại C ('any') vì 'any' thường dùng trong câu phủ định hoặc câu hỏi, không hợp nghĩa khẳng định 'nhiều con sống trong sở thú'.",
+      "exam_tip_vi": "Mẹo: Nhớ quy tắc đếm được/không đếm được trong KET Part 5: đếm được số nhiều (tigers, people, books) → 'many'; không đếm được (water, money) → 'much'.",
+      "grammar_point": "Lượng từ (many vs much vs any)",
+      "hint_vi": "Chỗ trống trong cụm 'with ___ living in zoos' thay cho những con hổ (đếm được số nhiều) trong câu khẳng định.",
+      "key_vocab": [
+        { "word": "many (pron/det)", "meaning_vi": "nhiều (danh từ đếm được)" },
+        { "word": "zoo (n)", "meaning_vi": "sở thú" },
+        { "word": "around the world (phr)", "meaning_vi": "trên khắp thế giới" }
+      ]
+    },
+    "t2-rw-p5-q30": {
+      "id": "t2-rw-p5-q30",
+      "translation_vi": "Một số con trong chúng sống từ 12 đến 18 năm... (Câu gốc: '...some of them live from 12 to 18 years...')",
+      "step_by_step_vi": [
+        "Bước 1: Quan sát hai manh mối ngữ pháp ngay sau chỗ trống: giới từ 'of them' và động từ chia số nhiều 'live' (không thêm '-s').",
+        "Bước 2: Kiểm tra từng lựa chọn: 'every' KHÔNG đi trực tiếp với 'of'; 'each of them' mang nghĩa 'mỗi con' và đi với động từ số ít ('lives').",
+        "Bước 3: Chỉ có 'some of them' (một số con trong chúng) vừa kết hợp chuẩn với 'of them' vừa đi với động từ số nhiều 'live' → Chọn C (some)."
+      ],
+      "wrong_options_vi": "Loại B ('every') vì sai ngữ pháp (không tồn tại 'every of them', phải viết 'every one of them'). Loại A ('each') vì 'each of them' yêu cầu động từ số ít ('each of them lives'), không khớp động từ số nhiều 'live'.",
+      "exam_tip_vi": "Mẹo: Gặp '___ of them + V(số nhiều)', loại ngay 'every' (không đi với 'of') và 'each' (cần V số ít), chọn ngay 'some / many / most / all'.",
+      "grammar_point": "Lượng từ + of + Đại từ (some of them)",
+      "hint_vi": "Nhìn cụm '___ of them live' phía sau: từ nào đi được với 'of' VÀ chia động từ số nhiều 'live'?",
+      "key_vocab": [
+        { "word": "some of (phr)", "meaning_vi": "một số trong" },
+        { "word": "each (pron/det)", "meaning_vi": "mỗi" },
+        { "word": "live (v)", "meaning_vi": "sống" }
+      ]
+    },
+    "t2-rw-p5-q31": {
+      "id": "t2-rw-p5-q31",
+      "translation_vi": "...sống từ 12 đến 18 năm... (Câu gốc: '...live from 12 to 18 years...')",
+      "step_by_step_vi": [
+        "Bước 1: Xem các từ ngay sau chỗ trống: '12 to 18 years' — chú ý từ khóa 'to' nối hai mốc số lượng (12 và 18).",
+        "Bước 2: Nhận diện cặp giới từ cố định chỉ khoảng từ mốc đầu đến mốc cuối: 'from ... to ...'.",
+        "Bước 3: Ghép vào câu: 'live from 12 to 18 years' (sống từ 12 đến 18 năm) → Chọn A (from)."
+      ],
+      "wrong_options_vi": "Loại B ('in') và C ('through') vì cả hai không tạo thành cặp cấu trúc chỉ khoảng số lượng '___ 12 to 18 years' với giới từ 'to'.",
+      "exam_tip_vi": "Mẹo: Thấy hai con số hoặc hai mốc thời gian nối bằng chữ 'to' (như '___ 9 to 5', '___ 12 to 18 years'), phản xạ chọn ngay 'from' (cặp 'from ... to ...')!",
+      "grammar_point": "Cặp giới từ chỉ khoảng (from ... to ...)",
+      "hint_vi": "Nhìn cụm '___ 12 to 18 years' — giới từ nào luôn bắt cặp với chữ 'to' để chỉ khoảng từ... đến...?",
+      "key_vocab": [
+        { "word": "from ... to ... (prep)", "meaning_vi": "từ ... đến ..." },
+        { "word": "year (n)", "meaning_vi": "năm" },
+        { "word": "through (prep)", "meaning_vi": "xuyên qua" }
+      ]
+    },
+    "t2-rw-p5-q32": {
+      "id": "t2-rw-p5-q32",
+      "translation_vi": "...nhưng trong sở thú chúng có thể sống cho đến khi được 25 tuổi. (Câu gốc: '...but in zoos they can live until they are 25.')",
+      "step_by_step_vi": [
+        "Bước 1: Quan sát thành phần ngay sau chỗ trống: 'they are 25' là một MỆNH ĐỀ hoàn chỉnh (Chủ ngữ 'they' + Động từ 'are').",
+        "Bước 2: Kiểm tra từ loại 3 đáp án: 'during' (trong suốt) và 'above' (ở trên) chỉ là giới từ (chỉ đứng trước danh từ, KHÔNG đứng trước mệnh đề S + V).",
+        "Bước 3: Chỉ có 'until' (cho đến khi) làm liên từ đứng trước mệnh đề 'they are 25' và hợp nghĩa giới hạn tuổi thọ → Chọn B (until)."
+      ],
+      "wrong_options_vi": "Loại A ('during') vì 'during' chỉ đi với danh từ (during the night, during summer), sai ngữ pháp khi viết 'during they are 25'. Loại C ('above') sai cả từ loại lẫn nghĩa (above = ở phía trên vị trí/mức độ).",
+      "exam_tip_vi": "Mẹo: Quy tắc vàng KET Part 5: Sau chỗ trống có Chủ ngữ + Động từ ('they are 25') → loại ngay 'during' (chỉ + Danh từ), chọn liên từ 'until / while / before / after'!",
+      "grammar_point": "Liên từ thời gian (until + S + V)",
+      "hint_vi": "Nhìn phía sau chỗ trống có hẳn một mệnh đề 'they are 25' — chọn liên từ mang nghĩa 'cho đến khi'.",
+      "key_vocab": [
+        { "word": "until (conj)", "meaning_vi": "cho đến khi" },
+        { "word": "during (prep)", "meaning_vi": "trong suốt (+ danh từ)" },
+        { "word": "above (prep)", "meaning_vi": "ở phía trên" }
+      ]
+    },
+    "t2-rw-p5-q33": {
+      "id": "t2-rw-p5-q33",
+      "translation_vi": "Bộ lông của những loài vật xinh đẹp này có màu cam và đen... (Câu gốc: 'The coats of these beautiful animals are orange and black...')",
+      "step_by_step_vi": [
+        "Bước 1: Xem danh từ đi sau chỗ trống: 'beautiful animals' ở dạng SỐ NHIỀU (có đuôi '-s').",
+        "Bước 2: Loại ngay C ('this') vì 'this' chỉ đi với danh từ số ít ('this animal'). Còn lại 'these' (này) và 'those' (kia).",
+        "Bước 3: Trong văn viết khi nhắc lại đối tượng trung tâm đang bàn trực tiếp ở ngay các câu trước (loài hổ), ta dùng 'these' ('these beautiful animals') → Chọn A (these)."
+      ],
+      "wrong_options_vi": "Loại C ('this') vì sai quy tắc số ít/số nhiều ('this animals' là sai ngữ pháp). Loại B ('those') vì 'those' dùng cho đối tượng ở xa hoặc tách biệt, không tự nhiên bằng 'these' khi nhắc lại chủ đề chính ngay trong bài.",
+      "exam_tip_vi": "Mẹo: Luôn nhìn danh từ phía sau có '-s' không để loại ngay 1 phương án ('this/that' + số ít; 'these/those' + số nhiều). Nhắc lại chủ đề chính trong bài đọc thì ưu tiên 'this/these'.",
+      "grammar_point": "Từ hạn định chỉ định (this / these / those)",
+      "hint_vi": "Danh từ phía sau là 'beautiful animals' (số nhiều) và chỉ chính loài hổ đang bàn trực tiếp trong bài.",
+      "key_vocab": [
+        { "word": "coat (n)", "meaning_vi": "bộ lông (động vật) / áo khoác" },
+        { "word": "beautiful (adj)", "meaning_vi": "xinh đẹp" },
+        { "word": "animal (n)", "meaning_vi": "động vật" }
+      ]
+    },
+    "t2-rw-p5-q34": {
+      "id": "t2-rw-p5-q34",
+      "translation_vi": "...đáng ngạc nhiên là không có hai bộ lông nào giống hệt nhau bao giờ. (Câu gốc: '...surprisingly, no two coats are ever the same.')",
+      "step_by_step_vi": [
+        "Bước 1: Quan sát mạo từ 'the' đứng ngay trước chỗ trống ở cuối câu: '...no two coats are ever the (34) ___ .'",
+        "Bước 2: Hiểu ý câu về hoa văn trên lông hổ: mỗi con hổ có sọc vằn riêng, không có 2 bộ lông nào giống nhau.",
+        "Bước 3: Ghép cụm từ cố định 'the same' (giống nhau) → 'no two coats are ever the same' → Chọn A (same)."
+      ],
+      "wrong_options_vi": "Loại B ('one') vì 'the one' mang nghĩa 'cái duy nhất đó' (không dùng để so sánh 'two coats'), và loại C ('other') vì 'the other' nghĩa là 'cái còn lại' (không hợp nghĩa 'giống nhau').",
+      "exam_tip_vi": "Mẹo: Nhớ chắc cụm cố định 'the same' (giống nhau) luôn đi kèm mạo từ 'the' — gặp 'no two ... are the ___' là chốt ngay 'same'!",
+      "grammar_point": "Cụm từ cố định (the same)",
+      "hint_vi": "Nhìn mạo từ 'the' ngay trước chỗ trống ở cuối câu '...no two coats are ever the ___' — cụm nào mang nghĩa 'giống nhau'?",
+      "key_vocab": [
+        { "word": "the same (phr)", "meaning_vi": "giống nhau" },
+        { "word": "surprisingly (adv)", "meaning_vi": "đáng ngạc nhiên" },
+        { "word": "ever (adv)", "meaning_vi": "bao giờ, từng" }
+      ]
+    },
+    "t2-rw-p5-q35": {
+      "id": "t2-rw-p5-q35",
+      "translation_vi": "...thường xuống sông khi thời tiết trở nên quá nóng. (Câu gốc: '...often go into rivers when the weather gets too hot.')",
+      "step_by_step_vi": [
+        "Bước 1: Xem từ đứng ngay sau chỗ trống: 'hot' là một TÍNH TỪ đứng một mình (không có danh từ theo sau).",
+        "Bước 2: Kiểm tra vị trí ngữ pháp của 3 phó từ chỉ mức độ: 'too + tính từ' (quá...), 'tính từ + enough' (đủ...), 'such + (a/an) + tính từ + danh từ'.",
+        "Bước 3: Chỗ trống đứng TRƯỚC tính từ 'hot' đứng một mình → Chỉ có 'too' đúng cấu trúc ('gets too hot' = trở nên quá nóng) → Chọn B (too)."
+      ],
+      "wrong_options_vi": "Loại A ('such') vì 'such' bắt buộc đi kèm danh từ phía sau (ví dụ 'such hot weather', không được viết 'gets such hot'). Loại C ('enough') vì 'enough' phải đứng SAU tính từ ('hot enough', không viết 'enough hot'), đồng thời nghĩa 'đủ nóng' không hợp lý bằng 'quá nóng' khiến hổ xuống sông giải nhiệt.",
+      "exam_tip_vi": "Mẹo: Bộ ba bẫy siêu phổ biến trong KET Part 5 — thuộc nhanh vị trí: 'too + ADJ' | 'ADJ + enough' | 'such + (a/an) + ADJ + NOUN'.",
+      "grammar_point": "Phó từ chỉ mức độ (too / enough / such)",
+      "hint_vi": "Chỗ trống đứng TRƯỚC tính từ 'hot' (không có danh từ theo sau) — nhớ kiểm tra vị trí của 3 phó từ chỉ mức độ nhé!",
+      "key_vocab": [
+        { "word": "too (adv)", "meaning_vi": "quá (vượt mức chịu đựng)" },
+        { "word": "river (n)", "meaning_vi": "dòng sông" },
+        { "word": "weather (n)", "meaning_vi": "thời tiết" },
+        { "word": "get hot (v)", "meaning_vi": "trở nên nóng" }
+      ]
+    },
+    "t2-rw-p6-q36": {
+      "id": "t2-rw-p6-q36",
+      "translation_vi": "Mọi người thường ghi lại các cuộc hẹn của họ vào cuốn này. (Đáp án: diary — sổ ghi lịch hẹn / sổ nhật ký)",
+      "step_by_step_vi": [
+        "Bước 1: Đọc từ khóa mô tả: 'write their appointments in this' (ghi các cuộc hẹn vào cuốn này) và nhớ chủ đề chung là các vật dụng hay mang trong túi xách/túi áo.",
+        "Bước 2: Đếm số chữ cái từ gợi ý 'd _ _ _ _': chữ 'd' + 4 dấu gạch dưới = tổng cộng đúng 5 chữ cái.",
+        "Bước 3: Trong tiếng Anh-Anh (Cambridge KET), cuốn sổ ghi lịch hẹn hằng ngày gọi là 'diary' (d-i-a-r-y, đủ 5 chữ cái, số ít khớp với 'this') → Điền 'diary'."
+      ],
+      "wrong_options_vi": "Cẩn thận 2 lỗi hay mắc: (1) đảo nhầm 'i' và 'a' thành 'dairy' ('dairy' là sản phẩm từ sữa, hoàn toàn sai nghĩa!), và (2) viết số nhiều 'diaries' (không khớp đại từ số ít 'this' và thừa số chữ cái).",
+      "exam_tip_vi": "Mẹo: Nhớ cách viết không bao giờ nhầm 'diary' (sổ lịch/nhật ký) vs 'dairy' (sữa): 'I write in my d-I-ary' (chữ I đứng trước chữ a!).",
+      "grammar_point": "Chính tả dễ nhầm (diary vs dairy)",
+      "hint_vi": "Cuốn sổ nhỏ 5 chữ cái bắt đầu bằng 'd' để ghi lịch hẹn hàng ngày — cẩn thận thứ tự hai chữ cái 'i' và 'a' nhé!",
+      "key_vocab": [
+        { "word": "diary (n)", "meaning_vi": "sổ ghi lịch hẹn / nhật ký" },
+        { "word": "appointment (n)", "meaning_vi": "cuộc hẹn" },
+        { "word": "carry (v)", "meaning_vi": "mang theo" }
+      ]
+    },
+    "t2-rw-p6-q37": {
+      "id": "t2-rw-p6-q37",
+      "translation_vi": "Một số người đeo thứ này để họ có thể nhìn rõ hơn. (Đáp án: glasses — kính mắt)",
+      "step_by_step_vi": [
+        "Bước 1: Gạch chân các manh mối: 'wear these' (đeo những thứ này — chú ý 'these' là SỐ NHIỀU!) và 'see better' (nhìn rõ hơn).",
+        "Bước 2: Đếm số chữ cái trong 'g _ _ _ _ _ _': chữ 'g' + 6 dấu gạch dưới = tổng cộng 7 chữ cái.",
+        "Bước 3: Vật đeo trên mắt giúp nhìn rõ hơn có 7 chữ cái, bắt đầu bằng 'g' và ở dạng số nhiều là 'glasses' (g-l-a-s-s-e-s) → Điền 'glasses'."
+      ],
+      "wrong_options_vi": "Lỗi phổ biến nhất là bỏ đuôi '-es' viết thành 'glass' (chỉ 5 chữ cái và 'glass' là cái cốc/thủy tinh, không phải kính mắt!), hoặc quên nhân đôi chữ 's' viết nhầm thành 'glases' (thiếu 1 chữ cái).",
+      "exam_tip_vi": "Mẹo: Trong KET Part 6, hễ thấy đại từ 'these / them / they' trong câu mô tả thì đáp án chắc chắn ở dạng SỐ NHIỀU (như glasses, jeans, shoes, trousers)!",
+      "grammar_point": "Danh từ luôn số nhiều (glasses)",
+      "hint_vi": "Từ 7 chữ cái bắt đầu bằng 'g', chú ý từ 'these' (số nhiều) và cụm 'wear ... see better' (đeo để nhìn rõ hơn).",
+      "key_vocab": [
+        { "word": "glasses (n, pl)", "meaning_vi": "kính mắt" },
+        { "word": "wear (v)", "meaning_vi": "đeo, mặc" },
+        { "word": "see better (v)", "meaning_vi": "nhìn rõ hơn" }
+      ]
+    },
+    "t2-rw-p6-q38": {
+      "id": "t2-rw-p6-q38",
+      "translation_vi": "Bạn sẽ cần giữ vật này bên mình khi di chuyển bằng tàu hỏa. (Đáp án: ticket — vé tàu)",
+      "step_by_step_vi": [
+        "Bước 1: Xác định từ khóa: 'keep this with you' (giữ thứ này bên mình — số ít theo 'this') và 'travel by train' (đi bằng tàu hỏa).",
+        "Bước 2: Đếm số chữ cái ở 't _ _ _ _ _': chữ 't' + 5 dấu gạch dưới = tổng 6 chữ cái.",
+        "Bước 3: Thứ cần mua và giữ theo người khi đi tàu hỏa có 6 chữ cái, bắt đầu bằng 't' là 'ticket' (t-i-c-k-e-t) → Điền 'ticket'."
+      ],
+      "wrong_options_vi": "Tránh viết thiếu chữ 'c' thành 'tiket' (chỉ 5 chữ cái) hoặc thêm 's' thành 'tickets' (7 chữ cái, sai với đại từ số ít 'this'). Cũng đừng nhầm sang động từ 'travel' vì câu hỏi yêu cầu danh từ chỉ đồ vật.",
+      "exam_tip_vi": "Mẹo: Khi làm Part 6, luôn kiểm tra đủ 3 bước: (1) Đúng nghĩa, (2) Đúng số ít/nhiều theo 'this/these', (3) Đếm lại từng chữ cái khớp đúng số dấu gạch dưới.",
+      "grammar_point": "Từ vựng du lịch & Chính tả (ticket)",
+      "hint_vi": "Vật 6 chữ cái bắt đầu bằng 't', ở dạng số ít ('this'), bạn phải mua và giữ bên mình khi đi tàu hỏa.",
+      "key_vocab": [
+        { "word": "ticket (n)", "meaning_vi": "vé (tàu, xe, xem phim)" },
+        { "word": "travel by train (phr)", "meaning_vi": "đi bằng tàu hỏa" },
+        { "word": "keep with you (phr)", "meaning_vi": "giữ bên mình" }
+      ]
+    },
+    "t2-rw-p6-q39": {
+      "id": "t2-rw-p6-q39",
+      "translation_vi": "Bạn có thể đọc về những người nổi tiếng trong cuốn này và nó cũng có rất nhiều hình ảnh. (Đáp án: magazine — tạp chí)",
+      "step_by_step_vi": [
+        "Bước 1: Xác định từ khóa: 'read about famous people' (đọc về người nổi tiếng), 'lots of pictures' (nhiều hình ảnh), và đại từ số ít 'this / it'.",
+        "Bước 2: Đếm số chữ cái của 'm _ _ _ _ _ _ _': chữ 'm' + 7 dấu gạch dưới = tổng 8 chữ cái.",
+        "Bước 3: Ấn phẩm đọc về người nổi tiếng có nhiều hình ảnh, dài 8 chữ cái bắt đầu bằng 'm' là 'magazine' (m-a-g-a-z-i-n-e) → Điền 'magazine'."
+      ],
+      "wrong_options_vi": "Học sinh rất hay viết sai chính tả từ này ở 3 chỗ: viết 's' thay vì 'z' ('magasine'), thiếu chữ 'e' ở cuối ('magazin' — chỉ 7 chữ cái), hoặc nhầm chữ 'a' thứ hai thành 'e' ('magezine').",
+      "exam_tip_vi": "Mẹo: Tách âm để nhớ chính tả 'magazine' không bao giờ sai: ma - ga - zine (hai chữ 'a', một chữ 'z', kết thúc bằng '-ine', đủ 8 chữ cái).",
+      "grammar_point": "Từ vựng truyền thông & Chính tả (magazine)",
+      "hint_vi": "Ấn phẩm 8 chữ cái bắt đầu bằng 'm' dùng để đọc tin người nổi tiếng và xem nhiều hình ảnh — chú ý có chữ 'z' nhé!",
+      "key_vocab": [
+        { "word": "magazine (n)", "meaning_vi": "tạp chí" },
+        { "word": "famous (adj)", "meaning_vi": "nổi tiếng" },
+        { "word": "lots of (phr)", "meaning_vi": "rất nhiều" },
+        { "word": "picture (n)", "meaning_vi": "bức ảnh, hình ảnh" }
+      ]
+    },
+    "t2-rw-p6-q40": {
+      "id": "t2-rw-p6-q40",
+      "translation_vi": "Nhiều người cất tiền của họ bên trong vật này. (Đáp án: wallet — ví tiền)",
+      "step_by_step_vi": [
+        "Bước 1: Tìm từ khóa chính: 'keep their money inside this' (cất tiền bên trong vật này — số ít theo 'this').",
+        "Bước 2: Đếm số chữ cái trong 'w _ _ _ _ _': chữ 'w' + 5 dấu gạch dưới = tổng 6 chữ cái.",
+        "Bước 3: Vật dụng đựng tiền bỏ túi gồm 6 chữ cái, bắt đầu bằng 'w' là 'wallet' (w-a-l-l-e-t) → Điền 'wallet'."
+      ],
+      "wrong_options_vi": "Lỗi hay gặp nhất là viết thiếu một chữ 'l' thành 'walet' (chỉ có 5 chữ cái) hoặc nghĩ sang từ 'purse' (ví nhỏ, nhưng bắt đầu bằng 'p' và chỉ có 5 chữ cái).",
+      "exam_tip_vi": "Mẹo: Ghi nhớ bộ đôi đồ đựng tiền hay xuất hiện trong KET: 'wallet' (ví tiền — 6 chữ cái, có hai chữ 'l': w-a-LL-e-t) và 'purse' (ví cầm tay nhỏ — 5 chữ cái).",
+      "grammar_point": "Từ vựng vật dụng cá nhân & Chính tả (wallet)",
+      "hint_vi": "Vật dụng 6 chữ cái bắt đầu bằng 'w' dùng để cất tiền — nhớ có hai chữ 'l' ở giữa nhé!",
+      "key_vocab": [
+        { "word": "wallet (n)", "meaning_vi": "ví tiền" },
+        { "word": "inside (prep)", "meaning_vi": "bên trong" },
+        { "word": "pocket (n)", "meaning_vi": "túi áo, túi quần" }
+      ]
+    }
+  }
+}

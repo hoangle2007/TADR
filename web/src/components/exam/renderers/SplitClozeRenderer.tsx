@@ -1,7 +1,8 @@
-import React, { useMemo, useState } from 'react';
-import { BookOpen, CheckCircle2, HelpCircle, XCircle } from 'lucide-react';
+import React, { useMemo } from 'react';
+import { CheckCircle2, XCircle } from 'lucide-react';
 import { renderInlineRichText, renderParagraphsRichText } from '../../../utils/richText';
 import { ExplanationDrawer } from '../ExplanationDrawer';
+import { MobileStimulusPeek } from '../MobileStimulusPeek';
 import { QuestionActionBar } from './QuestionActionBar';
 import type { PartRendererProps } from './rendererTypes';
 
@@ -20,9 +21,9 @@ export const SplitClozeRenderer: React.FC<PartRendererProps> = ({
   onToggleFlag,
   onToggleHint,
   onOpenImageForQuestion,
+  studyRevealMode = false,
+  explanationsExpanded = true,
 }) => {
-  const [mobileTab, setMobileTab] = useState<'passage' | 'questions'>('passage');
-
   const passageStimulus = useMemo(
     () => part.stimuli.find((s) => Boolean(s.text && s.text.trim().length > 0)),
     [part.stimuli]
@@ -40,61 +41,108 @@ export const SplitClozeRenderer: React.FC<PartRendererProps> = ({
 
   const jumpToQuestion = (qId: string) => {
     onFocusQuestion(qId);
-    setMobileTab('questions');
     const el = document.getElementById(`q-${qId}`);
     el?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  };
+
+  const renderClozePassageBody = () => {
+    if (!passageStimulus) return null;
+    return (
+      <>
+        {passageStimulus.title ? (
+          <h2
+            className="mb-3 text-lg font-bold sm:text-2xl"
+            style={{
+              fontFamily: 'var(--font-reading)',
+              color: 'var(--paper-ink)',
+            }}
+          >
+            {passageStimulus.title}
+          </h2>
+        ) : null}
+
+        <div className="ket-reading-prose">
+          {renderParagraphsRichText(passageStimulus.text ?? '', {
+            renderBlank: (blankNumber, _raw, key) => {
+              const q = questionByNumber[blankNumber];
+              if (!q) {
+                return (
+                  <span
+                    key={key}
+                    className="mx-1 inline-flex items-center rounded border px-2 py-0.5 text-sm font-bold"
+                    style={{
+                      fontFamily: 'var(--font-mono)',
+                      backgroundColor: 'var(--ket-badge-bg)',
+                      borderColor: 'var(--ket-badge-border)',
+                    }}
+                  >
+                    ({blankNumber}){' '}
+                    {part.example?.number === blankNumber ? part.example.answer : '____'}
+                  </span>
+                );
+              }
+
+              const selectedKey = getAnswer(q.id).trim().toUpperCase();
+              const selectedText =
+                q.options.find((o) => o.key.toUpperCase() === selectedKey)?.text ??
+                selectedKey;
+              const checked = isChecked(q.id);
+              const correct = isCorrect(q.id);
+              const isActive = activeQuestionId === q.id;
+
+              let bg = 'var(--ket-badge-bg)';
+              let fg = 'var(--ket-badge-ink)';
+              let border = 'var(--ket-badge-border)';
+
+              if (checked) {
+                bg = correct
+                  ? 'var(--color-success-surface)'
+                  : 'var(--color-destructive-surface)';
+                fg = correct
+                  ? 'var(--color-success-ink)'
+                  : 'var(--color-destructive-ink)';
+                border = correct ? 'var(--color-success)' : 'var(--color-destructive)';
+              } else if (selectedKey) {
+                bg = 'var(--color-info-surface)';
+                fg = 'var(--color-info-ink)';
+                border = 'var(--color-primary)';
+              }
+
+              return (
+                <button
+                  key={key}
+                  type="button"
+                  onClick={() => jumpToQuestion(q.id)}
+                  className="mx-1 my-0.5 inline-flex items-center gap-1 rounded-md border px-2 py-0.5 align-baseline text-sm font-bold transition-colors"
+                  style={{
+                    fontFamily: 'var(--font-mono)',
+                    backgroundColor: bg,
+                    color: fg,
+                    borderColor: border,
+                    boxShadow: isActive ? '0 0 0 2px var(--color-ring)' : undefined,
+                  }}
+                >
+                  <span>({blankNumber})</span>
+                  <span>{selectedText || '______'}</span>
+                </button>
+              );
+            },
+          })}
+        </div>
+      </>
+    );
   };
 
   return (
     <div className="space-y-4">
       {hasPassage ? (
-        <div
-          className="sticky top-[110px] z-10 flex gap-1.5 rounded-xl border p-1.5 lg:hidden"
-          role="tablist"
-          aria-label="Chuyển đổi đoạn văn và câu hỏi điền từ"
-          style={{
-            backgroundColor: 'var(--color-card)',
-            borderColor: 'var(--color-border)',
-            boxShadow: 'var(--shadow-sm)',
-          }}
+        <MobileStimulusPeek
+          label={passageStimulus?.title ? `Đoạn văn Cloze: ${passageStimulus.title}` : 'Xem đoạn văn Cloze'}
+          subtitle="Mở xem đoạn văn có chỗ trống ngay trên câu hỏi"
+          defaultOpen
         >
-          <button
-            type="button"
-            role="tab"
-            aria-selected={mobileTab === 'passage'}
-            onClick={() => setMobileTab('passage')}
-            className="flex min-h-[44px] flex-1 items-center justify-center gap-1.5 rounded-lg text-sm font-semibold"
-            style={{
-              backgroundColor:
-                mobileTab === 'passage' ? 'var(--color-primary)' : 'transparent',
-              color:
-                mobileTab === 'passage'
-                  ? 'var(--color-on-primary)'
-                  : 'var(--color-foreground)',
-            }}
-          >
-            <BookOpen className="h-4 w-4" aria-hidden="true" />
-            <span>Đoạn văn Cloze</span>
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={mobileTab === 'questions'}
-            onClick={() => setMobileTab('questions')}
-            className="flex min-h-[44px] flex-1 items-center justify-center gap-1.5 rounded-lg text-sm font-semibold"
-            style={{
-              backgroundColor:
-                mobileTab === 'questions' ? 'var(--color-primary)' : 'transparent',
-              color:
-                mobileTab === 'questions'
-                  ? 'var(--color-on-primary)'
-                  : 'var(--color-foreground)',
-            }}
-          >
-            <HelpCircle className="h-4 w-4" aria-hidden="true" />
-            <span>Ô trống ({part.questions.length})</span>
-          </button>
-        </div>
+          {renderClozePassageBody()}
+        </MobileStimulusPeek>
       ) : null}
 
       <div
@@ -104,13 +152,9 @@ export const SplitClozeRenderer: React.FC<PartRendererProps> = ({
             : 'grid grid-cols-1 gap-4 md:grid-cols-2'
         }
       >
-        {/* Left: Sticky passage with interactive inline blank pills */}
+        {/* Left: Sticky passage with interactive inline blank pills (Desktop) */}
         {hasPassage && passageStimulus ? (
-          <div
-            className={`lg:sticky lg:top-28 lg:col-span-7 ${
-              mobileTab === 'passage' ? 'block' : 'hidden lg:block'
-            }`}
-          >
+          <div className="hidden lg:sticky lg:top-28 lg:block lg:col-span-7">
             <div
               className="lg:max-h-[calc(100vh-8.5rem)] overflow-y-auto rounded-xl border p-6 sm:p-7"
               style={{
@@ -119,98 +163,13 @@ export const SplitClozeRenderer: React.FC<PartRendererProps> = ({
                 boxShadow: 'var(--shadow-sm)',
               }}
             >
-              {passageStimulus.title ? (
-                <h2
-                  className="mb-3 text-xl font-bold sm:text-2xl"
-                  style={{
-                    fontFamily: 'var(--font-reading)',
-                    color: 'var(--paper-ink)',
-                  }}
-                >
-                  {passageStimulus.title}
-                </h2>
-              ) : null}
-
-              <div className="ket-reading-prose">
-                {renderParagraphsRichText(passageStimulus.text ?? '', {
-                  renderBlank: (blankNumber, _raw, key) => {
-                    const q = questionByNumber[blankNumber];
-                    if (!q) {
-                      return (
-                        <span
-                          key={key}
-                          className="mx-1 inline-flex items-center rounded border px-2 py-0.5 text-sm font-bold"
-                          style={{
-                            fontFamily: 'var(--font-mono)',
-                            backgroundColor: 'var(--ket-badge-bg)',
-                            borderColor: 'var(--ket-badge-border)',
-                          }}
-                        >
-                          ({blankNumber}){' '}
-                          {part.example?.number === blankNumber ? part.example.answer : '____'}
-                        </span>
-                      );
-                    }
-
-                    const selectedKey = getAnswer(q.id).trim().toUpperCase();
-                    const selectedText =
-                      q.options.find((o) => o.key.toUpperCase() === selectedKey)?.text ??
-                      selectedKey;
-                    const checked = isChecked(q.id);
-                    const correct = isCorrect(q.id);
-                    const isActive = activeQuestionId === q.id;
-
-                    let bg = 'var(--ket-badge-bg)';
-                    let fg = 'var(--ket-badge-ink)';
-                    let border = 'var(--ket-badge-border)';
-
-                    if (checked) {
-                      bg = correct
-                        ? 'var(--color-success-surface)'
-                        : 'var(--color-destructive-surface)';
-                      fg = correct
-                        ? 'var(--color-success-ink)'
-                        : 'var(--color-destructive-ink)';
-                      border = correct ? 'var(--color-success)' : 'var(--color-destructive)';
-                    } else if (selectedKey) {
-                      bg = 'var(--color-info-surface)';
-                      fg = 'var(--color-info-ink)';
-                      border = 'var(--color-primary)';
-                    }
-
-                    return (
-                      <button
-                        key={key}
-                        type="button"
-                        onClick={() => jumpToQuestion(q.id)}
-                        className="mx-1 my-0.5 inline-flex items-center gap-1 rounded-md border px-2 py-0.5 align-baseline text-sm font-bold transition-colors"
-                        style={{
-                          fontFamily: 'var(--font-mono)',
-                          backgroundColor: bg,
-                          color: fg,
-                          borderColor: border,
-                          boxShadow: isActive ? '0 0 0 2px var(--color-ring)' : undefined,
-                        }}
-                      >
-                        <span>({blankNumber})</span>
-                        <span>{selectedText || '______'}</span>
-                      </button>
-                    );
-                  },
-                })}
-              </div>
+              {renderClozePassageBody()}
             </div>
           </div>
         ) : null}
 
         {/* Right (or clean 2-col grid when passage page is missing): A/B/C Cloze cards */}
-        <div
-          className={
-            hasPassage
-              ? `space-y-4 lg:col-span-5 ${mobileTab === 'questions' ? 'block' : 'hidden lg:block'}`
-              : 'contents'
-          }
-        >
+        <div className={hasPassage ? 'space-y-4 lg:col-span-5' : 'contents'}>
           {part.questions.map((question) => {
             const answer = getAnswer(question.id).trim().toUpperCase();
             const checked = isChecked(question.id);
@@ -276,7 +235,8 @@ export const SplitClozeRenderer: React.FC<PartRendererProps> = ({
                   {question.options.map((opt) => {
                     const keyUpper = opt.key.toUpperCase();
                     const isSelected = answer === keyUpper;
-                    const isRightOption = checked && keyUpper === correctKey;
+                    const showKey = checked || studyRevealMode;
+                    const isRightOption = showKey && keyUpper === correctKey;
                     const isWrongSelected = checked && isSelected && !correct;
 
                     let bg = 'var(--color-background)';
@@ -363,6 +323,8 @@ export const SplitClozeRenderer: React.FC<PartRendererProps> = ({
                         : undefined
                     }
                     showHintControl={mode === 'practice'}
+                    studyRevealMode={studyRevealMode}
+                    defaultExpanded={explanationsExpanded}
                   />
                 ) : null}
               </article>

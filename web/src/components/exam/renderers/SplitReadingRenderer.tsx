@@ -1,7 +1,8 @@
-import React, { useMemo, useState } from 'react';
-import { BookOpen, CheckCircle2, HelpCircle, XCircle } from 'lucide-react';
+import React, { useMemo } from 'react';
+import { CheckCircle2, XCircle } from 'lucide-react';
 import { renderInlineRichText, renderParagraphsRichText } from '../../../utils/richText';
 import { ExplanationDrawer } from '../ExplanationDrawer';
+import { MobileStimulusPeek } from '../MobileStimulusPeek';
 import { QuestionActionBar } from './QuestionActionBar';
 import type { PartRendererProps } from './rendererTypes';
 
@@ -20,9 +21,9 @@ export const SplitReadingRenderer: React.FC<PartRendererProps> = ({
   onToggleFlag,
   onToggleHint,
   onOpenImageForQuestion,
+  studyRevealMode = false,
+  explanationsExpanded = true,
 }) => {
-  const [mobileTab, setMobileTab] = useState<'passage' | 'questions'>('passage');
-
   const passageStimuli = useMemo(
     () => part.stimuli.filter((s) => Boolean(s.text && s.text.trim())),
     [part.stimuli]
@@ -30,56 +31,51 @@ export const SplitReadingRenderer: React.FC<PartRendererProps> = ({
 
   const hasPassage = passageStimuli.length > 0;
 
+  const renderPassageBody = () => (
+    <div className="space-y-6">
+      {passageStimuli.map((stim) => (
+        <article key={stim.id}>
+          {stim.title ? (
+            <h2
+              className="mb-2 text-lg font-bold leading-snug sm:text-2xl"
+              style={{
+                fontFamily: 'var(--font-reading)',
+                color: 'var(--paper-ink)',
+              }}
+            >
+              {stim.title}
+            </h2>
+          ) : null}
+          {stim.subtitle ? (
+            <p
+              className="mb-3 text-sm italic"
+              style={{
+                fontFamily: 'var(--font-reading)',
+                color: 'var(--paper-ink-secondary)',
+              }}
+            >
+              {stim.subtitle}
+            </p>
+          ) : null}
+          <div className="ket-reading-prose">
+            {renderParagraphsRichText(stim.text ?? '')}
+          </div>
+        </article>
+      ))}
+    </div>
+  );
+
   return (
     <div className="space-y-4">
+      {/* Mobile & Portrait-Tablet Sticky Quick-Peek Reading Passage */}
       {hasPassage ? (
-        <div
-          className="sticky top-[110px] z-10 flex gap-1.5 rounded-xl border p-1.5 lg:hidden"
-          role="tablist"
-          aria-label="Chuyển đổi bài đọc và câu hỏi"
-          style={{
-            backgroundColor: 'var(--color-card)',
-            borderColor: 'var(--color-border)',
-            boxShadow: 'var(--shadow-sm)',
-          }}
+        <MobileStimulusPeek
+          label={passageStimuli[0]?.title ? `Đọc đoạn văn: ${passageStimuli[0].title}` : 'Đọc đoạn văn gốc'}
+          subtitle="Mở xem đoạn văn ngay trên câu hỏi mà không cần cuộn lên xuống"
+          defaultOpen
         >
-          <button
-            type="button"
-            role="tab"
-            aria-selected={mobileTab === 'passage'}
-            onClick={() => setMobileTab('passage')}
-            className="flex min-h-[44px] flex-1 items-center justify-center gap-1.5 rounded-lg text-sm font-semibold"
-            style={{
-              backgroundColor:
-                mobileTab === 'passage' ? 'var(--color-primary)' : 'transparent',
-              color:
-                mobileTab === 'passage'
-                  ? 'var(--color-on-primary)'
-                  : 'var(--color-foreground)',
-            }}
-          >
-            <BookOpen className="h-4 w-4" aria-hidden="true" />
-            <span>Bài đọc</span>
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={mobileTab === 'questions'}
-            onClick={() => setMobileTab('questions')}
-            className="flex min-h-[44px] flex-1 items-center justify-center gap-1.5 rounded-lg text-sm font-semibold"
-            style={{
-              backgroundColor:
-                mobileTab === 'questions' ? 'var(--color-primary)' : 'transparent',
-              color:
-                mobileTab === 'questions'
-                  ? 'var(--color-on-primary)'
-                  : 'var(--color-foreground)',
-            }}
-          >
-            <HelpCircle className="h-4 w-4" aria-hidden="true" />
-            <span>Câu hỏi ({part.questions.length})</span>
-          </button>
-        </div>
+          {renderPassageBody()}
+        </MobileStimulusPeek>
       ) : null}
 
       <div
@@ -89,62 +85,24 @@ export const SplitReadingRenderer: React.FC<PartRendererProps> = ({
             : 'space-y-4'
         }
       >
-        {/* Left: Sticky Source Serif 4 Reading Passage */}
+        {/* Left: Sticky Source Serif 4 Reading Passage (Desktop) */}
         {hasPassage ? (
-          <div
-            className={`lg:sticky lg:top-28 lg:col-span-7 ${
-              mobileTab === 'passage' ? 'block' : 'hidden lg:block'
-            }`}
-          >
+          <div className="hidden lg:sticky lg:top-28 lg:block lg:col-span-7">
             <div
-              className="lg:max-h-[calc(100vh-8.5rem)] overflow-y-auto rounded-xl border p-6 sm:p-7 space-y-6"
+              className="lg:max-h-[calc(100vh-8.5rem)] overflow-y-auto rounded-xl border p-6 sm:p-7"
               style={{
                 backgroundColor: 'var(--notice-bg)',
                 borderColor: 'var(--color-border)',
                 boxShadow: 'var(--shadow-sm)',
               }}
             >
-              {passageStimuli.map((stim) => (
-                <article key={stim.id}>
-                  {stim.title ? (
-                    <h2
-                      className="mb-2 text-xl font-bold leading-snug sm:text-2xl"
-                      style={{
-                        fontFamily: 'var(--font-reading)',
-                        color: 'var(--paper-ink)',
-                      }}
-                    >
-                      {stim.title}
-                    </h2>
-                  ) : null}
-                  {stim.subtitle ? (
-                    <p
-                      className="mb-4 text-sm italic"
-                      style={{
-                        fontFamily: 'var(--font-reading)',
-                        color: 'var(--paper-ink-secondary)',
-                      }}
-                    >
-                      {stim.subtitle}
-                    </p>
-                  ) : null}
-                  <div className="ket-reading-prose">
-                    {renderParagraphsRichText(stim.text ?? '')}
-                  </div>
-                </article>
-              ))}
+              {renderPassageBody()}
             </div>
           </div>
         ) : null}
 
         {/* Right: Questions 21–27 */}
-        <div
-          className={`space-y-4 ${
-            hasPassage
-              ? `lg:col-span-5 ${mobileTab === 'questions' ? 'block' : 'hidden lg:block'}`
-              : ''
-          }`}
-        >
+        <div className={`space-y-4 ${hasPassage ? 'lg:col-span-5' : ''}`}>
           {part.questions.map((question) => {
             const answer = getAnswer(question.id).trim().toUpperCase();
             const checked = isChecked(question.id);
@@ -208,7 +166,8 @@ export const SplitReadingRenderer: React.FC<PartRendererProps> = ({
                   {options.map((opt) => {
                     const keyUpper = opt.key.toUpperCase();
                     const isSelected = answer === keyUpper;
-                    const isRightOption = checked && keyUpper === correctKey;
+                    const showKey = checked || studyRevealMode;
+                    const isRightOption = showKey && keyUpper === correctKey;
                     const isWrongSelected = checked && isSelected && !correct;
 
                     let bg = 'var(--color-background)';
@@ -295,6 +254,8 @@ export const SplitReadingRenderer: React.FC<PartRendererProps> = ({
                         : undefined
                     }
                     showHintControl={mode === 'practice'}
+                    studyRevealMode={studyRevealMode}
+                    defaultExpanded={explanationsExpanded}
                   />
                 ) : null}
               </article>

@@ -17,4 +17,8 @@ export interface PartRendererProps {
   onOpenImageForQuestion: (question: ExamQuestion) => void;
   writingChecks?: Record<string, boolean[]>;
   onToggleWritingCheck?: (questionId: string, index: number, totalItems: number) => void;
+  /** When true ("Ôn tủ" mode in FullStudyPage), highlights verified keys and reveals explanations automatically */
+  studyRevealMode?: boolean;
+  /** Global expand/collapse override for explanation drawers (used by FullStudyPage) */
+  explanationsExpanded?: boolean;
 }

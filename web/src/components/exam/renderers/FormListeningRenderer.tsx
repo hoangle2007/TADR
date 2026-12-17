@@ -20,6 +20,8 @@ export const FormListeningRenderer: React.FC<PartRendererProps> = ({
   onToggleFlag,
   onToggleHint,
   onOpenImageForQuestion,
+  studyRevealMode = false,
+  explanationsExpanded = true,
 }) => {
   const formStimulus = useMemo(
     () => part.stimuli.find((s) => s.kind === 'form_card') ?? part.stimuli[0] ?? null,
@@ -165,14 +167,16 @@ export const FormListeningRenderer: React.FC<PartRendererProps> = ({
                             onCheckSingle(question);
                           }
                         }}
-                        placeholder="Điền đáp án..."
-                        className="ket-dotted-input min-w-[130px] flex-1"
+                        placeholder={studyRevealMode ? question.correct_answer : 'Điền đáp án...'}
+                        className="ket-dotted-input min-w-[84px] w-full max-w-full flex-1 text-base"
                         style={{
                           borderBottomColor: checked
                             ? correct
                               ? 'var(--color-success)'
                               : 'var(--color-destructive)'
-                            : undefined,
+                            : studyRevealMode
+                              ? 'var(--color-success)'
+                              : undefined,
                         }}
                       />
                       {question.blank_suffix ? (
@@ -210,6 +214,8 @@ export const FormListeningRenderer: React.FC<PartRendererProps> = ({
                         : undefined
                     }
                     showHintControl={mode === 'practice'}
+                    studyRevealMode={studyRevealMode}
+                    defaultExpanded={explanationsExpanded}
                   />
                 ) : null}
               </div>

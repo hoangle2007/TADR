@@ -79,7 +79,7 @@ export const QuestionNavigator: React.FC<QuestionNavigatorProps> = ({
                 type="button"
                 onClick={onCloseMobile}
                 aria-label="Đóng bảng câu hỏi"
-                className="inline-flex h-11 w-11 items-center justify-center rounded-lg hover:bg-[var(--color-muted)] lg:hidden"
+                className="inline-flex h-11 w-11 items-center justify-center rounded-lg hover:bg-[var(--color-muted)] xl:hidden"
               >
                 <X className="h-5 w-5" aria-hidden="true" />
               </button>
@@ -249,10 +249,10 @@ export const QuestionNavigator: React.FC<QuestionNavigatorProps> = ({
       {desktopVisible ? (
         <aside
           aria-label={title}
-          className="hidden lg:block lg:w-[240px] lg:shrink-0"
+          className="hidden xl:sticky xl:top-[128px] xl:block xl:w-[240px] xl:shrink-0 xl:self-start"
         >
           <div
-            className="sticky top-[124px] max-h-[calc(100vh-140px)] overflow-hidden rounded-xl border"
+            className="flex max-h-[calc(100vh-144px)] flex-col overflow-hidden rounded-xl border"
             style={{
               backgroundColor: 'var(--color-card)',
               borderColor: 'var(--color-border)',
@@ -266,7 +266,7 @@ export const QuestionNavigator: React.FC<QuestionNavigatorProps> = ({
 
       {mobileOpen ? (
         <div
-          className="fixed inset-0 z-40 flex items-end justify-center bg-black/55 lg:hidden"
+          className="fixed inset-0 z-40 flex items-end justify-center bg-black/55 xl:hidden"
           role="presentation"
           onClick={(e) => {
             if (e.target === e.currentTarget) onCloseMobile?.();
@@ -276,7 +276,7 @@ export const QuestionNavigator: React.FC<QuestionNavigatorProps> = ({
             role="dialog"
             aria-modal="true"
             aria-label={title}
-            className="max-h-[82vh] w-full overflow-hidden rounded-t-2xl border-t shadow-2xl"
+            className="safe-pb max-h-[82vh] w-full overflow-hidden rounded-t-2xl border-t shadow-2xl"
             style={{
               backgroundColor: 'var(--color-card)',
               borderColor: 'var(--color-border-strong)',

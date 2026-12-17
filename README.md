@@ -35,3 +35,4 @@ npm start
 ```
 
 Hoặc trên Windows chỉ cần nhấp đúp `start-app.bat`.
+

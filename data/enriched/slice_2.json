@@ -1,0 +1,733 @@
+{
+  "slice": 2,
+  "range": [40, 79],
+  "items": {
+    "t1-rw-p7-q41": {
+      "id": "t1-rw-p7-q41",
+      "translation_vi": "Mình đã có vài đĩa CD của cùng ca sĩ đó rồi nhưng mình chưa có chiếc đĩa này/đó. (Hoàn chỉnh: \"...but I didn't have this/that one.\")",
+      "step_by_step_vi": [
+        "Bước 1: Đọc câu trước thấy Giulia vừa tặng Sunniya một món quà sinh nhật (chiếc đĩa CD) và câu sau có cụm \"didn't have (41) ___ one\" — trong đó đại từ \"one\" thay thế cho 1 chiếc đĩa CD số ít.",
+        "Bước 2: Xác định trước \"one\" (số ít) cần một từ chỉ định số ít để chỉ đích danh chiếc đĩa quà tặng cụ thể ấy (này/đó).",
+        "Bước 3: Ghép vào cụm \"this one\" hoặc \"that one\" đều tự nhiên và đúng chuẩn đáp án → Điền \"this\" (hoặc \"that\")."
+      ],
+      "wrong_options_vi": "Bẫy thường gặp: dùng \"these/those\" (sai vì đây là từ chỉ định số nhiều, phải đi với \"ones\" chứ không đi với \"one\"); dùng \"the\" (\"the one\" thường cần mệnh đề xác định phía sau như \"the one you gave me\"); hoặc điền \"a/an\" (không ghép thành \"a one\").",
+      "exam_tip_vi": "Mẹo: Trong KET Part 7, khi thấy đại từ \"one\" đứng cuối câu để tránh lặp lại danh từ số ít ở câu trước, hãy nghĩ ngay tới cặp \"this one / that one\" (chiếc này / chiếc kia).",
+      "grammar_point": "Từ chỉ định số ít (this/that + one)",
+      "hint_vi": "Trước đại từ số ít \"one\" (thay cho chiếc CD quà sinh nhật), hãy điền 1 từ chỉ định số ít mang nghĩa \"này\" hoặc \"đó\".",
+      "key_vocab": [
+        { "word": "already (adv)", "meaning_vi": "đã rồi" },
+        { "word": "singer (n)", "meaning_vi": "ca sĩ" },
+        { "word": "present (n)", "meaning_vi": "món quà" },
+        { "word": "the same (adj)", "meaning_vi": "cùng một, giống nhau" }
+      ]
+    },
+    "t1-rw-p7-q42": {
+      "id": "t1-rw-p7-q42",
+      "translation_vi": "Mình thích nó rất nhiều. (Hoàn chỉnh: \"I like it very/so much.\")",
+      "step_by_step_vi": [
+        "Bước 1: Quan sát câu khẳng định \"I like it (42) ___ much.\" đang diễn tả mức độ yêu thích cao dành cho món quà sinh nhật.",
+        "Bước 2: Nhìn từ đứng ngay sau chỗ trống là \"much\" — cần một trạng từ chỉ mức độ đứng trước \"much\" để tạo nghĩa \"rất nhiều\".",
+        "Bước 3: Áp dụng cụm cố định \"like something very much / so much\" → Điền \"very\" (hoặc \"so\")."
+      ],
+      "wrong_options_vi": "Bẫy thường gặp: điền \"too\" (\"too much\" mang nghĩa tiêu cực là \"quá mức\", không phù hợp khi khen quà); điền \"a lot\" (sai quy định 1 từ và không tồn tại cụm \"a lot much\"); hoặc điền \"really\" (tiếng Anh nói \"really like it\", không nói \"like it really much\").",
+      "exam_tip_vi": "Mẹo: Thuộc lòng cụm cảm ơn kinh điển trong đề KET: \"like / enjoy / thank you + very much (hoặc so much)\", tránh nhầm sang \"too much\" mang nghĩa tiêu cực.",
+      "grammar_point": "Trạng từ mức độ (very/so much)",
+      "hint_vi": "Cần 1 trạng từ đứng ngay trước \"much\" để tạo cụm quen thuộc mang nghĩa \"rất nhiều\" trong câu bày tỏ sự yêu thích.",
+      "key_vocab": [
+        { "word": "very much (adv)", "meaning_vi": "rất nhiều" },
+        { "word": "lovely (adj)", "meaning_vi": "đáng yêu, tuyệt vời" }
+      ]
+    },
+    "t1-rw-p7-q43": {
+      "id": "t1-rw-p7-q43",
+      "translation_vi": "Mình đã có một khoảng thời gian tuyệt vời vào ngày sinh nhật của mình. (Hoàn chỉnh: \"I had a lovely time on my birthday.\")",
+      "step_by_step_vi": [
+        "Bước 1: Xác định vị trí (43) nằm giữa chủ ngữ \"I\" và cụm danh từ \"a lovely time\", nên câu đang thiếu động từ chính.",
+        "Bước 2: Nhận diện cụm từ cố định (collocation) \"have a lovely/good/great time\" (có khoảng thời gian vui vẻ).",
+        "Bước 3: Đối chiếu thì của cả bức thư: các động từ xung quanh (\"already had\", \"didn't have\", \"took\", \"was\") đều ở Quá khứ đơn vì sinh nhật đã qua → chia \"have\" thành \"had\"."
+      ],
+      "wrong_options_vi": "Bẫy thường gặp: điền \"have\" nguyên mẫu (sai thì vì ngày sinh nhật đã kết thúc trong quá khứ); điền \"was\" (\"I was a lovely time\" sai nghĩa hoàn toàn); hoặc điền \"spent\" (không đi với cụm \"a lovely time\", mà dùng \"spend time doing sth\").",
+      "exam_tip_vi": "Mẹo: Thấy cụm \"a good/great/lovely/nice time\" thì động từ đi kèm luôn là \"have\" — và nhớ nhìn các câu xung quanh để chia về Quá khứ đơn \"had\" khi kể chuyện đã qua!",
+      "grammar_point": "Quá khứ đơn & Collocation (had a time)",
+      "hint_vi": "Cần một động từ đi cặp cố định với cụm \"a lovely time\" và nhớ chia ở thì Quá khứ đơn vì sinh nhật đã qua.",
+      "key_vocab": [
+        { "word": "have a lovely time (phr)", "meaning_vi": "có khoảng thời gian tuyệt vời" },
+        { "word": "birthday (n)", "meaning_vi": "ngày sinh nhật" }
+      ]
+    },
+    "t1-rw-p7-q44": {
+      "id": "t1-rw-p7-q44",
+      "translation_vi": "Bố mẹ mình đã đưa mình đến một nhà hàng Nhật Bản để ăn trưa. (Hoàn chỉnh: \"My parents took me to a Japanese restaurant for lunch.\")",
+      "step_by_step_vi": [
+        "Bước 1: Nhìn động từ đứng trước chỗ trống là \"took me\" (quá khứ của \"take somebody\" — đưa/dẫn ai đi).",
+        "Bước 2: Nhìn cụm danh từ ngay sau chỗ trống là một địa điểm cụ thể \"a Japanese restaurant\" (một nhà hàng Nhật).",
+        "Bước 3: Áp dụng cấu trúc chỉ hướng di chuyển \"take somebody to somewhere\" (đưa ai đến đâu) → Điền \"to\"."
+      ],
+      "wrong_options_vi": "Bẫy thường gặp: điền \"in\" hoặc \"at\" (sai vì \"in/at\" chỉ vị trí đứng yên tại chỗ, còn \"take\" diễn tả hành động di chuyển hướng đến nơi nào đó nên bắt buộc dùng \"to\"); hoặc điền \"for\" (nhầm với \"for lunch\" ở cuối câu).",
+      "exam_tip_vi": "Mẹo: Các động từ di chuyển như \"go / come / take sb / drive / walk\" + địa điểm đích luôn đi với giới từ \"to\" (ngoại trừ đứng trước \"home\").",
+      "grammar_point": "Giới từ chỉ hướng (take sb to)",
+      "hint_vi": "Sau \"took me\" và trước địa điểm \"a Japanese restaurant\", hãy điền 1 giới từ ngắn chỉ hướng \"đến/tới\".",
+      "key_vocab": [
+        { "word": "take sb to (phr v)", "meaning_vi": "đưa ai đến đâu" },
+        { "word": "parents (n)", "meaning_vi": "bố mẹ" },
+        { "word": "restaurant (n)", "meaning_vi": "nhà hàng" }
+      ]
+    },
+    "t1-rw-p7-q45": {
+      "id": "t1-rw-p7-q45",
+      "translation_vi": "Đồ ăn thật tuyệt hảo và tất cả chúng mình đều rất thích nó. (Hoàn chỉnh: \"The food was excellent and we all enjoyed it.\")",
+      "step_by_step_vi": [
+        "Bước 1: Xét vế sau liên từ \"and\": \"(45) ___ all enjoyed it.\" — động từ \"enjoyed\" đang thiếu một đại từ chủ ngữ số nhiều đứng trước \"all\".",
+        "Bước 2: Đọc lại câu liền trước để biết ai đi ăn trưa: \"My parents took me...\" → gồm bố mẹ Sunniya và bản thân Sunniya (người viết xưng \"I\").",
+        "Bước 3: Đại từ chủ ngữ số nhiều bao gồm cả người viết (\"bố mẹ + mình\") là \"we\" (\"we all enjoyed it\") → Điền \"we\"."
+      ],
+      "wrong_options_vi": "Bẫy thường gặp: điền \"they\" (sai vì \"they\" chỉ nhắc tới bố mẹ mà loại trừ chính Sunniya — người được đãi tiệc); điền \"us\" (sai vị trí ngữ pháp vì \"us\" là tân ngữ, không làm chủ ngữ trước \"enjoyed\"); hoặc điền \"I\" (không đi với từ số nhiều \"all\").",
+      "exam_tip_vi": "Mẹo: Thấy \"___ all + động từ\" trong thư kể chuyện, hãy xem nhóm người ở câu trước có bao gồm người viết (\"I/me\") hay không: có mặt người viết → \"we all\", không có → \"they all\".",
+      "grammar_point": "Đại từ nhân xưng chủ ngữ (we all)",
+      "hint_vi": "Ai là những người cùng ăn bữa trưa sinh nhật (bố mẹ + người viết thư)? Điền đại từ chủ ngữ số nhiều phù hợp trước \"all enjoyed\".",
+      "key_vocab": [
+        { "word": "excellent (adj)", "meaning_vi": "tuyệt hảo, xuất sắc" },
+        { "word": "enjoy (v)", "meaning_vi": "thưởng thức, thích thú" }
+      ]
+    },
+    "t1-rw-p7-q46": {
+      "id": "t1-rw-p7-q46",
+      "translation_vi": "Có một vài diễn viên nổi tiếng đang ngồi gần bàn của chúng mình. (Hoàn chỉnh: \"There were some famous actors sitting near to our table.\")",
+      "step_by_step_vi": [
+        "Bước 1: Nhìn từ đứng ngay sau chỗ trống đầu câu là động từ to be quá khứ số nhiều \"were\", theo sau là cụm danh từ số nhiều \"some famous actors\" (vài diễn viên nổi tiếng).",
+        "Bước 2: Nhận diện ý nghĩa giới thiệu sự xuất hiện/tồn tại (\"Có một vài diễn viên nổi tiếng đang ngồi...\").",
+        "Bước 3: Áp dụng cấu trúc tồn tại Quá khứ đơn \"There were + danh từ số nhiều\" (nhớ viết hoa đầu câu) → Điền \"There\"."
+      ],
+      "wrong_options_vi": "Bẫy thường gặp: điền \"They\" (sai vì trước đó chưa hề nhắc tới nhóm diễn viên nào để dùng \"They\" thay thế); điền \"Here\" (không dùng \"Here were...\" để kể chuyện trong quá khứ); hoặc viết sai chính tả thành \"Their\" (tính từ sở hữu \"của họ\").",
+      "exam_tip_vi": "Mẹo: Đầu câu thấy \"___ is / are / was / were + a/an/some + Danh từ\" mang nghĩa \"Có...\", đáp án chuẩn luôn là \"There\" — cẩn thận đừng viết nhầm sang \"Their\"!",
+      "grammar_point": "Cấu trúc tồn tại quá khứ (There were)",
+      "hint_vi": "Đứng đầu câu ngay trước \"were some famous actors\", cần 1 từ để tạo cấu trúc \"Có...\" ở thì Quá khứ đơn.",
+      "key_vocab": [
+        { "word": "famous (adj)", "meaning_vi": "nổi tiếng" },
+        { "word": "actor (n)", "meaning_vi": "diễn viên" },
+        { "word": "near to (prep)", "meaning_vi": "ở gần với" }
+      ]
+    },
+    "t1-rw-p7-q47": {
+      "id": "t1-rw-p7-q47",
+      "translation_vi": "Có một vài diễn viên nổi tiếng đang ngồi gần bàn của chúng mình. (Hoàn chỉnh: \"...sitting near to our/my/the table.\")",
+      "step_by_step_vi": [
+        "Bước 1: Xác định chỗ trống (47) đứng ngay trước danh từ đếm được số ít \"table\" (cái bàn), bắt buộc phải có một từ hạn định đi kèm.",
+        "Bước 2: Liên kết với câu trước (\"we all enjoyed it\"): Sunniya đang ăn trưa cùng bố mẹ, nên chiếc bàn đó thuộc về cả gia đình.",
+        "Bước 3: Dùng tính từ sở hữu số nhiều \"our\" (của chúng mình) — ngoài ra đáp án cũng chấp nhận \"my\" (bàn của mình) hoặc \"the\" → Điền \"our\" (hoặc \"my\" / \"the\")."
+      ],
+      "wrong_options_vi": "Bẫy thường gặp: điền \"we\" hoặc \"us\" (sai vì trước danh từ phải dùng tính từ sở hữu \"our\", không dùng đại từ); điền \"ours\" (sai vì \"ours\" là đại từ sở hữu, không đứng trước danh từ \"table\"); hoặc điền \"a\" (không hợp ngữ cảnh vì muốn nói cụ thể chiếc bàn gia đình đang ngồi).",
+      "exam_tip_vi": "Mẹo: Danh từ đếm được số ít (như \"table\") không bao giờ đứng trơ trọi một mình; phân biệt rõ tính từ sở hữu đi trước danh từ (\"our/my table\") với đại từ sở hữu đứng một mình (\"ours/mine\").",
+      "grammar_point": "Tính từ sở hữu (our/my + Noun)",
+      "hint_vi": "Trước danh từ \"table\", cần 1 tính từ sở hữu tương ứng với chủ ngữ \"we\" ở câu trước (hoặc chỉ chiếc bàn của người viết).",
+      "key_vocab": [
+        { "word": "sit (v)", "meaning_vi": "ngồi" },
+        { "word": "table (n)", "meaning_vi": "cái bàn" }
+      ]
+    },
+    "t1-rw-p7-q48": {
+      "id": "t1-rw-p7-q48",
+      "translation_vi": "Mình đã nhờ họ viết tên lên thực đơn của mình. (Hoàn chỉnh: \"I asked them to write their names on my menu.\")",
+      "step_by_step_vi": [
+        "Bước 1: Xác định cấu trúc \"I asked (48) ___ to write their names...\" theo mẫu \"ask somebody to do something\" (nhờ/yêu cầu ai làm gì).",
+        "Bước 2: Dựa vào manh mối số nhiều \"their names\" (tên của họ) ngay trong câu và cụm \"some famous actors\" ở câu trước để xác định đối tượng được nhờ là nhiều người.",
+        "Bước 3: Sau động từ \"asked\" bắt buộc dùng đại từ tân ngữ số nhiều → Điền \"them\"."
+      ],
+      "wrong_options_vi": "Bẫy thường gặp: điền \"they\" (sai vì \"they\" là đại từ chủ ngữ, sau động từ \"asked\" phải là tân ngữ \"them\"); điền \"their\" (sai vì tính từ sở hữu cần danh từ theo sau); hoặc điền \"him/her\" (sai số ít vì có nhiều diễn viên và \"their names\").",
+      "exam_tip_vi": "Mẹo: Nhớ bảng chuyển đại từ sau động từ/giới từ: I→me, we→us, he→him, she→her, they→them. Thấy mẫu \"ask/tell/want + ___ + to V\" thì luôn chọn đại từ tân ngữ!",
+      "grammar_point": "Đại từ tân ngữ (ask + them + to V)",
+      "hint_vi": "Sau động từ \"asked\" cần 1 đại từ tân ngữ số nhiều thay cho \"some famous actors\" (chú ý gợi ý \"their names\" phía sau).",
+      "key_vocab": [
+        { "word": "ask sb to do sth (phr)", "meaning_vi": "nhờ/yêu cầu ai làm gì" },
+        { "word": "menu (n)", "meaning_vi": "thực đơn" }
+      ]
+    },
+    "t1-rw-p7-q49": {
+      "id": "t1-rw-p7-q49",
+      "translation_vi": "Đó thật là một ngày tuyệt vời. (Hoàn chỉnh: \"It was a great day.\")",
+      "step_by_step_vi": [
+        "Bước 1: Quan sát cụm danh từ sau chỗ trống là \"great day\", trong đó \"day\" là danh từ đếm được số ít.",
+        "Bước 2: Áp dụng cấu trúc câu nhận xét quen thuộc \"It was + a/an + tính từ + danh từ đếm được số ít\".",
+        "Bước 3: Tính từ \"great\" bắt đầu bằng phụ âm /g/ (không phải nguyên âm) → Điền mạo từ bất định \"a\"."
+      ],
+      "wrong_options_vi": "Bẫy thường gặp: điền \"so\" hoặc \"very\" (sai ngữ pháp vì thiếu mạo từ \"a\" trước danh từ đếm được số ít \"day\" — phải là \"a very great day\" mới đúng, nhưng bài chỉ cho điền 1 từ); điền \"an\" (sai vì \"great\" không bắt đầu bằng âm nguyên âm); hoặc điền \"the\" (không tự nhiên trong câu cảm thán khái quát).",
+      "exam_tip_vi": "Mẹo: Trong Open Cloze, gặp mẫu \"It is / It was + ___ + tính từ + danh từ đếm được số ít\" mà chỉ được điền 1 từ, đáp án chuẩn 99% là mạo từ \"a\" hoặc \"an\"!",
+      "grammar_point": "Mạo từ bất định (a + adj + singular N)",
+      "hint_vi": "Trước cụm danh từ đếm được số ít \"great day\", cần 1 mạo từ bất định (chú ý âm đầu của từ \"great\").",
+      "key_vocab": [
+        { "word": "great (adj)", "meaning_vi": "tuyệt vời, rất hay" },
+        { "word": "day (n)", "meaning_vi": "ngày" }
+      ]
+    },
+    "t1-rw-p7-q50": {
+      "id": "t1-rw-p7-q50",
+      "translation_vi": "Mình sẽ không bao giờ quên lần gặp gỡ họ. (Hoàn chỉnh: \"I'll never/not forget meeting them.\")",
+      "step_by_step_vi": [
+        "Bước 1: Đọc câu kết sau một kỷ niệm sinh nhật đáng nhớ (\"It was a great day\"): Sunniya muốn nhấn mạnh sẽ không bao giờ quên việc gặp các diễn viên.",
+        "Bước 2: Xét cấu trúc \"I'll (50) ___ forget meeting them.\" — vì \"I'll\" = \"I will\", cần một từ mang nghĩa phủ định đứng giữa \"will\" và động từ nguyên mẫu \"forget\".",
+        "Bước 3: Ghép cụm biểu cảm tự nhiên \"I'll never forget + V-ing\" (hoặc \"I'll not forget\") → Điền \"never\" (hoặc \"not\")."
+      ],
+      "wrong_options_vi": "Bẫy thường gặp: điền \"no\" (sai ngữ pháp vì \"no\" chỉ đi trước danh từ, không dùng trước động từ \"forget\"); điền \"won't\" hoặc \"don't\" (thừa/lặp trợ động từ vì đã có \"I'll = I will\"); hoặc điền \"always\" (bị ngược nghĩa hoàn toàn thành \"sẽ luôn quên\").",
+      "exam_tip_vi": "Mẹo: Ghi nhớ mẫu câu kết thư cực tự nhiên cho cả KET Part 7 và Part 9: \"I'll never forget + V-ing\" (Tôi sẽ không bao giờ quên việc đã làm gì).",
+      "grammar_point": "Trạng từ phủ định (will never/not + V)",
+      "hint_vi": "Sau \"I'll\" và trước \"forget\", điền 1 từ phủ định để diễn tả ý \"không bao giờ / không\" quên kỷ niệm đẹp này.",
+      "key_vocab": [
+        { "word": "never (adv)", "meaning_vi": "không bao giờ" },
+        { "word": "forget (v)", "meaning_vi": "quên" },
+        { "word": "meet (v)", "meaning_vi": "gặp gỡ" }
+      ]
+    },
+    "t1-rw-p8-q51": {
+      "id": "t1-rw-p8-q51",
+      "translation_vi": "Tên bộ phim (trong ghi chú đi xem phim của Anna): Moon Race.",
+      "step_by_step_vi": [
+        "Bước 1: Đọc nhãn câu 51 trong phiếu Anna's notes: \"Name of film:\" (Tên bộ phim sẽ đi xem).",
+        "Bước 2: Đọc email của Jed tìm manh mối: \"I don't want to see Blue Juice – I think the other film is better.\" (Mình không muốn xem Blue Juice – mình nghĩ bộ phim kia hay hơn).",
+        "Bước 3: Đối chiếu sang tờ quảng cáo rạp Cinemax Cinema thấy chỉ có 2 phim là \"BLUE JUICE\" và \"Moon Race\" → \"the other film\" chính là \"Moon Race\"."
+      ],
+      "wrong_options_vi": "Bẫy cực dễ dính ở Part 8: thấy tên phim \"Blue Juice\" xuất hiện rõ trong email nên chép vội mà bỏ qua ý phủ định \"don't want to see\"! Ngoài ra tránh ghi nhầm tên rạp \"Cinemax\" (đã có ở dòng ví dụ phía trên).",
+      "exam_tip_vi": "Mẹo: Trong KET Part 8, email rất hay dùng cấu trúc loại trừ (\"don't want to see X – the other one is better\") — luôn đối chiếu chéo sang tờ quảng cáo để lấy đúng tên mục còn lại!",
+      "grammar_point": "Đối chiếu chéo thông tin (Cross-referencing)",
+      "hint_vi": "Jed nói không muốn xem \"Blue Juice\" mà thích \"the other film\" — hãy nhìn sang tờ lịch chiếu rạp Cinemax để lấy tên phim còn lại.",
+      "key_vocab": [
+        { "word": "book tickets (phr)", "meaning_vi": "đặt vé" },
+        { "word": "the other (det)", "meaning_vi": "cái còn lại" },
+        { "word": "better (adj)", "meaning_vi": "hay hơn, tốt hơn" }
+      ]
+    },
+    "t1-rw-p8-q52": {
+      "id": "t1-rw-p8-q52",
+      "translation_vi": "Ngày / Thứ đi xem phim: Thứ Bảy (Saturday — tương ứng thứ Bảy ngày 13 tháng 6).",
+      "step_by_step_vi": [
+        "Bước 1: Xác định mục cần điền là \"Day:\" (thứ/ngày mà Anna và Jed đi xem phim).",
+        "Bước 2: Đọc câu nói về lịch rảnh trong email của Jed: \"I'm working Friday evening but can go on Saturday.\" (Tối thứ Sáu mình bận làm nhưng có thể đi vào thứ Bảy).",
+        "Bước 3: Loại thứ Sáu (bận làm), lấy ngày có thể đi sau chữ \"but\" → Điền \"Saturday\" (cũng chấp nhận \"Saturday 13 June\" theo tuần lịch Monday 8 – Sunday 14 June)."
+      ],
+      "wrong_options_vi": "Bẫy thường gặp: điền \"Friday\" vì thấy thứ xuất hiện đầu tiên mà không đọc vế sau chữ \"but\"; điền \"Monday\" hoặc \"Sunday\" lấy nhầm từ dòng tiêu đề tuần chiếu \"Monday 8 – Sunday 14 June\"; hoặc viết sai chính tả \"Saturday\".",
+      "exam_tip_vi": "Mẹo: Gặp từ nối tương phản \"but\" (nhưng) trong Part 8, thông tin chọn chốt hầu như luôn nằm NGAY SAU chữ \"but\"! Nhớ viết hoa và kiểm tra chính tả các thứ trong tuần.",
+      "grammar_point": "Đọc lịch trình & từ tương phản (but)",
+      "hint_vi": "Tìm câu trong email của Jed nhắc đến hai thứ trong tuần — chú ý thứ nào Jed bận làm và thứ nào có thể đi sau chữ \"but\".",
+      "key_vocab": [
+        { "word": "evening (n)", "meaning_vi": "buổi tối" },
+        { "word": "Saturday (n)", "meaning_vi": "thứ Bảy" },
+        { "word": "Friday (n)", "meaning_vi": "thứ Sáu" }
+      ]
+    },
+    "t1-rw-p8-q53": {
+      "id": "t1-rw-p8-q53",
+      "translation_vi": "Giờ bắt đầu chiếu phim: 8.45 tối (ô trống đã in sẵn \"pm\", chỉ cần điền \"8.45\").",
+      "step_by_step_vi": [
+        "Bước 1: Đọc kỹ ô 53: \"Start time: ___ pm\" — hỏi giờ PHIM BẮT ĐẦU CHIẾU và đã có sẵn đơn vị \"pm\".",
+        "Bước 2: Kiểm tra lịch chiếu của phim \"Moon Race\" (từ câu 51) trên tờ quảng cáo: có 2 suất là \"3.45 pm\" và \"8.45 pm\".",
+        "Bước 3: Đọc lời đề xuất trong email của Jed: \"Shall we go at the later time?\" (Chúng ta đi suất muộn hơn nhé?) → chọn suất muộn hơn là \"8.45\"."
+      ],
+      "wrong_options_vi": "Bẫy rất hay sai: (1) điền \"7.30\" (đây là giờ hẹn gặp ở quán cà phê để ăn TRƯỚC khi phim chiếu, không phải Start time); (2) điền \"8.30\" (nhầm sang suất muộn nhất của phim \"Blue Juice\"); (3) điền \"3.45\" (là suất sớm hơn, ngược với \"later time\").",
+      "exam_tip_vi": "Mẹo: Luôn nhìn trước/sau ô trống xem có đơn vị in sẵn như \"pm\" hay \"£\" không, và tách bạch rõ \"giờ hẹn gặp\" (meet at 7.30) với \"giờ bắt đầu sự kiện\" (Start time)!",
+      "grammar_point": "Đọc lịch chiếu & So sánh hơn (later time)",
+      "hint_vi": "Xem 2 suất chiếu của phim ở câu 51, chọn suất \"later time\" (muộn hơn) mà Jed đề xuất — đừng nhầm với giờ hẹn ăn 7.30 nhé!",
+      "key_vocab": [
+        { "word": "later (adj)", "meaning_vi": "muộn hơn" },
+        { "word": "start (v)", "meaning_vi": "bắt đầu" },
+        { "word": "before (conj)", "meaning_vi": "trước khi" }
+      ]
+    },
+    "t1-rw-p8-q54": {
+      "id": "t1-rw-p8-q54",
+      "translation_vi": "Giá vé mỗi người: £5.50 (ô trống đã in sẵn ký hiệu \"£\", chỉ cần điền \"5.50\").",
+      "step_by_step_vi": [
+        "Bước 1: Đọc kỹ nhãn câu 54: \"Cost per person: £___\" — hỏi giá vé cho MỘT người và đã in sẵn ký hiệu tiền tệ \"£\".",
+        "Bước 2: Đối chiếu bảng giá dưới tờ quảng cáo Cinemax Cinema: giá thường \"£4.75\", còn \"£5.50 for films after 6 pm\" (£5.50 cho các phim chiếu sau 6 giờ tối).",
+        "Bước 3: Vì họ chọn suất 8.45 pm (sau 6 giờ tối) nên áp dụng mức giá sau 6 giờ → Điền \"5.50\"."
+      ],
+      "wrong_options_vi": "Bẫy thường gặp: (1) điền \"4.75\" do chỉ nhìn dòng giá đầu tiên mà bỏ sót điều kiện \"after 6 pm\"; (2) nhân đôi thành \"11.00\" vì nhầm là tổng tiền của cả 2 người (chú ý cụm \"per person\" = mỗi người); (3) thiếu số 0 thập phân khi viết giá tiền (nên viết chuẩn \"5.50\").",
+      "exam_tip_vi": "Mẹo: Với câu hỏi giá tiền (\"Cost / Price\") ở Part 8, luôn kiểm tra 2 chốt chặn: (1) có điều kiện giờ/độ tuổi không (\"after 6 pm\"), và (2) hỏi giá 1 người (\"per person\") hay tổng cộng.",
+      "grammar_point": "Đọc điều kiện giá cả (after 6 pm / per person)",
+      "hint_vi": "Suất chiếu ở câu 53 diễn ra trước hay sau 6 giờ tối? Kiểm tra dòng điều kiện giá ở cuối tờ quảng cáo (chú ý là giá cho 1 người).",
+      "key_vocab": [
+        { "word": "cost (n)", "meaning_vi": "chi phí, giá vé" },
+        { "word": "per person (phr)", "meaning_vi": "mỗi người" },
+        { "word": "after (prep)", "meaning_vi": "sau" }
+      ]
+    },
+    "t1-rw-p8-q55": {
+      "id": "t1-rw-p8-q55",
+      "translation_vi": "Địa điểm gặp Jed: quán cà phê (đối diện rạp) — café.",
+      "step_by_step_vi": [
+        "Bước 1: Đọc mục cần điền \"Place to meet Jed:\" (Địa điểm hẹn gặp Jed).",
+        "Bước 2: Đọc câu cuối trong email của Jed: \"I'll wait for you in the café opposite at 7.30.\" (Mình sẽ đợi bạn ở quán cà phê đối diện lúc 7 giờ 30).",
+        "Bước 3: \"wait for you in...\" đồng nghĩa trực tiếp với \"place to meet\" → Điền \"café\" (cũng chấp nhận \"cafe\" hoặc \"(the) café opposite\")."
+      ],
+      "wrong_options_vi": "Bẫy thường gặp: điền \"cinema\" hoặc \"Cinemax\" (sai vì họ hẹn gặp ăn trước ở quán đối diện chứ không gặp ngay trong rạp); điền \"7.30\" (nhầm sang giờ giấc thay vì địa điểm \"Place\"); hoặc viết sai thành \"coffee\" (đồ uống cà phê, không phải quán cà phê \"café\").",
+      "exam_tip_vi": "Mẹo: Phân biệt thật kỹ trong bài thi KET: \"coffee\" là thức uống cà phê, còn \"café / cafe\" mới là địa điểm quán cà phê (khi điền phiếu không bắt buộc có dấu sắc trên chữ e).",
+      "grammar_point": "Từ vựng địa điểm & Paraphrase (wait for = meet)",
+      "hint_vi": "Đọc câu cuối email của Jed xem cậu ấy nói sẽ đợi Anna (\"wait for you\") ở đâu lúc 7.30 — cẩn thận đừng nhầm giữa địa điểm quán với tên đồ uống!",
+      "key_vocab": [
+        { "word": "café (n)", "meaning_vi": "quán cà phê" },
+        { "word": "opposite (adv/prep)", "meaning_vi": "đối diện" },
+        { "word": "wait for (phr v)", "meaning_vi": "đợi, chờ đợi" }
+      ]
+    },
+    "t1-ls-p1-q1": {
+      "id": "t1-ls-p1-q1",
+      "translation_vi": "Người đàn ông phải tắt thiết bị nào? (Tranh A: Ti vi | Tranh B: Đài radio | Tranh C: Đèn trần)",
+      "step_by_step_vi": [
+        "Bước 1: Đọc từ khóa \"must ... turn off\" (phải tắt) và gọi tên nhanh 3 hình: A = television (TV), B = radio (đài), C = light (đèn).",
+        "Bước 2: Nghe hội thoại: người đàn ông tưởng tiếng phát ra là đài radio, nhưng người phụ nữ sửa ngay: \"That's the television. I was watching the news. Can you go and turn it off?\"",
+        "Bước 3: Xác định đại từ \"it\" thay cho \"the television\" (tranh A) → Chọn A."
+      ],
+      "wrong_options_vi": "Loại B (radio): bẫy gây nhiễu trực tiếp vì người đàn ông đoán nhầm tiếng động là đài radio, ngay sau đó bị người phụ nữ đính chính lại. Loại C (ceiling light – đèn trần): không phải thiết bị đang bật mà người phụ nữ nhờ đi tắt.",
+      "exam_tip_vi": "Mẹo: Trong Listening Part 1, người nói đầu tiên rất hay đoán nhầm đồ vật để tạo bẫy — hãy luôn chờ nghe câu sửa lại/đính chính của người thứ hai!",
+      "grammar_point": "Nghe đính chính & Cụm động từ (turn off)",
+      "hint_vi": "Đừng vội chọn thiết bị đầu tiên mà người đàn ông đoán nhầm — hãy nghe kỹ xem người phụ nữ bảo đang xem \"the news\" (tin tức) trên thiết bị nào.",
+      "key_vocab": [
+        { "word": "turn off (phr v)", "meaning_vi": "tắt (thiết bị điện)" },
+        { "word": "television (n)", "meaning_vi": "ti vi" },
+        { "word": "the news (n)", "meaning_vi": "bản tin, tin tức" },
+        { "word": "radio (n)", "meaning_vi": "đài phát thanh" }
+      ]
+    },
+    "t1-ls-p1-q2": {
+      "id": "t1-ls-p1-q2",
+      "translation_vi": "Cây bút của cô gái đang ở đâu? (Tranh A: Trên bàn | Tranh B: Trong cặp sách | Tranh C: Cạnh điện thoại)",
+      "step_by_step_vi": [
+        "Bước 1: Đọc câu hỏi \"Where's the girl's pen?\" và gọi tên 3 vị trí: A = on the table (trên bàn), B = in the bag (trong cặp), C = by/next to the phone (cạnh điện thoại).",
+        "Bước 2: Nghe mạch hội thoại: cậu bạn lúc đầu nghĩ mình để bút trên bàn, rồi sực nhớ ra câu chốt: \"Oh, I know, it's by the phone - I used it again to take a message.\"",
+        "Bước 3: Cụm \"by the phone\" (ngay cạnh điện thoại) khớp hoàn toàn với hình C → Chọn C."
+      ],
+      "wrong_options_vi": "Loại A (on the table – trên bàn): đây là bẫy trí nhớ ban đầu vì cậu bạn tưởng để ở đó nhưng lập tức đổi ý khi nhớ lại. Loại B (in the bag – trong cặp): không có cây bút ở trong cặp của cô gái.",
+      "exam_tip_vi": "Mẹo: Với câu hỏi vị trí \"Where...?\", khi nghe câu chuyển ý như \"Oh, I know...\" hay \"Wait, I remember...\", đáp án chuẩn nằm ngay sau đó. Nhớ: \"by = next to\" (bên cạnh).",
+      "grammar_point": "Giới từ chỉ vị trí (on / in / by)",
+      "hint_vi": "Chú ý vị trí cuối cùng mà cậu bạn sực nhớ ra sau khi dùng bút để ghi lời nhắn (\"take a message\"), không phải nơi đầu tiên cậu ấy đoán.",
+      "key_vocab": [
+        { "word": "by (prep)", "meaning_vi": "bên cạnh, kế bên" },
+        { "word": "take a message (phr)", "meaning_vi": "ghi lại lời nhắn" },
+        { "word": "phone (n)", "meaning_vi": "điện thoại" },
+        { "word": "bag (n)", "meaning_vi": "cặp sách, túi xách" }
+      ]
+    },
+    "t1-ls-p1-q3": {
+      "id": "t1-ls-p1-q3",
+      "translation_vi": "Tối nay cậu bé sẽ làm gì? (Tranh A: Chơi đàn/tập ban nhạc | Tranh B: Đi xem đá bóng | Tranh C: Rửa xe ô tô)",
+      "step_by_step_vi": [
+        "Bước 1: Khoanh tròn mốc thời gian quyết định trong câu hỏi là \"this evening\" (tối nay) và nhận diện 3 tranh: A = play guitar/band, B = watch football, C = wash the car.",
+        "Bước 2: Lắng nghe xem từng hoạt động gắn với thời gian nào: cậu bé nói tối nay cậu sẽ đi xem Matthew đá bóng (\"watch Matthew play\").",
+        "Bước 3: Khớp hoạt động đứng xem trận bóng đá ở tranh B → Chọn B."
+      ],
+      "wrong_options_vi": "Loại A (tập đàn guitar / ban nhạc): bẫy sai thời điểm vì lịch tập guitar là vào ngày mai (\"tomorrow\"). Loại C (rửa xe ô tô): cũng bẫy sai thời điểm vì cậu bé dự định rửa xe vào cuối tuần (\"at the weekend\").",
+      "exam_tip_vi": "Mẹo: Dạng bẫy quen thuộc nhất của Listening Part 1 là nhắc ĐỦ CẢ 3 tranh nhưng gắn với 3 mốc thời gian khác nhau (tối nay / ngày mai / cuối tuần) — luôn gạch chân từ chỉ thời gian trong đề trước khi nghe!",
+      "grammar_point": "Nghe lọc mốc thời gian (Time Distractors)",
+      "hint_vi": "Cả 3 hoạt động trong tranh đều được nhắc đến nhưng ở 3 thời điểm khác nhau — hãy bắt đúng hoạt động diễn ra vào \"this evening\" (tối nay).",
+      "key_vocab": [
+        { "word": "this evening (phr)", "meaning_vi": "tối nay" },
+        { "word": "watch (v)", "meaning_vi": "xem" },
+        { "word": "wash a car (phr)", "meaning_vi": "rửa xe ô tô" },
+        { "word": "at the weekend (phr)", "meaning_vi": "vào cuối tuần" }
+      ]
+    },
+    "t1-ls-p1-q4": {
+      "id": "t1-ls-p1-q4",
+      "translation_vi": "Họ đã nhìn thấy loài động vật nào trong kỳ nghỉ? (Tranh A: Voi | Tranh B: Sư tử | Tranh C: Khỉ)",
+      "step_by_step_vi": [
+        "Bước 1: Đọc câu hỏi \"What animals did they see...\" (đã thực sự thấy loài nào) và gọi tên 3 tranh: A = elephants (voi), B = lions (sư tử), C = monkeys (khỉ).",
+        "Bước 2: Nghe người phụ nữ kể về chuyến du lịch Kenya: họ đã nhìn thấy rất nhiều khỉ (\"Lots of them!\"), trong khi hai loài còn lại đều đi kèm ý phủ định.",
+        "Bước 3: Đối chiếu \"monkeys\" với hình hai chú khỉ trên cây ở tranh C → Chọn C."
+      ],
+      "wrong_options_vi": "Loại A (elephants – voi): sai vì người phụ nữ nói rõ lần này họ không thấy voi (\"didn't see elephants this time\"). Loại B (lions – sư tử): sai vì họ không may mắn bắt gặp sư tử (\"weren't lucky with lions\").",
+      "exam_tip_vi": "Mẹo: Khi cả 3 danh từ đều được đọc lên trong băng, tuyệt đối đừng bắt từ đơn lẻ — phải nghe thật kỹ cụm khẳng định (\"lots of them / yes\") hay phủ định (\"didn't / weren't lucky\") đi kèm từng loài!",
+      "grammar_point": "Phân biệt khẳng định & phủ định (Past Simple)",
+      "hint_vi": "Cả voi, sư tử và khỉ đều được nhắc tên trong chuyến đi Kenya — hãy nghe xem loài nào họ thấy \"lots of them\" thay vì không gặp được.",
+      "key_vocab": [
+        { "word": "holiday (n)", "meaning_vi": "kỳ nghỉ" },
+        { "word": "monkey (n)", "meaning_vi": "con khỉ" },
+        { "word": "lion (n)", "meaning_vi": "con sư tử" },
+        { "word": "elephant (n)", "meaning_vi": "con voi" }
+      ]
+    },
+    "t1-ls-p1-q5": {
+      "id": "t1-ls-p1-q5",
+      "translation_vi": "Người đàn ông muốn mua món đồ gì? (Tranh A: Áo sơ mi | Tranh B: Áo khoác jacket | Tranh C: Áo len chui đầu)",
+      "step_by_step_vi": [
+        "Bước 1: Đọc câu hỏi \"want to buy\" (muốn mua) và gọi tên nhanh 3 món quần áo: A = shirt (áo sơ mi), B = jacket (áo khoác), C = sweater/jumper (áo len).",
+        "Bước 2: Nghe nhu cầu mua sắm của người đàn ông: ông bảo đã có nhiều áo sơ mi rồi và đang cần thứ gì đó ấm áp — một chiếc áo len (\"a sweater\") — để mặc bên trong chiếc áo khoác.",
+        "Bước 3: Khớp \"sweater/jumper\" với hình chiếc áo len ở tranh C → Chọn C."
+      ],
+      "wrong_options_vi": "Loại A (shirt – áo sơ mi): sai vì ông ấy nói mình đã có sẵn rất nhiều áo sơ mi rồi (\"already has lots of shirts\"). Loại B (jacket – áo khoác): sai vì chiếc áo khoác là đồ ông đã có, ông chỉ mua đồ ấm để mặc BÊN TRONG nó (\"to wear under his jacket\").",
+      "exam_tip_vi": "Mẹo: Chủ đề mua sắm trong KET rất hay dùng cụm loại trừ \"already have\" (đã có rồi → loại) và \"to wear under/with X\" (mặc kèm X → loại X). Nhớ cả 2 từ chỉ áo len: \"sweater = jumper\".",
+      "grammar_point": "Từ vựng quần áo & Loại trừ (already have)",
+      "hint_vi": "Chú ý món nào người đàn ông nói đã có sẵn nhiều rồi và món nào ông chỉ nhắc để làm nền (\"wear under it\") — thứ ông cần mua là đồ ấm áp.",
+      "key_vocab": [
+        { "word": "sweater / jumper (n)", "meaning_vi": "áo len" },
+        { "word": "shirt (n)", "meaning_vi": "áo sơ mi" },
+        { "word": "jacket (n)", "meaning_vi": "áo khoác" },
+        { "word": "warm (adj)", "meaning_vi": "ấm áp" }
+      ]
+    },
+    "t1-ls-p2-q6": {
+      "id": "t1-ls-p2-q6",
+      "translation_vi": "Eva đã đi đến địa điểm nào để vẽ tranh? → D. market (khu chợ).",
+      "step_by_step_vi": [
+        "Bước 1: Đọc trước 8 địa điểm A–H, gạch bỏ ngay E (museum) vì đã dùng cho ví dụ 0 (David). Tập trung nghe nhân vật đầu tiên là \"Eva\".",
+        "Bước 2: Khi băng nhắc tới Eva, bắt chi tiết bức tranh cô vẽ: cảnh mọi người đang mua rau củ (\"people buying vegetables\") tại khu chợ.",
+        "Bước 3: Nối \"market\" với chữ cái D trong bảng Places → Chọn D."
+      ],
+      "wrong_options_vi": "Loại E (museum): đã dùng cho ví dụ 0 nên không bao giờ chọn lại. Tránh nhầm sang B (café — ăn uống) hay hai địa điểm thừa C (castle) và G (river) vì từ khóa \"buying vegetables\" (mua rau củ) chỉ gắn với \"market\" (D).",
+      "exam_tip_vi": "Mẹo: Trong Listening Part 2, bài nghe hay mô tả hoạt động đặc trưng của địa điểm (\"buying vegetables\" → market) — gạch chéo ngay mỗi chữ cái sau khi chọn để thu hẹp phạm vi cho các câu sau!",
+      "grammar_point": "Nghe nối thông tin & Ngữ cảnh (Matching)",
+      "hint_vi": "Khi nghe đến tên Eva, hãy chú ý hoạt động cô ấy chọn vẽ là mọi người đang đi mua rau củ (\"buying vegetables\") — địa điểm nào bán rau củ?",
+      "key_vocab": [
+        { "word": "market (n)", "meaning_vi": "chợ" },
+        { "word": "draw (v)", "meaning_vi": "vẽ" },
+        { "word": "vegetable (n)", "meaning_vi": "rau củ" },
+        { "word": "buy (v)", "meaning_vi": "mua" }
+      ]
+    },
+    "t1-ls-p2-q7": {
+      "id": "t1-ls-p2-q7",
+      "translation_vi": "Luke đã đi đến địa điểm nào để vẽ tranh? → F. park (công viên).",
+      "step_by_step_vi": [
+        "Bước 1: Theo dõi đúng thứ tự cột bên trái (câu 6–10 luôn đọc lần lượt từ trên xuống) — ngay sau Eva là \"Luke\".",
+        "Bước 2: Nghe chi tiết bức tranh của Luke: cậu đến công viên và vẽ mọi người đang đi dã ngoại (\"people having a picnic\").",
+        "Bước 3: Đối chiếu \"park\" sang danh sách A–H → Chọn F."
+      ],
+      "wrong_options_vi": "Tránh nhầm sang G (river – bờ sông) hoặc B (café – quán cà phê) khi nghe liên quan đến ăn uống ngoài trời; hoạt động \"having a picnic\" trong bài nghe gắn trực tiếp với \"park\" (F). Đồng thời loại E (ví dụ 0) và D (đã dùng cho Eva).",
+      "exam_tip_vi": "Mẹo: Các tên nhân vật cột bên trái LUÔN xuất hiện theo đúng thứ tự trong băng — nếu lỡ bỏ qua 1 câu, hãy bỏ qua tạm để nghe tiếp câu sau rồi điền bù ở lần nghe thứ 2!",
+      "grammar_point": "Nghe nối thông tin theo thứ tự (Matching)",
+      "hint_vi": "Lắng nghe xem Luke vẽ mọi người đang làm gì ngoài trời (\"having a picnic\") để nối đúng địa điểm phù hợp trong danh sách.",
+      "key_vocab": [
+        { "word": "park (n)", "meaning_vi": "công viên" },
+        { "word": "have a picnic (phr)", "meaning_vi": "đi dã ngoại" },
+        { "word": "picture (n)", "meaning_vi": "bức tranh" }
+      ]
+    },
+    "t1-ls-p2-q8": {
+      "id": "t1-ls-p2-q8",
+      "translation_vi": "Mary đã đi đến địa điểm nào để vẽ tranh? → H. swimming pool (hồ bơi).",
+      "step_by_step_vi": [
+        "Bước 1: Sẵn sàng nghe sang nhân vật thứ ba là \"Mary\" (câu 8).",
+        "Bước 2: Nghe mô tả bức tranh của Mary: cô đến hồ bơi và vẽ các em nhỏ đang tham gia một buổi học bơi (\"children having a swimming lesson\").",
+        "Bước 3: Khớp trực tiếp từ khóa \"swimming\" với địa điểm H (\"swimming pool\") → Chọn H."
+      ],
+      "wrong_options_vi": "Tránh nhầm sang G (river – con sông) dù cả hai đều liên quan đến nước, vì \"having a swimming lesson\" (buổi học bơi) của trẻ em diễn ra ở \"swimming pool\" (H). Các lựa chọn E, D, F cũng đã dùng trước đó.",
+      "exam_tip_vi": "Mẹo: Bảng A–H có 8 lựa chọn nhưng chỉ dùng 6 (1 ví dụ + 5 câu hỏi), luôn dư 2 lựa chọn nhiễu — càng gạch bỏ chính xác ở các câu đầu, các câu cuối càng dễ chọn!",
+      "grammar_point": "Nghe bắt từ khóa đồng gốc (swimming → pool)",
+      "hint_vi": "Khi nghe tên Mary, hãy bắt từ khóa liên quan đến buổi học thể thao dưới nước của trẻ em (\"children having a ... lesson\").",
+      "key_vocab": [
+        { "word": "swimming pool (n)", "meaning_vi": "hồ bơi" },
+        { "word": "swimming lesson (n)", "meaning_vi": "buổi học bơi" },
+        { "word": "children (n)", "meaning_vi": "trẻ em" }
+      ]
+    },
+    "t1-ls-p2-q9": {
+      "id": "t1-ls-p2-q9",
+      "translation_vi": "Patrick đã đi đến địa điểm nào để vẽ tranh? → A. bank (ngân hàng).",
+      "step_by_step_vi": [
+        "Bước 1: Canh tên nhân vật thứ tư \"Patrick\" (câu 9), lúc này bảng Places chỉ còn 4 địa điểm chưa dùng là A (bank), B (café), C (castle), G (river).",
+        "Bước 2: Nghe đoạn về Patrick: cậu đã dừng chân tại ngân hàng để vẽ một người đang lau cửa kính ở đó (\"stopped at the bank to draw someone cleaning windows\").",
+        "Bước 3: Đối chiếu \"bank\" với chữ cái A → Chọn A."
+      ],
+      "wrong_options_vi": "Tránh phân vân với các tòa nhà khác như C (castle – lâu đài) hay B (café) khi nghe chi tiết \"cleaning windows\" (lau cửa kính); băng ghi âm nói rõ Patrick dừng lại ngay trước \"the bank\" (A).",
+      "exam_tip_vi": "Mẹo: Đến câu 9 và 10, chỉ còn vài chữ cái chưa dùng — hãy liếc nhanh các từ còn trống đó trước khi đoạn nói bắt đầu để nhận diện từ khóa ngay lập tức!",
+      "grammar_point": "Nghe chi tiết địa điểm (Specific Information)",
+      "hint_vi": "Chú ý xem Patrick dừng chân ở tòa nhà nào khi thấy một người đang lau cửa kính (\"cleaning windows\") — loại trừ các địa điểm đã dùng ở câu trước.",
+      "key_vocab": [
+        { "word": "bank (n)", "meaning_vi": "ngân hàng" },
+        { "word": "clean windows (phr)", "meaning_vi": "lau cửa kính" },
+        { "word": "stop (v)", "meaning_vi": "dừng lại" }
+      ]
+    },
+    "t1-ls-p2-q10": {
+      "id": "t1-ls-p2-q10",
+      "translation_vi": "Cristina đã đi đến địa điểm nào để vẽ tranh? → B. café (quán cà phê).",
+      "step_by_step_vi": [
+        "Bước 1: Nghe nhân vật cuối cùng \"Cristina\" (câu 10) với 3 địa điểm còn sót lại: B (café), C (castle), G (river).",
+        "Bước 2: Nghe khung cảnh Cristina chọn vẽ: cô ngồi bên một chiếc bàn trong quán cà phê và vẽ người phục vụ bàn đang nói chuyện với khách hàng (\"drawing a waiter talking to a customer\").",
+        "Bước 3: Khớp cả từ trực tiếp \"café\" lẫn cụm từ liên quan \"waiter / customer / table\" với chữ cái B → Chọn B."
+      ],
+      "wrong_options_vi": "Hai lựa chọn thừa của bài là C (castle – lâu đài) và G (river – con sông) hoàn toàn không liên quan tới bối cảnh \"waiter\" (bồi bàn) và \"customer\" (khách hàng).",
+      "exam_tip_vi": "Mẹo: Luôn dùng lần nghe thứ 2 để rà soát lại tất cả 5 câu (6–10), chắc chắn rằng không có chữ cái nào bị lặp lại hai lần (kể cả trùng với đáp án ví dụ 0)!",
+      "grammar_point": "Liên kết trường từ vựng (waiter / café)",
+      "hint_vi": "Nghe xem Cristina ngồi bên chiếc bàn vẽ \"a waiter talking to a customer\" (bồi bàn và khách hàng) — khung cảnh đó thuộc địa điểm nào?",
+      "key_vocab": [
+        { "word": "café (n)", "meaning_vi": "quán cà phê" },
+        { "word": "waiter (n)", "meaning_vi": "nhân viên phục vụ nam" },
+        { "word": "customer (n)", "meaning_vi": "khách hàng" },
+        { "word": "castle (n)", "meaning_vi": "lâu đài" }
+      ]
+    },
+    "t1-ls-p3-q11": {
+      "id": "t1-ls-p3-q11",
+      "translation_vi": "Dawn đã đặt vé buổi hòa nhạc bằng cách nào? (A: trên mạng internet | B: qua điện thoại | C: qua đường bưu điện)",
+      "step_by_step_vi": [
+        "Bước 1: Đọc câu hỏi và 3 cách đặt vé: A (on the internet), B (over the phone), C (by post).",
+        "Bước 2: Nghe lời kể của Dawn: máy tính bị hỏng nên cô không dùng mạng được (\"My computer wasn't working, so I couldn't use the internet\"), nên cô đã gọi điện thẳng tới phòng vé để đặt (\"called the ticket office and booked one that way\").",
+        "Bước 3: Diễn đạt đồng nghĩa (paraphrase): \"called the ticket office\" = \"over the phone\" → Chọn B."
+      ],
+      "wrong_options_vi": "Loại A (on the internet): bẫy cực mạnh vì từ \"internet\" xuất hiện nguyên văn nhưng lại ở thể phủ định \"couldn't use\" (máy tính hỏng). Loại C (by post – qua đường bưu điện): chỉ là phương án nhiễu, không phải cách Dawn dùng để đặt vé.",
+      "exam_tip_vi": "Mẹo: Trong KET Listening Part 3, đáp án đúng thường được diễn đạt bằng từ đồng nghĩa (\"call\" → \"over the phone\"), còn từ nghe y hệt trên đề (\"internet\") lại rất dễ dính bẫy phủ định!",
+      "grammar_point": "Paraphrase hành động (call = over the phone)",
+      "hint_vi": "Đừng chọn vội khi nghe thấy từ \"internet\" — hãy nghe xem máy tính của Dawn có hoạt động không và cuối cùng cô đã liên hệ phòng vé bằng cách nào.",
+      "key_vocab": [
+        { "word": "book (v)", "meaning_vi": "đặt trước (vé, chỗ)" },
+        { "word": "concert (n)", "meaning_vi": "buổi hòa nhạc" },
+        { "word": "over the phone (phr)", "meaning_vi": "qua điện thoại" },
+        { "word": "ticket office (n)", "meaning_vi": "phòng bán vé" }
+      ]
+    },
+    "t1-ls-p3-q12": {
+      "id": "t1-ls-p3-q12",
+      "translation_vi": "Vé máy bay của Dawn có giá bao nhiêu? (A: £230 | B: £300 | C: £350)",
+      "step_by_step_vi": [
+        "Bước 1: Đọc nhẩm sẵn bằng tiếng Anh 3 mức giá trước khi nghe: A = two hundred and thirty, B = three hundred, C = three hundred and fifty.",
+        "Bước 2: Nghe kỹ số tiền thực tế Dawn phải trả cho tấm vé của mình: \"my student ticket was only two hundred and thirty pounds.\" (vé sinh viên của mình chỉ tốn 230 bảng).",
+        "Bước 3: Khớp \"two hundred and thirty pounds\" với £230 → Chọn A."
+      ],
+      "wrong_options_vi": "Loại B (£300) và C (£350): đây là các mức giá vé thông thường/giá tham khảo gây nhiễu được nhắc trong cuộc trò chuyện, KHÔNG phải số tiền thực tế Dawn trả nhờ mua vé sinh viên (\"student ticket\").",
+      "exam_tip_vi": "Mẹo: Gặp câu hỏi giá tiền có 3 con số, đừng vội khoanh số đầu tiên nghe được — hãy chờ nghe cụm báo giá thực tế như \"my student ticket was only...\" hoặc \"I paid...\"!",
+      "grammar_point": "Nghe số tiền & thông tin ưu đãi (Prices)",
+      "hint_vi": "Nghe thật kỹ mức giá dành riêng cho \"student ticket\" (vé sinh viên) mà Dawn thực sự mua, tránh các con số giá thường gây nhiễu.",
+      "key_vocab": [
+        { "word": "plane ticket (n)", "meaning_vi": "vé máy bay" },
+        { "word": "cost (v)", "meaning_vi": "có giá, tốn bao nhiêu tiền" },
+        { "word": "student ticket (n)", "meaning_vi": "vé sinh viên" }
+      ]
+    },
+    "t1-ls-p3-q13": {
+      "id": "t1-ls-p3-q13",
+      "translation_vi": "Dawn đã ở đâu trong chuyến đi? (A: khách sạn sinh viên | B: nhà của một người bạn gia đình | C: khu cắm trại)",
+      "step_by_step_vi": [
+        "Bước 1: Đọc câu hỏi \"Dawn stayed in...\" (Dawn đã lưu trú ở...) và dịch nhanh 3 lựa chọn: A (khách sạn sinh viên), B (nhà bạn gia đình), C (khu cắm trại).",
+        "Bước 2: Nghe Dawn kể về chỗ ở tại California: \"My mother's old school friend let me use her apartment.\" (Bạn học cũ của mẹ mình cho mình ở nhờ căn hộ của cô ấy).",
+        "Bước 3: Ghép nghĩa tương đương: \"mother's old school friend\" = \"a family friend\", còn \"her apartment\" = \"home\" → Chọn B."
+      ],
+      "wrong_options_vi": "Loại A (a student hotel) và C (a campsite): đây chỉ là các lựa chọn chỗ ở gây nhiễu được người hỏi gợi ý hoặc không được Dawn lựa chọn; thực tế cô ở nhờ căn hộ của bạn mẹ mình.",
+      "exam_tip_vi": "Mẹo: Đề KET rất chuộng biến đổi cụm quan hệ gia đình (\"mother's friend\" → \"family friend\") và từ đồng nghĩa chỗ ở (\"apartment / flat\" → \"home\")!",
+      "grammar_point": "Paraphrase chỗ ở & Sở hữu cách (friend's home)",
+      "hint_vi": "Nghe xem ai đã cho Dawn mượn căn hộ (\"apartment\") để ở nhờ — người đó có mối quan hệ gì với mẹ của Dawn?",
+      "key_vocab": [
+        { "word": "stay in (phr v)", "meaning_vi": "ở lại, lưu trú tại" },
+        { "word": "apartment (n)", "meaning_vi": "căn hộ" },
+        { "word": "campsite (n)", "meaning_vi": "khu cắm trại" },
+        { "word": "let sb do sth (phr)", "meaning_vi": "cho phép ai làm gì" }
+      ]
+    },
+    "t1-ls-p3-q14": {
+      "id": "t1-ls-p3-q14",
+      "translation_vi": "Dawn nghĩ buổi hòa nhạc như thế nào? (A: không hay lắm | B: quá ngắn | C: quá ồn ào)",
+      "step_by_step_vi": [
+        "Bước 1: Xác định câu hỏi hỏi về nhận xét/cảm nhận của Dawn (\"Dawn thought...\") với 3 ý kiến: A (không hay lắm), B (quá ngắn), C (quá ồn).",
+        "Bước 2: Nghe lời phàn nàn của Dawn về buổi hòa nhạc: \"it finished an hour early. That made me angry!\" (nó kết thúc sớm hơn tận một tiếng, điều đó làm mình phát bực!).",
+        "Bước 3: Suy luận trực tiếp: kết thúc sớm hơn dự kiến 1 tiếng đồng nghĩa với buổi hòa nhạc \"quá ngắn\" (\"too short\") → Chọn B."
+      ],
+      "wrong_options_vi": "Loại A (not very good – không hay): sai vì Dawn không chê chất lượng âm nhạc mà chỉ bực vì thời lượng bị cắt ngắn. Loại C (too noisy – quá ồn): sai vì tiếng ồn không phải điều khiến cô khó chịu.",
+      "exam_tip_vi": "Mẹo: Với câu hỏi cảm nhận (\"thought / felt\") trong Part 3, đáp án hiếm khi lặp nguyên tính từ — hãy nghe chi tiết nguyên nhân (\"finished an hour early\" = \"too short\")!",
+      "grammar_point": "Nghe suy luận cảm nhận (Opinion & Paraphrase)",
+      "hint_vi": "Điều gì ở buổi hòa nhạc khiến Dawn tức giận (\"made me angry\")? Hãy chú ý cụm thời gian \"finished an hour early\" (kết thúc sớm 1 tiếng).",
+      "key_vocab": [
+        { "word": "finish early (phr)", "meaning_vi": "kết thúc sớm" },
+        { "word": "angry (adj)", "meaning_vi": "tức giận" },
+        { "word": "noisy (adj)", "meaning_vi": "ồn ào" },
+        { "word": "too short (phr)", "meaning_vi": "quá ngắn" }
+      ]
+    },
+    "t1-ls-p3-q15": {
+      "id": "t1-ls-p3-q15",
+      "translation_vi": "Phần lớn thời gian, Dawn đã ở đâu? (A: trên bãi biển | B: trên xe buýt tham quan | C: trong các cửa hàng)",
+      "step_by_step_vi": [
+        "Bước 1: Gạch chân cụm lượng thời gian \"Most of the time\" (phần lớn thời gian) và dịch 3 địa điểm: A (bãi biển), B (xe buýt du lịch), C (các cửa hàng).",
+        "Bước 2: Nghe câu chốt của Dawn về hoạt động chiếm nhiều ngày nhất: \"I spent most days buying clothes.\" (Mình dành hầu hết các ngày để đi mua quần áo).",
+        "Bước 3: Paraphrase đồng nhất: \"most days\" = \"most of the time\", và \"buying clothes\" diễn ra \"in the shops\" → Chọn C."
+      ],
+      "wrong_options_vi": "Loại A (on the beach) và B (on a tour bus): đây là những hoạt động chỉ diễn ra rất ít hoặc bị gác lại, KHÔNG phải nơi Dawn dành \"most of the time\" (hầu hết các ngày).",
+      "exam_tip_vi": "Mẹo: Nhớ cặp paraphrase cực hay xuất hiện trong đề KET: \"most of the time = most days\", và \"buying clothes / shopping\" luôn khớp với \"in the shops\"!",
+      "grammar_point": "Paraphrase hoạt động (spend time + V-ing)",
+      "hint_vi": "Nghe cụm \"I spent most days...\" (mình dành hầu hết các ngày để làm gì) — hoạt động mua quần áo diễn ra ở địa điểm nào trong 3 phương án?",
+      "key_vocab": [
+        { "word": "most of the time (phr)", "meaning_vi": "phần lớn thời gian" },
+        { "word": "spend time + V-ing (phr)", "meaning_vi": "dành thời gian làm gì" },
+        { "word": "clothes (n)", "meaning_vi": "quần áo" },
+        { "word": "tour bus (n)", "meaning_vi": "xe buýt tham quan" }
+      ]
+    },
+    "t1-ls-p4-q16": {
+      "id": "t1-ls-p4-q16",
+      "translation_vi": "Ngày học (thứ trong tuần) lớp quần vợt của André: Thứ Tư (Wednesday).",
+      "step_by_step_vi": [
+        "Bước 1: Đọc tiêu đề phiếu \"André's tennis lessons\" và ví dụ \"Teacher's name: Paul\" để bắt mạch hội thoại; câu 16 hỏi \"Day:\" → cần nghe 1 thứ trong tuần.",
+        "Bước 2: Lắng nghe André kể lịch tập tennis cố định hàng tuần của cậu rơi vào thứ Tư (\"Wednesday\").",
+        "Bước 3: Viết đúng chính tả có chữ \"d\" câm ở giữa (W-e-d-n-e-s-d-a-y) → Điền \"Wednesday\"."
+      ],
+      "wrong_options_vi": "Lỗi sai cực phổ biến: (1) viết thiếu chữ \"d\" câm thành \"Wenesday\" hoặc đảo thứ tự thành \"Wendsday\" (rất dễ mất điểm chính tả); (2) chọn nhầm ngày gây nhiễu khác nếu nhân vật nhắc lịch bận/lịch cũ trước khi chốt ngày học chính thức.",
+      "exam_tip_vi": "Mẹo: Để không bao giờ sai chính tả \"Wednesday\", hãy tách thành 3 âm nhẩm trong đầu: \"Wed - nes - day\"! Và luôn viết hoa chữ cái đầu của các thứ trong tuần.",
+      "grammar_point": "Nghe thứ trong tuần & Chính tả (Days)",
+      "hint_vi": "Mục \"Day:\" cần tên một thứ ở giữa tuần — khi viết ra nhớ kiểm tra kỹ chữ cái câm nằm ở giữa từ nhé!",
+      "key_vocab": [
+        { "word": "tennis lesson (n)", "meaning_vi": "buổi học quần vợt" },
+        { "word": "Wednesday (n)", "meaning_vi": "thứ Tư" },
+        { "word": "teacher (n)", "meaning_vi": "giáo viên" }
+      ]
+    },
+    "t1-ls-p4-q17": {
+      "id": "t1-ls-p4-q17",
+      "translation_vi": "Học phí mỗi giờ: £12 (ô trống đã in sẵn \"£\" và \"per hour\", chỉ cần điền số \"12\").",
+      "step_by_step_vi": [
+        "Bước 1: Đọc khung câu 17 \"Cost: £ ___ per hour\" → dự đoán ngay đáp án là một con số chỉ số tiền bảng Anh cho MỖI GIỜ học.",
+        "Bước 2: Nghe André nói về học phí trả cho thầy Paul là 12 bảng mỗi giờ (\"twelve pounds per hour / an hour\").",
+        "Bước 3: Vì \"£\" và \"per hour\" đã in sẵn hai bên ô trống, chỉ cần điền con số gọn gàng → Điền \"12\"."
+      ],
+      "wrong_options_vi": "Lỗi sai thường gặp: (1) nghe nhầm giữa \"12\" (twelve) với \"20\" (twenty) hoặc các mức giá gây nhiễu khác (giá lớp nhóm/giá cũ); (2) viết thừa lại \"£12 per hour\" hoặc viết bằng chữ bị sai chính tả thành \"twelf\".",
+      "exam_tip_vi": "Mẹo: Trong Listening Part 4 & 5, luôn ghi số bằng chữ số (\"12\") thay vì viết chữ (\"twelve\") để vừa nhanh tay vừa tránh tuyệt đối lỗi sai chính tả!",
+      "grammar_point": "Nghe điền giá tiền (Numbers & Prices)",
+      "hint_vi": "Ô trống nằm giữa \"£\" và \"per hour\" nên cần một con số giá học phí cho 1 giờ — chú ý nghe kỹ số tiền thực tế André trả cho thầy Paul.",
+      "key_vocab": [
+        { "word": "cost (n)", "meaning_vi": "chi phí, học phí" },
+        { "word": "per hour (phr)", "meaning_vi": "mỗi giờ" },
+        { "word": "pound (n)", "meaning_vi": "đồng bảng Anh (£)" }
+      ]
+    },
+    "t1-ls-p4-q18": {
+      "id": "t1-ls-p4-q18",
+      "translation_vi": "Tại sân quần vợt trên đường: phố Gerald (\"Gerald Street\" — phiếu đã in sẵn \"Street\", chỉ cần điền \"Gerald\").",
+      "step_by_step_vi": [
+        "Bước 1: Nhìn khung câu 18 \"At tennis courts in: ___ Street\" → xác định cần nghe 1 tên phố riêng (Proper Noun), thường sẽ được băng ĐÁNH VẦN từng chữ cái.",
+        "Bước 2: Tập trung chép từng chữ cái khi người nói đánh vần tên con phố: G - E - R - A - L - D.",
+        "Bước 3: Vì chữ \"Street\" đã in sẵn sau chỗ trống, chỉ điền tên riêng viết hoa chữ đầu → Điền \"Gerald\"."
+      ],
+      "wrong_options_vi": "Lỗi sai kinh điển khi nghe đánh vần: nghe nhầm chữ G (/dʒiː/) sang chữ J (/dʒeɪ/) thành \"Jerald\", hoặc nhầm E (/iː/) với I (/aɪ/) / A (/eɪ/). Riêng câu đánh vần tên riêng trong KET, sai 1 chữ cái là mất toàn bộ điểm câu đó!",
+      "exam_tip_vi": "Mẹo: Mỗi bài KET Listening Part 4 & 5 LUÔN có 1 câu đánh vần tên riêng — hãy luyện phản xạ thật chắc các cặp chữ cực dễ nhầm trong tiếng Anh: G–J, E–I–A, R–L!",
+      "grammar_point": "Nghe đánh vần tên riêng (Spelling Names)",
+      "hint_vi": "Trước chữ \"Street\" là một tên đường riêng được đánh vần từng chữ cái trong băng — nghe thật cẩn thận chữ cái đầu tiên (phân biệt G và J!).",
+      "key_vocab": [
+        { "word": "tennis court (n)", "meaning_vi": "sân quần vợt" },
+        { "word": "street (n)", "meaning_vi": "đường phố" },
+        { "word": "spell (v)", "meaning_vi": "đánh vần" }
+      ]
+    },
+    "t1-ls-p4-q19": {
+      "id": "t1-ls-p4-q19",
+      "translation_vi": "Giờ bắt đầu học: 6.15 tối (ô trống đã in sẵn \"pm\", chỉ cần điền \"6.15\").",
+      "step_by_step_vi": [
+        "Bước 1: Nhìn khung câu 19 \"Starting time: ___ pm\" → xác định cần điền giờ bắt đầu buổi học vào buổi chiều tối.",
+        "Bước 2: Nghe mốc giờ bắt đầu trong hội thoại: buổi học bắt đầu lúc 6 giờ 15 phút tối (\"quarter past six\" / \"six fifteen\").",
+        "Bước 3: Ghi gọn dạng giờ số (không cần lặp \"pm\" vì đã in sẵn) → Điền \"6.15\" (hoặc \"6:15\")."
+      ],
+      "wrong_options_vi": "Lỗi sai rất hay gặp: (1) nghe nhầm \"quarter past six\" (6.15) với \"quarter to six\" (5.45) hoặc \"half past six\" (6.30); (2) nhầm đuôi \"fifteen\" (15) với \"fifty\" (50); (3) ghi nhầm giờ kết thúc thay vì \"Starting time\" (giờ bắt đầu).",
+      "exam_tip_vi": "Mẹo: Nắm chắc 3 cách đọc giờ quen thuộc của người Anh: \"quarter past X\" = X:15, \"half past X\" = X:30, \"quarter to X\" = (X-1):45 — luôn viết bằng số (\"6.15\") cho chính xác và nhanh gọn!",
+      "grammar_point": "Nghe giờ giấc (Telling the Time)",
+      "hint_vi": "Cần một mốc giờ số trước chữ \"pm\" — chú ý cách đọc 15 phút (\"quarter past...\" / \"...fifteen\") và phân biệt giờ bắt đầu với giờ kết thúc.",
+      "key_vocab": [
+        { "word": "starting time (n)", "meaning_vi": "giờ bắt đầu" },
+        { "word": "quarter past (phr)", "meaning_vi": "giờ hơn 15 phút" },
+        { "word": "pm (abbr)", "meaning_vi": "buổi chiều/tối" }
+      ]
+    },
+    "t1-ls-p4-q20": {
+      "id": "t1-ls-p4-q20",
+      "translation_vi": "Trang phục cần mặc: quần short và áo phông (\"shorts and T-shirt\").",
+      "step_by_step_vi": [
+        "Bước 1: Đọc câu 20 \"Wear: ___ and T-shirt\" → dự đoán cần nghe tên một món trang phục mặc cùng áo phông khi chơi quần vợt.",
+        "Bước 2: Nghe André nhắc bạn cần mặc quần short và áo phông (\"shorts and a T-shirt\").",
+        "Bước 3: Chú ý danh từ \"quần short\" luôn có chữ \"s\" số nhiều ở cuối → Điền \"shorts\"."
+      ],
+      "wrong_options_vi": "Lỗi sai thường gặp: (1) quên chữ \"s\" cuối thành \"short\" (\"short\" là tính từ nghĩa là \"ngắn\", không phải danh từ chiếc quần); (2) điền nhầm sang món đồ khác như \"trainers\" (giày thể thao) nếu bị nhiễu khi nhân vật nhắc thêm đồ mang theo.",
+      "exam_tip_vi": "Mẹo: Các danh từ quần có hai ống như \"shorts\" (quần đùi), \"trousers\" (quần dài), \"jeans\" (quần bò) LUÔN có \"s\" ở cuối — hãy kiểm tra lại âm cuối /s/ trong lần nghe thứ 2!",
+      "grammar_point": "Danh từ trang phục luôn số nhiều (shorts)",
+      "hint_vi": "Cần tên 1 món trang phục thể thao mặc kèm với \"T-shirt\" khi chơi tennis — nhớ kiểm tra chữ \"s\" ở cuối từ nhé!",
+      "key_vocab": [
+        { "word": "wear (v)", "meaning_vi": "mặc, mang" },
+        { "word": "shorts (n)", "meaning_vi": "quần đùi, quần short" },
+        { "word": "T-shirt (n)", "meaning_vi": "áo phông, áo thun" }
+      ]
+    },
+    "t1-ls-p5-q21": {
+      "id": "t1-ls-p5-q21",
+      "translation_vi": "Tên khách sạn: The White Hotel (ô trống đã in sẵn \"The\" và \"Hotel\", chỉ cần điền \"White\").",
+      "step_by_step_vi": [
+        "Bước 1: Đọc dòng 21 \"Name: The ___ Hotel\" → xác định chỉ cần điền 1 từ nằm giữa \"The\" và \"Hotel\".",
+        "Bước 2: Nghe phần giới thiệu khách sạn ở Ireland: người nói nêu tên \"The White Hotel\" kèm lời giải thích vì khách sạn luôn được sơn màu trắng (\"because it is always painted that colour\").",
+        "Bước 3: Không lặp lại \"The\" và \"Hotel\", viết hoa chữ cái đầu tên riêng → Điền \"White\"."
+      ],
+      "wrong_options_vi": "Lỗi sai hay gặp: (1) viết sai chính tả mất chữ \"h\" câm thành \"Wite\" hoặc nhầm âm sang \"Wide\" (rộng); (2) viết thừa cả cụm \"The White Hotel\" vào khung đã in sẵn \"The\" và \"Hotel\".",
+      "exam_tip_vi": "Mẹo: Trong Listening Part 5 (bài độc thoại), người nói thường kèm 1 câu giải thích ngắn ngay sau từ khóa (\"painted that colour\" → từ chỉ màu sắc → White) — hãy nghe trọn câu để chốt chính tả!",
+      "grammar_point": "Nghe tên riêng & Từ vựng màu sắc (White)",
+      "hint_vi": "Tên khách sạn là một từ chỉ màu sắc vì tòa nhà luôn được sơn màu đó — nhớ kiểm tra chữ \"h\" câm khi viết nhé!",
+      "key_vocab": [
+        { "word": "hotel (n)", "meaning_vi": "khách sạn" },
+        { "word": "paint (v)", "meaning_vi": "sơn, tô màu" },
+        { "word": "colour (n)", "meaning_vi": "màu sắc" }
+      ]
+    },
+    "t1-ls-p5-q22": {
+      "id": "t1-ls-p5-q22",
+      "translation_vi": "Vị trí khách sạn: Đảo Achill (\"Achill Island\" — ô trống đã in sẵn \"Island\", chỉ cần điền \"Achill\").",
+      "step_by_step_vi": [
+        "Bước 1: Đọc câu 22 \"Where: ___ Island\" → dự đoán ngay đây là tên riêng một hòn đảo ở Ireland và khả năng rất cao sẽ được đánh vần từng chữ cái.",
+        "Bước 2: Nghe kỹ phần đánh vần trong băng: \"spelt A - C - H - I - L - L\" (chú ý \"double L\" = hai chữ L ở cuối).",
+        "Bước 3: Ghép đúng tên riêng đặt trước chữ \"Island\" có sẵn → Điền \"Achill\"."
+      ],
+      "wrong_options_vi": "Lỗi sai rất nhiều thí sinh mắc: (1) tự viết theo âm đọc /ˈækɪl/ thành \"Ackil\" hay \"Akill\" mà quên chép theo đánh vần; (2) bỏ sót \"double L\" nên chỉ ghi 1 chữ \"l\" thành \"Achil\"; (3) nhầm chữ \"A\" (/eɪ/) với \"E\" (/iː/) hoặc \"I\" (/aɪ/).",
+      "exam_tip_vi": "Mẹo: Khi nghe hiệu lệnh \"that's spelt...\" và từ \"double + chữ cái\" (như \"double L\" = LL), hãy viết NGAY từng chữ cái băng đọc ra, đừng bao giờ tự đoán chính tả theo phát âm!",
+      "grammar_point": "Nghe đánh vần địa danh (Spelling + Double L)",
+      "hint_vi": "Tên hòn đảo này có cách đọc khác cách viết nên băng sẽ đánh vần từng chữ cái — đặc biệt chú ý chữ cái kép (\"double...\") ở cuối từ!",
+      "key_vocab": [
+        { "word": "island (n)", "meaning_vi": "hòn đảo" },
+        { "word": "be spelt (v)", "meaning_vi": "được đánh vần là" },
+        { "word": "double (adj)", "meaning_vi": "kép, hai chữ giống nhau" }
+      ]
+    },
+    "t1-ls-p5-q23": {
+      "id": "t1-ls-p5-q23",
+      "translation_vi": "Khách sạn được xây dựng lần đầu vào năm: 1859.",
+      "step_by_step_vi": [
+        "Bước 1: Đọc câu 23 \"Hotel first built in the year:\" → xác định cần điền một năm 4 chữ số (thường đọc tách thành hai cặp 2 chữ số).",
+        "Bước 2: Nghe thông tin lịch sử trong bài nói: đây là một trong những khách sạn cổ nhất khu vực, xây vào năm \"eighteen fifty-nine\" (\"It was built in 1859\").",
+        "Bước 3: Ghép cặp \"eighteen\" (18) và \"fifty-nine\" (59) → Điền \"1859\"."
+      ],
+      "wrong_options_vi": "Lỗi sai hay gặp: (1) nghe nhầm đuôi \"-teen\" và \"-ty\" (nhầm \"eighteen\" 18 thành \"eighty\" 80, hoặc \"fifty\" 50 thành \"fifteen\" 15); (2) theo thói quen ghi nhầm thế kỷ thành \"1959\"; (3) nhầm với mốc năm khác nếu bài có nhắc năm nâng cấp/sửa chữa.",
+      "exam_tip_vi": "Mẹo: Khi nghe năm 4 chữ số, luôn tách thành 2 vế độc lập trong đầu: 2 số đầu (\"eighteen\" = 18) + 2 số sau (\"fifty-nine\" = 59), viết ngay 4 chữ số liền nhau và không cần thêm giới từ \"in\"!",
+      "grammar_point": "Nghe số năm 4 chữ số (Years: 18 + 59)",
+      "hint_vi": "Cần một mốc năm 4 chữ số ở thế kỷ 19 — hãy tách âm đọc thành 2 cặp số: hai chữ số đầu và hai chữ số sau.",
+      "key_vocab": [
+        { "word": "build / built (v)", "meaning_vi": "xây dựng" },
+        { "word": "year (n)", "meaning_vi": "năm" },
+        { "word": "oldest (adj)", "meaning_vi": "lâu đời nhất, cổ nhất" }
+      ]
+    },
+    "t1-ls-p5-q24": {
+      "id": "t1-ls-p5-q24",
+      "translation_vi": "Số lượng phòng ngủ của khách sạn: 36 phòng.",
+      "step_by_step_vi": [
+        "Bước 1: Đọc câu 24 \"Number of bedrooms:\" → xác định cần điền một con số chỉ SỐ PHÒNG NGỦ (cẩn thận không nhầm với số lượng khách).",
+        "Bước 2: Nghe bài giới thiệu: người nói cho biết khá khó đặt phòng ngủ vì chỉ có 36 phòng (\"there are only 36 of them\"), và khách sạn không nhận quá 50 khách cùng một lúc (\"fifty guests\").",
+        "Bước 3: Chọn đúng con số ứng với \"bedrooms\" → Điền \"36\"."
+      ],
+      "wrong_options_vi": "Bẫy kinh điển của câu 24: điền số \"50\" (fifty) do không phân biệt giữa \"36 bedrooms\" (36 phòng ngủ) và \"fifty guests\" (tối đa 50 khách cùng lúc). Ngoài ra tránh nhầm âm \"thirty-six\" (36) sang \"thirteen\" (13) hay đảo thành \"63\".",
+      "exam_tip_vi": "Mẹo: Listening Part 5 rất hay đặt HAI con số gần nhau cho 2 đối tượng khác nhau (số phòng vs. số khách) — hãy đối chiếu kỹ danh từ đi ngay sau con số với nhãn câu hỏi!",
+      "grammar_point": "Nghe số lượng & Tránh số nhiễu (Numbers)",
+      "hint_vi": "Trong đoạn này có nhắc hai con số (một số chỉ phòng ngủ, một số chỉ lượng khách tối đa) — hãy chọn đúng số của \"bedrooms\".",
+      "key_vocab": [
+        { "word": "bedroom (n)", "meaning_vi": "phòng ngủ" },
+        { "word": "guest (n)", "meaning_vi": "khách lưu trú" },
+        { "word": "at one time (phr)", "meaning_vi": "cùng một lúc" }
+      ]
+    },
+    "t1-ls-p5-q25": {
+      "id": "t1-ls-p5-q25",
+      "translation_vi": "Nhà hàng của khách sạn nổi tiếng về món: cá tươi (\"fish\" — cũng chấp nhận \"seafood\").",
+      "step_by_step_vi": [
+        "Bước 1: Đọc câu 25 \"Restaurant famous for:\" → cần nghe tên một món ăn hoặc thực phẩm đặc sản làm nên tên tuổi nhà hàng.",
+        "Bước 2: Nghe phần cuối bài nói: du khách từ khắp nơi trên thế giới đến đây để thưởng thức món cá tươi đánh bắt ngay trong ngày ở vùng biển quanh đảo (\"to eat its fish, caught that day in the sea round the island\").",
+        "Bước 3: Chọn từ khóa ngắn gọn, trực tiếp nhất trong băng → Điền \"fish\" (đáp án cũng chấp nhận \"seafood\")."
+      ],
+      "wrong_options_vi": "Lỗi sai thường gặp: (1) viết sai dạng số nhiều thành \"fishes\" (khi chỉ món ăn, \"fish\" là danh từ không đếm được, không thêm \"-es\"); (2) ghi nhầm sang từ \"sea\" (biển) hoặc chép quá dài cả cụm câu thay vì 1 từ khóa súc tích.",
+      "exam_tip_vi": "Mẹo: Trong Listening Part 4 & 5, đáp án tốt nhất chỉ gồm 1–2 từ khóa chuẩn xác; nhớ rằng \"fish\" khi nói về món ăn luôn giữ nguyên dạng không thêm \"-s/-es\"!",
+      "grammar_point": "Danh từ món ăn không đếm được (fish)",
+      "hint_vi": "Nhà hàng trên đảo nổi tiếng về một loại thực phẩm tươi sống được đánh bắt ngay ngoài biển trong ngày — danh từ này không thêm \"-s/-es\".",
+      "key_vocab": [
+        { "word": "famous for (adj)", "meaning_vi": "nổi tiếng về" },
+        { "word": "fish (n)", "meaning_vi": "cá, món cá" },
+        { "word": "catch / caught (v)", "meaning_vi": "đánh bắt" },
+        { "word": "seafood (n)", "meaning_vi": "hải sản" }
+      ]
+    }
+  }
+}

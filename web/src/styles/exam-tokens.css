@@ -362,3 +362,25 @@ button,
     scroll-behavior: auto !important;
   }
 }
+
+/* ==========================================================================
+   All-Device Mobile & Tablet Ergonomics (Safe Areas + Scroll Snap + Tap Feedback)
+   ========================================================================== */
+.safe-pb {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.snap-x-strip {
+  scroll-snap-type: x proximity;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+
+.snap-x-strip > * {
+  scroll-snap-align: start;
+}
+
+button:active:not(:disabled),
+a:active {
+  opacity: 0.88;
+}

@@ -784,14 +784,14 @@ export const MockExamPage: React.FC<MockExamPageProps> = ({
               </button>
             ) : null}
 
-            {/* Collapsible OMR sidebar toggle on desktop */}
+            {/* Collapsible OMR sidebar toggle on xl+ desktop */}
             <button
               type="button"
               onClick={() => setDesktopNavOpen((v) => !v)}
               aria-pressed={desktopNavOpen}
               aria-label={desktopNavOpen ? 'Ẩn phiếu OMR bên phải' : 'Hiện phiếu OMR bên phải'}
               title={desktopNavOpen ? 'Thu gọn phiếu OMR' : 'Mở phiếu OMR'}
-              className="hidden h-11 w-11 items-center justify-center rounded-lg transition-colors hover:bg-[var(--color-muted)] lg:inline-flex"
+              className="hidden h-11 w-11 items-center justify-center rounded-lg transition-colors hover:bg-[var(--color-muted)] xl:inline-flex"
               style={{ color: 'var(--color-muted-foreground)' }}
             >
               {desktopNavOpen ? (
@@ -805,7 +805,7 @@ export const MockExamPage: React.FC<MockExamPageProps> = ({
               type="button"
               onClick={() => setMobileNavOpen(true)}
               aria-label="Mở phiếu câu hỏi OMR"
-              className="inline-flex h-11 w-11 items-center justify-center rounded-lg transition-colors hover:bg-[var(--color-muted)] lg:hidden"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-lg transition-colors hover:bg-[var(--color-muted)] xl:hidden"
               style={{ color: 'var(--color-foreground)' }}
             >
               <LayoutGrid className="h-4 w-4" aria-hidden="true" />
@@ -854,7 +854,7 @@ export const MockExamPage: React.FC<MockExamPageProps> = ({
           <div
             role="tablist"
             aria-label="Chuyển giữa các phần trong đề thi"
-            className="mx-auto flex max-w-[1440px] gap-1.5 overflow-x-auto pb-0.5"
+            className="snap-x-strip mx-auto flex max-w-[1440px] gap-1.5 overflow-x-auto pb-0.5"
           >
             {paper.parts.map((p) => {
               const active = p.id === activePart.id;

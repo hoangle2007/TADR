@@ -4,6 +4,7 @@ import {
   AlertTriangle,
   ArrowRight,
   BookOpen,
+  BookOpenText,
   CheckCircle2,
   ChevronDown,
   Clock,
@@ -207,7 +208,7 @@ export const PartHubPage: React.FC = () => {
   }, [visibleTests, statusFilter, searchQuery, state]);
 
   return (
-    <main id="main-content" className="mx-auto max-w-[1280px] px-4 py-6 sm:px-6 space-y-6">
+    <main id="main-content" className="mx-auto max-w-[1280px] px-4 py-5 pb-24 sm:px-6 md:py-6 md:pb-10 space-y-6">
       {/* 1. Slim, Airy Top Overview Strip */}
       <section className="flex flex-col gap-4 border-b pb-5 lg:flex-row lg:items-center lg:justify-between" style={{ borderColor: 'var(--color-border)' }}>
         <div className="min-w-0">
@@ -220,8 +221,20 @@ export const PartHubPage: React.FC = () => {
           </p>
         </div>
 
-        {/* Compact Inline Progress Summary (Replaces 4 giant KPI cards!) */}
-        <div className="flex flex-wrap items-center gap-3">
+        {/* Compact Inline Progress Summary + Full All Menu Quick Access */}
+        <div className="flex flex-wrap items-center gap-2.5">
+          <Link
+            to="/full"
+            className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl px-4 text-xs font-bold no-underline transition-opacity hover:opacity-90 sm:w-auto sm:text-sm"
+            style={{
+              backgroundColor: 'var(--color-primary)',
+              color: 'var(--color-on-primary)',
+            }}
+          >
+            <BookOpenText className="h-4 w-4 shrink-0" aria-hidden="true" />
+            <span>Mở Menu Full All (160 câu + Lời giải)</span>
+          </Link>
+
           <div
             className="flex items-center gap-3 rounded-xl border px-3.5 py-2"
             style={{
@@ -325,7 +338,7 @@ export const PartHubPage: React.FC = () => {
         <div
           role="tablist"
           aria-label="Chọn bộ đề thi"
-          className="inline-flex flex-wrap items-center gap-1 rounded-xl p-1"
+          className="grid w-full grid-cols-3 gap-1 rounded-xl p-1 sm:inline-flex sm:w-auto sm:flex-wrap sm:items-center"
           style={{ backgroundColor: 'var(--color-muted)' }}
         >
           {examMaster.tests.map((t) => {
@@ -337,14 +350,15 @@ export const PartHubPage: React.FC = () => {
                 role="tab"
                 aria-selected={active}
                 onClick={() => setSelectedTestId(t.id)}
-                className="min-h-[44px] rounded-lg px-4 text-sm font-semibold transition-all"
+                className="min-h-[44px] rounded-lg px-2.5 text-xs font-semibold transition-all sm:px-4 sm:text-sm"
                 style={{
                   backgroundColor: active ? 'var(--color-card)' : 'transparent',
                   color: active ? 'var(--color-primary)' : 'var(--color-muted-foreground)',
                   boxShadow: active ? 'var(--shadow-sm)' : 'none',
                 }}
               >
-                {t.title} — Đề mẫu {t.test_number}
+                <span className="sm:hidden">{t.title}</span>
+                <span className="hidden sm:inline">{t.title} — Đề mẫu {t.test_number}</span>
               </button>
             );
           })}
@@ -353,7 +367,7 @@ export const PartHubPage: React.FC = () => {
             role="tab"
             aria-selected={selectedTestId === 'all'}
             onClick={() => setSelectedTestId('all')}
-            className="min-h-[44px] rounded-lg px-3.5 text-sm font-semibold transition-all"
+            className="min-h-[44px] rounded-lg px-2.5 text-xs font-semibold transition-all sm:px-3.5 sm:text-sm"
             style={{
               backgroundColor: selectedTestId === 'all' ? 'var(--color-card)' : 'transparent',
               color:
@@ -384,7 +398,7 @@ export const PartHubPage: React.FC = () => {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Tìm Part, kỹ năng..."
-              className="min-h-[44px] w-full rounded-xl border pl-9 pr-3 text-sm"
+              className="min-h-[44px] w-full rounded-xl border pl-9 pr-3 text-base sm:text-sm"
               style={{
                 backgroundColor: 'var(--color-card)',
                 borderColor: 'var(--color-border)',
@@ -557,7 +571,7 @@ export const PartHubPage: React.FC = () => {
 
                         <Link
                           to={`/mock/${test.id}/${paper.id}`}
-                          className="inline-flex min-h-[44px] shrink-0 items-center justify-center gap-2 rounded-xl px-4 text-sm font-semibold no-underline transition-opacity hover:opacity-90"
+                          className="inline-flex min-h-[44px] w-full shrink-0 items-center justify-center gap-2 rounded-xl px-4 text-sm font-semibold no-underline transition-opacity hover:opacity-90 sm:w-auto"
                           style={{
                             backgroundColor: isListening
                               ? 'var(--color-info-surface)'
@@ -580,8 +594,8 @@ export const PartHubPage: React.FC = () => {
                         </Link>
                       </div>
 
-                      {/* Scannable 3-Column Part Cards Grid */}
-                      <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+                      {/* Scannable Responsive Part Cards Grid (1-col phone, 2-col sm/tablet, 3-col xl desktop) */}
+                      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
                         {parts.map((part) => {
                           const stats = getPartStats(part);
                           const isMastered = stats.gradableCount > 0 && stats.masteryPct >= 80;

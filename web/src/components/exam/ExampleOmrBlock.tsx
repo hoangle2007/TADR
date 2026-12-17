@@ -67,58 +67,60 @@ export const ExampleOmrBlock: React.FC<ExampleOmrBlockProps> = ({
             </div>
 
             {choices.length > 0 ? (
-              <div
-                className="inline-flex items-stretch border"
-                style={{
-                  borderColor: 'var(--omr-grid-border)',
-                  backgroundColor: 'var(--omr-cell-bg)',
-                }}
-                aria-label={`Phiếu tô OMR mẫu: đáp án ${normalizedAns}`}
-              >
+              <div className="max-w-full overflow-x-auto pb-0.5">
                 <div
-                  className="flex min-w-[1.75rem] items-center justify-center border-r px-1.5 text-[11px] font-bold tabular-nums"
+                  className="inline-flex items-stretch border"
                   style={{
-                    fontFamily: 'var(--font-mono)',
-                    backgroundColor: 'var(--ket-badge-bg)',
                     borderColor: 'var(--omr-grid-border)',
-                    color: 'var(--ket-badge-ink)',
+                    backgroundColor: 'var(--omr-cell-bg)',
                   }}
+                  aria-label={`Phiếu tô OMR mẫu: đáp án ${normalizedAns}`}
                 >
-                  {example.number || '0'}
-                </div>
-                <div
-                  className="flex items-stretch divide-x"
-                  style={{ borderColor: 'var(--color-border)' }}
-                >
-                  {choices.map((letter) => {
-                    const isFilled = letter.toUpperCase() === normalizedAns;
-                    return (
-                      <div
-                        key={letter}
-                        className="flex w-6 flex-col items-center justify-between px-0.5 py-1"
-                      >
-                        <span
-                          className="text-[10px] font-bold leading-none"
-                          style={{
-                            fontFamily: 'var(--font-mono)',
-                            color: 'var(--paper-ink)',
-                          }}
+                  <div
+                    className="flex min-w-[1.5rem] sm:min-w-[1.75rem] items-center justify-center border-r px-1 sm:px-1.5 text-[11px] font-bold tabular-nums"
+                    style={{
+                      fontFamily: 'var(--font-mono)',
+                      backgroundColor: 'var(--ket-badge-bg)',
+                      borderColor: 'var(--omr-grid-border)',
+                      color: 'var(--ket-badge-ink)',
+                    }}
+                  >
+                    {example.number || '0'}
+                  </div>
+                  <div
+                    className="flex items-stretch divide-x"
+                    style={{ borderColor: 'var(--color-border)' }}
+                  >
+                    {choices.map((letter) => {
+                      const isFilled = letter.toUpperCase() === normalizedAns;
+                      return (
+                        <div
+                          key={letter}
+                          className="flex w-5 sm:w-6 flex-col items-center justify-between px-0.5 py-1"
                         >
-                          {letter}
-                        </span>
-                        <span
-                          className="mt-1 block h-2 w-3.5 rounded-[2px] border"
-                          style={{
-                            borderColor: 'var(--omr-grid-border)',
-                            backgroundColor: isFilled
-                              ? 'var(--omr-cell-filled)'
-                              : 'transparent',
-                          }}
-                          aria-hidden="true"
-                        />
-                      </div>
-                    );
-                  })}
+                          <span
+                            className="text-[10px] font-bold leading-none"
+                            style={{
+                              fontFamily: 'var(--font-mono)',
+                              color: 'var(--paper-ink)',
+                            }}
+                          >
+                            {letter}
+                          </span>
+                          <span
+                            className="mt-1 block h-2 w-3 sm:w-3.5 rounded-[2px] border"
+                            style={{
+                              borderColor: 'var(--omr-grid-border)',
+                              backgroundColor: isFilled
+                                ? 'var(--omr-cell-filled)'
+                                : 'transparent',
+                            }}
+                            aria-hidden="true"
+                          />
+                        </div>
+                      );
+                    })}
+                  </div>
                 </div>
               </div>
             ) : (

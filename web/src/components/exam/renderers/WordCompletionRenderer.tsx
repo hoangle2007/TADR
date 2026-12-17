@@ -20,6 +20,8 @@ export const WordCompletionRenderer: React.FC<PartRendererProps> = ({
   onToggleFlag,
   onToggleHint,
   onOpenImageForQuestion,
+  studyRevealMode = false,
+  explanationsExpanded = true,
 }) => {
   return (
     <div className="space-y-4">
@@ -36,15 +38,17 @@ export const WordCompletionRenderer: React.FC<PartRendererProps> = ({
         );
 
         const trimmed = answer.trim();
-        const normalized = trimmed
+        const revealWord = studyRevealMode && !trimmed ? question.correct_answer.trim() : '';
+        const sourceText = trimmed || revealWord;
+        const normalized = sourceText
           ? firstLetter &&
-            !trimmed.toLowerCase().startsWith(firstLetter.toLowerCase()) &&
-            trimmed.length <= Math.max(0, totalLetters - 1)
-            ? firstLetter + trimmed
-            : trimmed
+            !sourceText.toLowerCase().startsWith(firstLetter.toLowerCase()) &&
+            sourceText.length <= Math.max(0, totalLetters - 1)
+            ? firstLetter + sourceText
+            : sourceText
           : '';
 
-        const displayChars = trimmed
+        const displayChars = sourceText
           ? Array.from({ length: Math.max(totalLetters, normalized.length) }, (_, idx) =>
               normalized[idx] ?? ''
             )
@@ -52,7 +56,7 @@ export const WordCompletionRenderer: React.FC<PartRendererProps> = ({
               idx === 0 ? firstLetter : ''
             );
 
-        const effectiveLength = trimmed ? normalized.length : 0;
+        const effectiveLength = sourceText ? normalized.length : 0;
 
         return (
           <article
@@ -92,12 +96,12 @@ export const WordCompletionRenderer: React.FC<PartRendererProps> = ({
               />
             </div>
 
-            {/* Authentic Cambridge Letter-Slot Visual Mask */}
-            <div className="mt-4 flex flex-wrap items-center gap-1.5" aria-hidden="true">
+            {/* Authentic Cambridge Letter-Slot Visual Mask (wraps cleanly on 360px phones) */}
+            <div className="mt-4 flex flex-wrap items-center gap-1 sm:gap-1.5" aria-hidden="true">
               {displayChars.map((ch, idx) => (
                 <span
                   key={idx}
-                  className="inline-flex h-10 w-8 items-center justify-center rounded-md border-b-2 text-base font-bold uppercase"
+                  className="inline-flex h-9 w-7 items-center justify-center rounded-md border-b-2 text-sm font-bold uppercase sm:h-10 sm:w-9 sm:text-base"
                   style={{
                     fontFamily: 'var(--font-mono)',
                     borderColor:
@@ -200,6 +204,8 @@ export const WordCompletionRenderer: React.FC<PartRendererProps> = ({
                     : undefined
                 }
                 showHintControl={mode === 'practice'}
+                studyRevealMode={studyRevealMode}
+                defaultExpanded={explanationsExpanded}
               />
             ) : null}
           </article>

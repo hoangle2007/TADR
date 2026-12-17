@@ -105,7 +105,7 @@ export const ReviewPage: React.FC = () => {
   };
 
   return (
-    <main id="main-content" className="mx-auto max-w-[1040px] px-4 py-6 sm:px-6 space-y-6">
+    <main id="main-content" className="mx-auto max-w-[1040px] px-4 py-5 pb-24 sm:px-6 md:py-6 md:pb-12 space-y-6">
       {/* Slim Editorial Header */}
       <section
         className="flex flex-col gap-3 border-b pb-5 sm:flex-row sm:items-end sm:justify-between"
@@ -182,7 +182,7 @@ export const ReviewPage: React.FC = () => {
             id="review-test-filter"
             value={testFilter}
             onChange={(e) => setTestFilter(e.target.value)}
-            className="min-h-[44px] rounded-xl border px-3 text-sm font-medium"
+            className="min-h-[44px] flex-1 rounded-xl border px-3 text-base font-medium sm:flex-none sm:text-sm"
             style={{
               backgroundColor: 'var(--color-card)',
               borderColor: 'var(--color-border)',
@@ -204,7 +204,7 @@ export const ReviewPage: React.FC = () => {
             id="review-paper-filter"
             value={paperFilter}
             onChange={(e) => setPaperFilter(e.target.value as 'all' | PaperType)}
-            className="min-h-[44px] rounded-xl border px-3 text-sm font-medium"
+            className="min-h-[44px] flex-1 rounded-xl border px-3 text-base font-medium sm:flex-none sm:text-sm"
             style={{
               backgroundColor: 'var(--color-card)',
               borderColor: 'var(--color-border)',
@@ -453,7 +453,7 @@ export const ReviewPage: React.FC = () => {
                         }
                       }}
                       placeholder="Nhập lại đáp án..."
-                      className="min-h-[46px] flex-1 max-w-sm rounded-xl border px-3.5 text-sm font-semibold"
+                      className="min-h-[46px] flex-1 max-w-sm rounded-xl border px-3.5 text-base font-semibold"
                       style={{
                         fontFamily: 'var(--font-mono)',
                         backgroundColor: 'var(--notice-bg)',

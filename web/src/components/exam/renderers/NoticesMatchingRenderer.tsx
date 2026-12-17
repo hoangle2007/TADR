@@ -3,6 +3,7 @@ import { CheckCircle2 } from 'lucide-react';
 import type { NoticeCardItem, NoticeStyleVariant } from '../../../types/exam';
 import { renderInlineRichText } from '../../../utils/richText';
 import { ExplanationDrawer } from '../ExplanationDrawer';
+import { MobileStimulusPeek } from '../MobileStimulusPeek';
 import { QuestionActionBar } from './QuestionActionBar';
 import type { PartRendererProps } from './rendererTypes';
 
@@ -52,6 +53,8 @@ export const NoticesMatchingRenderer: React.FC<PartRendererProps> = ({
   onToggleFlag,
   onToggleHint,
   onOpenImageForQuestion,
+  studyRevealMode = false,
+  explanationsExpanded = true,
 }) => {
   const notices = useMemo(() => buildFallbackNotices(part), [part]);
   const optionKeys = useMemo(() => {
@@ -80,8 +83,114 @@ export const NoticesMatchingRenderer: React.FC<PartRendererProps> = ({
     onChangeAnswer(activeQuestion, noticeKey);
   };
 
+  const renderNoticeCardsGrid = (compact = false) => (
+    <div
+      className={
+        compact
+          ? 'grid grid-cols-1 gap-2.5 sm:grid-cols-2'
+          : 'grid grid-cols-1 gap-3.5 sm:grid-cols-2'
+      }
+    >
+      {notices.map((notice) => {
+        const keyUpper = notice.key.toUpperCase();
+        const pairedNumbers = usedByNotice[keyUpper] ?? [];
+        const isPairedWithActive =
+          activeQuestion &&
+          getAnswer(activeQuestion.id).trim().toUpperCase() === keyUpper;
+        const variantClass = `ket-notice--${notice.style_variant || 'single'}`;
+
+        return (
+          <button
+            key={notice.key}
+            type="button"
+            disabled={mode === 'mock_review'}
+            onClick={() => handleNoticeClick(keyUpper)}
+            aria-label={`Biển báo ${notice.key}${
+              activeQuestion
+                ? ` — Bấm để nối với câu ${activeQuestion.original_number}`
+                : ''
+            }`}
+            className={`ket-notice ${variantClass} relative flex min-h-[96px] flex-col items-center justify-center pt-7 pb-3.5 text-center disabled:cursor-default`}
+            style={{
+              boxShadow: isPairedWithActive
+                ? '0 0 0 2.5px var(--color-primary)'
+                : 'var(--shadow-sm)',
+            }}
+          >
+            <span
+              className="absolute left-2.5 top-2 inline-flex h-6 w-6 items-center justify-center rounded text-xs font-extrabold"
+              style={{
+                fontFamily: 'var(--font-mono)',
+                backgroundColor: isPairedWithActive
+                  ? 'var(--color-primary)'
+                  : 'var(--ket-badge-bg)',
+                color: isPairedWithActive
+                  ? 'var(--color-on-primary)'
+                  : 'var(--ket-badge-ink)',
+              }}
+            >
+              {notice.key}
+            </span>
+
+            {notice.is_example_used || pairedNumbers.length > 0 ? (
+              <span className="absolute right-2.5 top-2 flex items-center gap-1">
+                {notice.is_example_used ? (
+                  <span
+                    className="rounded px-1.5 py-0.5 text-[10px] font-bold"
+                    style={{
+                      fontFamily: 'var(--font-mono)',
+                      backgroundColor: 'var(--ket-badge-bg)',
+                      color: 'var(--ket-badge-ink)',
+                    }}
+                  >
+                    Mẫu 0
+                  </span>
+                ) : null}
+                {pairedNumbers.map((num) => (
+                  <span
+                    key={num}
+                    className="inline-flex items-center gap-0.5 rounded px-1.5 py-0.5 text-[10px] font-bold"
+                    style={{
+                      fontFamily: 'var(--font-mono)',
+                      backgroundColor: 'var(--color-info-surface)',
+                      color: 'var(--color-info-ink)',
+                    }}
+                  >
+                    <CheckCircle2 className="h-3 w-3" aria-hidden="true" />
+                    <span>#{num}</span>
+                  </span>
+                ))}
+              </span>
+            ) : null}
+
+            <div className="space-y-1 text-sm sm:text-[15px]">
+              {notice.lines.map((line, idx) => (
+                <div key={`${notice.key}-l-${idx}`}>{renderInlineRichText(line)}</div>
+              ))}
+            </div>
+          </button>
+        );
+      })}
+    </div>
+  );
+
   return (
-    <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-start">
+    <div>
+      {/* Sticky Mobile & Portrait-Tablet Quick-Peek Bar for 8 Notices A-H */}
+      {notices.length > 0 ? (
+        <MobileStimulusPeek
+          label={`Xem ${notices.length} biển báo (A–H)`}
+          subtitle={
+            activeQuestion
+              ? `Đang chọn câu ${activeQuestion.original_number} — Bấm biển báo để nối nhanh`
+              : 'Mở nhanh các biển báo ngay trên câu hỏi'
+          }
+        >
+          {renderNoticeCardsGrid(true)}
+        </MobileStimulusPeek>
+      ) : null}
+
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-start">
       {/* Left Column (~44% -> 5 cols): Statements 1–5 */}
       <div className="space-y-4 lg:col-span-5">
         {part.questions.map((question) => {
@@ -138,7 +247,8 @@ export const NoticesMatchingRenderer: React.FC<PartRendererProps> = ({
               >
                 {optionKeys.map((letter) => {
                   const isSelected = answer === letter;
-                  const isRightKey = checked && letter === correctKey;
+                  const showKey = checked || studyRevealMode;
+                  const isRightKey = showKey && letter === correctKey;
                   const isWrongSelected = checked && isSelected && !correct;
 
                   let bg = 'var(--color-background)';
@@ -199,6 +309,8 @@ export const NoticesMatchingRenderer: React.FC<PartRendererProps> = ({
                       : undefined
                   }
                   showHintControl={mode === 'practice'}
+                  studyRevealMode={studyRevealMode}
+                  defaultExpanded={explanationsExpanded}
                 />
               ) : null}
             </article>
@@ -206,95 +318,11 @@ export const NoticesMatchingRenderer: React.FC<PartRendererProps> = ({
         })}
       </div>
 
-      {/* Right Column (~56% -> 7 cols): Sticky 8 Authentic Stylized Notice Cards (A–H) */}
-      <div className="lg:sticky lg:top-28 lg:max-h-[calc(100vh-8.5rem)] lg:overflow-y-auto lg:pr-1 lg:col-span-7">
-        <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
-          {notices.map((notice) => {
-            const keyUpper = notice.key.toUpperCase();
-            const pairedNumbers = usedByNotice[keyUpper] ?? [];
-            const isPairedWithActive =
-              activeQuestion &&
-              getAnswer(activeQuestion.id).trim().toUpperCase() === keyUpper;
-            const variantClass = `ket-notice--${notice.style_variant || 'single'}`;
-
-            return (
-              <button
-                key={notice.key}
-                type="button"
-                disabled={mode === 'mock_review'}
-                onClick={() => handleNoticeClick(keyUpper)}
-                aria-label={`Biển báo ${notice.key}${
-                  activeQuestion
-                    ? ` — Bấm để nối với câu ${activeQuestion.original_number}`
-                    : ''
-                }`}
-                className={`ket-notice ${variantClass} relative flex min-h-[108px] flex-col items-center justify-center pt-7 pb-4 text-center disabled:cursor-default`}
-                style={{
-                  boxShadow: isPairedWithActive
-                    ? '0 0 0 2.5px var(--color-primary)'
-                    : 'var(--shadow-sm)',
-                }}
-              >
-                {/* Crisp Top-Left Letter Badge A..H */}
-                <span
-                  className="absolute left-2.5 top-2 inline-flex h-6 w-6 items-center justify-center rounded text-xs font-extrabold"
-                  style={{
-                    fontFamily: 'var(--font-mono)',
-                    backgroundColor: isPairedWithActive
-                      ? 'var(--color-primary)'
-                      : 'var(--ket-badge-bg)',
-                    color: isPairedWithActive
-                      ? 'var(--color-on-primary)'
-                      : 'var(--ket-badge-ink)',
-                  }}
-                >
-                  {notice.key}
-                </span>
-
-                {/* Top-Right Paired / Example Indicator */}
-                {(notice.is_example_used || pairedNumbers.length > 0) ? (
-                  <span className="absolute right-2.5 top-2 flex items-center gap-1">
-                    {notice.is_example_used ? (
-                      <span
-                        className="rounded px-1.5 py-0.5 text-[10px] font-bold"
-                        style={{
-                          fontFamily: 'var(--font-mono)',
-                          backgroundColor: 'var(--ket-badge-bg)',
-                          color: 'var(--ket-badge-ink)',
-                        }}
-                      >
-                        Mẫu 0
-                      </span>
-                    ) : null}
-                    {pairedNumbers.map((num) => (
-                      <span
-                        key={num}
-                        className="inline-flex items-center gap-0.5 rounded px-1.5 py-0.5 text-[10px] font-bold"
-                        style={{
-                          fontFamily: 'var(--font-mono)',
-                          backgroundColor: 'var(--color-info-surface)',
-                          color: 'var(--color-info-ink)',
-                        }}
-                      >
-                        <CheckCircle2 className="h-3 w-3" aria-hidden="true" />
-                        <span>#{num}</span>
-                      </span>
-                    ))}
-                  </span>
-                ) : null}
-
-                <div className="space-y-1 text-sm sm:text-[15px]">
-                  {notice.lines.map((line, idx) => (
-                    <div key={`${notice.key}-l-${idx}`}>
-                      {renderInlineRichText(line)}
-                    </div>
-                  ))}
-                </div>
-              </button>
-            );
-          })}
-        </div>
+      {/* Right Column (~56% -> 7 cols): Sticky 8 Authentic Stylized Notice Cards (A–H) on Desktop */}
+      <div className="hidden lg:sticky lg:top-28 lg:block lg:max-h-[calc(100vh-8.5rem)] lg:overflow-y-auto lg:pr-1 lg:col-span-7">
+        {renderNoticeCardsGrid(false)}
       </div>
+    </div>
     </div>
   );
 };
